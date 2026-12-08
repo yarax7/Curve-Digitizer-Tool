@@ -1,0 +1,12 @@
+{
+  "name": "corrosion_polarization",
+  "description": "Potentiodynamic polarization: current density as a function of electrode potential, with inhibitor concentration and temperature when stated. Typical target for corrosion-rate models.",
+  "target": {"name": "current density", "unit": "mA cm-2", "synonyms": ["current density", "i", "j", "log i", "current"]},
+  "inputs": [
+    {"name": "potential", "unit": "V", "source": "axis", "required": true, "synonyms": ["potential", "E", "Potential, E"]},
+    {"name": "concentration", "unit": "mol/L", "source": "condition", "required": false, "synonyms": ["concentration", "c", "inhibitor"]},
+    {"name": "temperature", "unit": "°C", "source": "condition", "required": false, "synonyms": ["T", "temperature"]},
+    {"name": "material", "source": "condition", "required": false, "quantity": "material", "synonyms": ["material", "steel", "alloy"]}
+  ],
+  "points_per_series": 60
+}

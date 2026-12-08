@@ -1,0 +1,19 @@
+{
+  "query": {
+    "prompt": "JSC material specific information",
+    "properties": [],
+    "materials": [
+      "JSC"
+    ],
+    "versus": [],
+    "sources": [
+      "tables",
+      "figures",
+      "text"
+    ],
+    "method": "llm (local)",
+    "unmatched": []
+  },
+  "rows": [],
+  "message": "No known property in the request. Try e.g. 'yield strength', 'hardness', 'band gap', or a group such as 'mechanical properties'."
+}

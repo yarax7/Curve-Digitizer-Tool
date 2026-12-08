@@ -1,0 +1,19 @@
+{
+ "papers": [
+  "zeng2010"
+ ],
+ "definition": null,
+ "prompt": null,
+ "planner": "rules",
+ "skills_used": {
+  "paper-intake": 1,
+  "figure-finding": 1,
+  "curve-extraction": 4,
+  "axis-reading": 1,
+  "table-extraction": 1,
+  "quality-review": 1,
+  "dataset-builder": 1
+ },
+ "finished": "2026-11-19T13:36:47",
+ "counts": {}
+}

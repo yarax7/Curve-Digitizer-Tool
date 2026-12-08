@@ -1,0 +1,4391 @@
+{
+  "task": "classification",
+  "items": {
+    "0709.0266/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "0709.0266/fig_p5_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "0709.0266/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "0709.0266/fig_p6_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "0709.0266/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "0709.0266/fig_p7_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "0709.0266/fig_p8_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p3_1": {
+      "label": "not_a_figure",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p10_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p10_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1408.5982/fig_p3_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1408.5982/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1408.5982/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1408.5982/fig_p10_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1506.03583/fig_p5_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1506.03583/fig_p12_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1506.03583/fig_p16_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1506.03583/fig_p17_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1506.03583/fig_p18_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1506.03583/fig_p19_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1506.03583/fig_p20_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1506.03583/fig_p20_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.05477/fig_p21_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.05477/fig_p22_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.05477/fig_p23_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.05477/fig_p23_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.05477/fig_p24_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.05477/fig_p25_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.05477/fig_p26_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.05477/fig_p26_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.05477/fig_p27_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p4_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p7_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p8_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p10_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p10_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p13_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p13_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p14_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p14_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p15_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p16_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p17_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p17_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p18_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p18_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p19_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p20_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p20_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p22_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p23_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p24_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p24_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p25_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p25_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p3_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p4_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p6_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p10_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p14_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p14_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p15_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p15_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p16_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p17_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p18_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p19_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2106.09188/fig_p2_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2106.09188/fig_p3_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2106.09188/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2106.09188/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2106.09188/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2106.09188/fig_p8_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2106.09188/fig_p12_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2106.09188/fig_p13_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2202.13945/fig_p4_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2202.13945/fig_p5_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2202.13945/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2202.13945/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2202.13945/fig_p10_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2202.13945/fig_p11_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2205.03349/fig_p2_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2205.03349/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2205.03349/fig_p5_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2205.03349/fig_p5_3": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2205.03349/fig_p5_4": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2205.03349/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2205.03349/fig_p6_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2205.03349/fig_p6_3": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2206.12658/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2206.12658/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2206.12658/fig_p6_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2206.12658/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2206.12658/fig_p12_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2206.12658/fig_p12_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2211.16148/fig_p2_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2211.16148/fig_p3_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2211.16148/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2211.16148/fig_p5_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p10_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p11_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p14_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p15_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p16_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p16_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p17_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p18_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p19_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p20_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p20_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p22_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p23_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p23_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p25_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2401.13468/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2401.13468/fig_p8_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2401.13468/fig_p10_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2401.13468/fig_p12_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2401.13468/fig_p15_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2510.03355/fig_p3_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2510.03355/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2510.03355/fig_p4_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04599/fig_p2_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04599/fig_p3_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04599/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04713/fig_p2_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04713/fig_p3_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04713/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04713/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04713/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04713/fig_p13_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04713/fig_p15_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04713/fig_p17_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04713/fig_p18_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04713/fig_p19_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04714/fig_p1_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04714/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04714/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04714/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04714/fig_p10_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p20_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p21_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p22_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p29_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p29_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p30_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p31_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p32_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p33_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p34_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p34_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p35_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p36_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p37_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p37_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p38_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p38_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p39_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04760/fig_p42_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p4_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p5_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p6_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p7_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p8_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p8_3": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p9_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p10_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p12_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04866/fig_p27_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04866/fig_p27_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04866/fig_p28_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04866/fig_p28_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04866/fig_p29_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04866/fig_p29_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04866/fig_p30_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04892/fig_p5_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04892/fig_p6_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04892/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04903/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04903/fig_p5_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04903/fig_p6_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04903/fig_p7_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04903/fig_p7_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04903/fig_p14_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04903/fig_p15_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04903/fig_p16_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04903/fig_p16_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p17_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p18_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p19_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p20_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p32_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p33_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p34_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p35_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p36_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p37_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p38_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p39_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p40_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p19_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p20_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p21_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p22_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p23_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p23_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p23_3": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p41_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p41_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p41_3": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p42_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p44_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p46_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p47_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p49_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05002/fig_p52_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p3_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p9_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p16_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p27_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p27_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p27_3": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p30_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p39_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p76_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p77_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p80_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p82_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p86_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05210/fig_p4_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05210/fig_p5_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05210/fig_p6_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05363/fig_p14_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05363/fig_p15_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05363/fig_p16_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05363/fig_p16_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05363/fig_p17_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05363/fig_p17_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05363/fig_p18_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p12_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p13_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p14_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p16_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p18_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p23_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p25_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p29_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p30_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p31_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p40_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p42_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p43_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p44_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p45_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05443/fig_p2_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05443/fig_p3_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05443/fig_p7_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05443/fig_p7_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05443/fig_p8_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05443/fig_p13_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05443/fig_p15_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05443/fig_p15_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05443/fig_p16_1": {
+      "label": "not_a_figure",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05496/fig_p2_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05496/fig_p3_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05496/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05496/fig_p6_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05496/fig_p6_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05496/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p3_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p3_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p8_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p9_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p10_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p10_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p11_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p12_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p12_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p13_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p14_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05714/fig_p3_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05714/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05714/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05714/fig_p14_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p2_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p4_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p5_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p6_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p13_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p13_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p17_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p25_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p26_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p26_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p27_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p27_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05843/fig_p27_3": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p3_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p4_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p5_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p5_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p8_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p15_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p19_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p27_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p28_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p29_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p30_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p33_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p34_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p34_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p37_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p38_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p39_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p40_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p41_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p42_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p43_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p44_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p45_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p46_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p47_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p47_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p48_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p48_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p49_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p50_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p51_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05849/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05849/fig_p9_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05849/fig_p10_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05849/fig_p11_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05849/fig_p12_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05849/fig_p13_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05849/fig_p14_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05849/fig_p15_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05849/fig_p16_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05849/fig_p17_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05881/fig_p3_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05881/fig_p4_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05881/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05881/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p1_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p2_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p3_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p10_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p10_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p15_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p16_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p18_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p19_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p20_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p20_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p21_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p21_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p24_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05941/fig_p2_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05941/fig_p3_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05941/fig_p3_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05941/fig_p4_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05970/fig_p3_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05970/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05970/fig_p4_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05970/fig_p5_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05970/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06158/fig_p4_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06158/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06158/fig_p5_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06158/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06158/fig_p6_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06158/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06158/fig_p7_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06158/fig_p7_3": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06158/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06158/fig_p8_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p3_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p6_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p22_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p23_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p23_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p24_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p24_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p25_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p25_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p26_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p26_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p27_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p27_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p28_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p28_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p29_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p29_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p30_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p30_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p31_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p31_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p32_1": {
+      "label": "not_a_figure",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p32_2": {
+      "label": "not_a_figure",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p32_3": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p32_4": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p33_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06245/fig_p1_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06245/fig_p1_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06245/fig_p2_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06245/fig_p3_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06245/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06245/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06245/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06245/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06245/fig_p10_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06253/fig_p2_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06253/fig_p13_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06253/fig_p17_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06253/fig_p21_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06253/fig_p25_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06253/fig_p32_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06253/fig_p32_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06253/fig_p35_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06253/fig_p38_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06253/fig_p38_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06253/fig_p40_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06283/fig_p3_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06283/fig_p4_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06283/fig_p4_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06283/fig_p5_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06283/fig_p5_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06283/fig_p6_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06283/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06283/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06283/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06283/fig_p11_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06283/fig_p11_3": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06322/fig_p5_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06322/fig_p6_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06322/fig_p7_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06363/fig_p24_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06363/fig_p24_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06363/fig_p25_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06363/fig_p27_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06363/fig_p27_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06363/fig_p27_3": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06363/fig_p28_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06363/fig_p28_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06363/fig_p29_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06363/fig_p30_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06363/fig_p30_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06395/fig_p3_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06395/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06449/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06449/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06449/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06449/fig_p7_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06449/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06467/fig_p4_1": {
+      "label": "not_a_figure",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06467/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06467/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06467/fig_p9_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06467/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06467/fig_p13_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06467/fig_p15_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06467/fig_p18_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06568/fig_p1_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06568/fig_p3_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06568/fig_p3_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06655/fig_p3_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06655/fig_p4_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06655/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06655/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06696/fig_p3_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06696/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06696/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06696/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06696/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06696/fig_p9_1": {
+      "label": "not_a_figure",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06763/fig_p3_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06763/fig_p4_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06763/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06763/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06763/fig_p9_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06763/fig_p15_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06763/fig_p16_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06763/fig_p16_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06763/fig_p17_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06763/fig_p17_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06763/fig_p18_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p26_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p26_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p26_3": {
+      "label": "not_a_figure",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p27_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p27_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p28_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p29_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p29_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p30_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p31_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p31_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p32_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p32_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p33_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p33_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p34_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p34_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p35_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p36_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p36_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p37_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p38_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p18_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p19_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p19_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p20_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p21_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p22_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p23_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p23_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p23_3": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p23_4": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p24_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p24_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p25_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p26_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p10_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p12_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p14_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p15_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p16_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p18_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p19_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p20_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p21_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p22_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p22_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p23_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p25_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p25_2": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p25_3": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p25_4": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p26_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p27_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p28_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p29_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p30_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p31_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p33_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p34_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p35_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p36_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p36_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p37_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p39_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p40_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p41_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p42_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p43_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p44_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p45_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p46_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p46_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p47_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p48_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p49_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p50_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p51_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p52_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p52_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p53_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p54_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p55_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p56_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p57_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p58_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p59_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p61_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p62_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p63_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p65_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p66_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p66_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p67_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p68_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p70_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p73_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p75_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p77_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p17_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p18_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p19_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p19_2": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p20_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p21_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p21_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p22_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p23_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p24_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p25_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p25_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p26_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p27_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p28_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p29_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p4_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p17_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p18_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p20_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p21_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p22_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p23_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p25_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p26_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p26_2": {
+      "label": "not_a_figure",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p26_3": {
+      "label": "not_a_figure",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p26_4": {
+      "label": "not_a_figure",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p26_5": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p28_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.12605/fig_p28_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.13949/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.13949/fig_p6_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.13949/fig_p7_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2209.13949/fig_p7_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2312.03308/fig_p4_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2312.03308/fig_p7_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2312.03308/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2312.03308/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2312.03308/fig_p12_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2312.03308/fig_p14_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p2_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p3_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p4_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p5_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p8_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p9_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p10_1": {
+      "label": "not_a_figure",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p11_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p11_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p12_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p12_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p14_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p15_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p16_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p19_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p19_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p20_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p26_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p27_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p28_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p32_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p33_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p33_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p34_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p34_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p36_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p37_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p38_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p38_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p39_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p40_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p41_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p43_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p43_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2410.08452/fig_p5_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2410.08452/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2410.08452/fig_p9_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2410.08452/fig_p15_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2410.08452/fig_p15_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2410.08452/fig_p18_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2410.08452/fig_p18_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2410.08452/fig_p21_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2410.08452/fig_p23_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2410.08452/fig_p24_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2410.08452/fig_p24_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2410.08452/fig_p25_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2505.00401/fig_p6_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2505.00401/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2505.00401/fig_p10_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2505.00401/fig_p12_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2511.10108/fig_p16_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2511.10108/fig_p17_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2511.10108/fig_p19_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2511.10108/fig_p20_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2511.10108/fig_p21_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2603.19905/fig_p8_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2603.19905/fig_p8_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2603.19905/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2603.19905/fig_p11_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2603.19905/fig_p12_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2603.19905/fig_p14_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2603.19905/fig_p14_2": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2603.19905/fig_p16_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2603.19905/fig_p17_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2604.19939/fig_p3_1": {
+      "label": "diagrams",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2604.19939/fig_p6_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2604.19939/fig_p9_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2604.19939/fig_p10_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2604.19939/fig_p11_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2604.19939/fig_p13_1": {
+      "label": "curves",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2604.19939/fig_p15_1": {
+      "label": "images",
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    }
+  }
+}

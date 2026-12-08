@@ -1,0 +1,35 @@
+{
+  "run_id": "20261120-103047-4d2b",
+  "state": "done",
+  "inputs": [
+    "/Users/yhsalamah/Documents/research/Tesis/Code/runs/20261120-103047-4d2b/uploads/Zeng_2010.pdf"
+  ],
+  "definition": null,
+  "llm": true,
+  "created": "2026-11-20T10:30:47",
+  "prompt": null,
+  "ask_llm": "none",
+  "planner": "rules",
+  "log": [
+    "[planner] rules goal: skills: curve-extraction, table-extraction",
+    "[paper-intake] add_papers inputs: 1 paper(s)",
+    "Zeng_2010: finding figures (Step 1)",
+    "[figure-finding] find_figures Zeng_2010: error: TypeError: cannot unpack non-iterable numpy.int32 object",
+    "[table-extraction] extract_tables Zeng_2010: 0 table(s) kept",
+    "[quality-review] review run: 0 curves accept, 0 review, 0 drop; 0 item(s) to check",
+    "[dataset-builder] build_dataset run: package: 0 series, 0 points"
+  ],
+  "started": "2026-11-20T10:30:47",
+  "papers": [
+    "Zeng_2010"
+  ],
+  "counts": {
+    "papers": 1,
+    "figures": 0,
+    "series": 0,
+    "points": 0,
+    "review": 0,
+    "tables": 0
+  },
+  "finished": "2026-11-20T10:31:01"
+}

@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Figure Data Extractor</title>
+<style>
+/* Layout: a left rail for starting runs and picking past ones; the main column reviews one run.
+   Accent colours are the plot's own: red for calibration marks, blue for extracted series. */
+:root {
+  --bg: #f5f7f9; --surface: #ffffff; --ink: #18212b; --muted: #5d6977; --rule: #d8dfe6; --soft: #eef2f6;
+  --accent: #2361a3; --mark: #c0362c; --ok: #2c7a4b; --warn: #a3620b; --bad: #b2362b;
+  --sans: "Segoe UI", system-ui, -apple-system, sans-serif; --mono: Consolas, "Cascadia Mono", monospace;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #0f141a; --surface: #161d26; --ink: #e4e9ef; --muted: #9aa6b3; --rule: #2a3542; --soft: #1c2530;
+  --accent: #6ea9ea; --mark: #ff6f62; --ok: #5cbf86; --warn: #e2a447; --bad: #ff7b6e; color-scheme: dark } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); }
+header { padding: 14px 20px; border-bottom: 1px solid var(--rule); background: var(--surface); display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+header h1 { margin: 0; font-size: 1.15rem; }
+header span { color: var(--muted); font-size: 0.9rem; }
+.layout { display: grid; grid-template-columns: 330px 1fr; gap: 18px; padding: 18px 20px; align-items: start; }
+@media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
+.panel { background: var(--surface); border: 1px solid var(--rule); padding: 16px; min-width: 0; }
+.panel + .panel { margin-top: 14px; }
+h2 { font-size: 1rem; margin: 0 0 10px; }
+label { display: block; font-size: 0.85rem; color: var(--muted); margin: 12px 0 4px; }
+textarea, select, input[type=text] { width: 100%; font: inherit; padding: 7px 9px; border: 1px solid var(--rule); background: var(--bg); color: var(--ink); }
+textarea { min-height: 54px; resize: vertical; font-family: var(--mono); font-size: 0.85rem; }
+.drop { border: 2px dashed var(--rule); padding: 18px; text-align: center; color: var(--muted); cursor: pointer; }
+.drop.over { border-color: var(--accent); color: var(--accent); }
+.files { font-size: 0.85rem; margin-top: 6px; color: var(--ink); }
+button { font: inherit; padding: 7px 12px; border: 1px solid var(--rule); background: var(--soft); color: var(--ink); cursor: pointer; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; width: 100%; margin-top: 14px; font-weight: 600; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, .drop:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button:disabled { opacity: 0.5; cursor: default; }
+.hint { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+.err { color: var(--bad); font-size: 0.88rem; margin-top: 8px; }
+.runs { list-style: none; margin: 0; padding: 0; }
+.runs li { padding: 8px 6px; border-bottom: 1px solid var(--rule); cursor: pointer; display: flex; justify-content: space-between; gap: 8px; font-size: 0.88rem; }
+.runs li:hover, .runs li.on { background: var(--soft); }
+.pill { font: 600 0.72rem/1.6 var(--sans); padding: 0 8px; border-radius: 10px; white-space: nowrap; border: 1px solid currentColor; }
+.pill.done, .pill.accept { color: var(--ok); } .pill.running, .pill.queued, .pill.review { color: var(--warn); }
+.pill.error, .pill.drop { color: var(--bad); }
+.status { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.bar { flex: 1 1 200px; height: 8px; background: var(--soft); border: 1px solid var(--rule); }
+.bar > div { height: 100%; background: var(--accent); width: 0; transition: width .4s; }
+pre.log { max-height: 180px; overflow: auto; background: var(--bg); border: 1px solid var(--rule); padding: 8px; font: 0.78rem/1.4 var(--mono); white-space: pre-wrap; margin: 10px 0 0; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 12px 0; }
+.tile { border: 1px solid var(--rule); padding: 8px 10px; background: var(--bg); }
+.tile b { display: block; font-size: 1.3rem; font-variant-numeric: tabular-nums; }
+.tile span { font-size: 0.8rem; color: var(--muted); }
+.downloads { display: flex; gap: 10px; flex-wrap: wrap; }
+.downloads a { padding: 7px 12px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+.tabs { display: flex; gap: 6px; margin: 16px 0 10px; flex-wrap: wrap; }
+.tabs button.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.fig { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 16px; border: 1px solid var(--rule); background: var(--surface); padding: 14px; margin-bottom: 14px; }
+@media (max-width: 1100px) { .fig { grid-template-columns: 1fr; } }
+.fig img { width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); }
+.fig h3 { margin: 0 0 4px; font-size: 0.98rem; }
+.meta { font-size: 0.82rem; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.caption { font-size: 0.85rem; margin: 8px 0; color: var(--ink); max-height: 5.5em; overflow: auto; }
+.tblwrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.83rem; }
+th, td { text-align: left; padding: 6px 7px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; letter-spacing: .04em; }
+td input { padding: 3px 6px; font-size: 0.83rem; min-width: 110px; }
+.chips { display: flex; gap: 4px; flex-wrap: wrap; }
+.chip { font: 0.75rem var(--mono); padding: 1px 6px; background: var(--soft); border: 1px solid var(--rule); white-space: nowrap; }
+.acts { display: flex; gap: 4px; }
+.acts button { padding: 2px 8px; font-size: 0.8rem; }
+details { margin-top: 8px; font-size: 0.82rem; }
+details ol { margin: 6px 0 0; padding-left: 1.4em; }
+details li { margin-bottom: 2px; }
+.who { font-family: var(--mono); color: var(--accent); }
+.empty { color: var(--muted); padding: 30px; text-align: center; border: 1px dashed var(--rule); }
+.note { font-size: 0.78rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Figure Data Extractor</h1>
+  <span>Papers in → curves as data, ready for Excel and model training</span>
+  <a href="/labels" style="margin-left:auto;color:var(--accent);font-size:0.9rem">Verify labels</a>
+</header>
+
+<div class="layout">
+  <aside>
+    <form class="panel" id="newrun">
+      <h2>New run</h2>
+      <div class="drop" id="drop" tabindex="0" role="button" aria-label="Choose PDF files">Drop PDF files here, or click to choose</div>
+      <input type="file" id="files" accept="application/pdf" multiple hidden>
+      <div class="files" id="filelist"></div>
+      <label for="arxiv">arXiv ids (optional)</label>
+      <textarea id="arxiv" placeholder="2604.01452 2509.06917"></textarea>
+      <label for="prompt">What should be extracted? (optional)</label>
+      <textarea id="prompt" style="font-family:var(--sans)" placeholder="e.g. mechanical properties of Ti-6Al-4V"></textarea>
+      <div class="hint">Searches tables, curves and text for the properties you name. Leave empty to extract every curve.</div>
+      <label for="askllm">Help reading the request</label>
+      <select id="askllm"><option value="none">Rules only (offline, free)</option>
+        <option value="local">Local model on this computer (free, slower)</option>
+        <option value="claude">Claude API (needs a key, costs credits)</option></select>
+      <label for="planner">Who chooses the skills for each step</label>
+      <select id="planner"><option value="rules">Rules (default: never skips a needed skill)</option>
+        <option value="local">Local model on this computer (fewer unneeded steps)</option></select>
+      <label for="definition">Data definition (optional)</label>
+      <select id="definition"><option value="">None: extract every curve</option></select>
+      <div class="hint" id="defdesc">Without a definition you get every curve with its axes, units and conditions.</div>
+      <label style="display:flex;gap:8px;align-items:center;color:var(--ink)"><input type="checkbox" id="llm"> Ask Claude about legends the rules cannot read</label>
+      <div class="hint">Optional; needs Claude configured on this computer (TODO.md, item 5).</div>
+      <button class="primary" id="start" type="submit">Extract data</button>
+      <div class="err" id="formerr" hidden></div>
+    </form>
+    <div class="panel">
+      <h2>Runs</h2>
+      <ul class="runs" id="runs"><li class="note">No runs yet.</li></ul>
+    </div>
+  </aside>
+
+  <main id="main">
+    <div class="empty">Start a run on the left, or pick an earlier one.</div>
+  </main>
+</div>
+
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+let picked = [], current = null, poll = null, filter = "review", defs = [];
+
+async function api(url, opts) {
+  const r = await fetch(url, opts);
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || `request failed (${r.status})`);
+  return j;
+}
+
+// ---------------- new run
+const drop = $("#drop"), fileInput = $("#files");
+drop.onclick = () => fileInput.click();
+drop.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fileInput.click(); } };
+drop.ondragover = e => { e.preventDefault(); drop.classList.add("over"); };
+drop.ondragleave = () => drop.classList.remove("over");
+drop.ondrop = e => { e.preventDefault(); drop.classList.remove("over"); addFiles(e.dataTransfer.files); };
+fileInput.onchange = () => addFiles(fileInput.files);
+function addFiles(list) {
+  for (const f of list) if (f.name.toLowerCase().endsWith(".pdf")) picked.push(f);
+  $("#filelist").innerHTML = picked.map(f => `• ${esc(f.name)}`).join("<br>");
+}
+$("#definition").onchange = () => {
+  const d = defs.find(d => d.name === $("#definition").value);
+  $("#defdesc").textContent = d ? `${d.description} Target: ${d.target}; inputs: ${d.inputs.join(", ")}.`
+                                : "Without a definition you get every curve with its axes, units and conditions.";
+};
+$("#newrun").onsubmit = async e => {
+  e.preventDefault();
+  const err = $("#formerr"); err.hidden = true;
+  const fd = new FormData();
+  picked.forEach(f => fd.append("files", f));
+  fd.append("arxiv", $("#arxiv").value);
+  fd.append("definition", $("#definition").value);
+  fd.append("llm", $("#llm").checked ? "1" : "0");
+  fd.append("prompt", $("#prompt").value);
+  fd.append("ask_llm", $("#askllm").value);
+  fd.append("planner", $("#planner").value);
+  $("#start").disabled = true;
+  try {
+    const { run_id } = await api("/api/runs", { method: "POST", body: fd });
+    picked = []; $("#filelist").innerHTML = ""; $("#arxiv").value = "";
+    await loadRuns(); openRun(run_id);
+  } catch (x) { err.textContent = x.message; err.hidden = false; }
+  $("#start").disabled = false;
+};
+
+// ---------------- runs
+async function loadRuns() {
+  const runs = await api("/api/runs");
+  $("#runs").innerHTML = runs.length ? runs.map(r => `
+    <li data-id="${esc(r.run_id)}" class="${r.run_id === current ? "on" : ""}">
+      <span>${esc(r.run_id)}<br><span class="note">${esc((r.papers || []).join(", ") || "starting")}${r.definition ? " · " + esc(r.definition) : ""}</span></span>
+      <span class="pill ${esc(r.state)}">${esc(r.state)}</span></li>`).join("") : `<li class="note">No runs yet.</li>`;
+  document.querySelectorAll("#runs li[data-id]").forEach(li => li.onclick = () => openRun(li.dataset.id));
+}
+
+async function openRun(id) {
+  current = id; clearInterval(poll); await loadRuns();
+  await refresh();
+  poll = setInterval(refresh, 2000);
+}
+
+async function refresh() {
+  const st = await api(`/api/runs/${current}`);
+  const p = st.progress || {};
+  const pct = st.state === "done" ? 100 : p.papers ? Math.round(100 * ((p.paper_index - 1) + p.i / Math.max(p.n, 1)) / p.papers) : 3;
+  const c = st.counts || {};
+  const head = `
+    <section class="panel">
+      <div class="status"><h2 style="margin:0">Run ${esc(st.run_id)}</h2><span class="pill ${esc(st.state)}">${esc(st.state)}</span>
+        <div class="bar" aria-label="progress"><div style="width:${pct}%"></div></div></div>
+      <div class="note" style="margin-top:6px">${st.state === "running" && p.paper ? `Paper ${p.paper_index}/${p.papers} (${esc(p.paper)}), figure ${p.i}/${p.n}` : ""}
+        ${st.definition ? "Data definition: " + esc(st.definition) : "No data definition"}${st.error ? " · " + esc(st.error) : ""}</div>
+      ${st.state === "done" ? `
+        <div class="tiles">
+          <div class="tile"><b>${c.papers ?? 0}</b><span>papers</span></div>
+          <div class="tile"><b>${c.figures ?? 0}</b><span>curve figures</span></div>
+          <div class="tile"><b>${c.series ?? 0}</b><span>curves</span></div>
+          <div class="tile"><b>${c.points ?? 0}</b><span>points in Excel</span></div>
+          ${c.dataset_rows !== undefined ? `<div class="tile"><b>${c.dataset_rows}</b><span>dataset rows</span></div>` : ""}
+          ${c.answer_rows !== undefined ? `<div class="tile"><b>${c.answer_accept}/${c.answer_rows}</b><span>answer values accepted</span></div>` : ""}
+          <div class="tile"><b>${c.review ?? 0}</b><span>items to review</span></div>
+        </div>
+        <div class="downloads"><a href="/api/runs/${esc(st.run_id)}/download/xlsx">Download Excel</a>
+          <a href="/api/runs/${esc(st.run_id)}/download/json">Download JSON</a></div>` : ""}
+      <details ${st.state !== "done" ? "open" : ""}><summary>Log</summary><pre class="log">${esc((st.log || []).join("\n"))}</pre></details>
+    </section>`;
+  if (st.state === "done" || st.state === "error") {
+    clearInterval(poll); loadRuns();
+    $("#main").innerHTML = head + `<div id="review"></div>`;
+    renderFigures();
+  } else {
+    $("#main").innerHTML = head;
+  }
+}
+
+// ---------------- the pipeline agent's steps
+function agentTable(a) {
+  const rows = a.steps.map(s => `<tr${s.ok === false ? ' style="color:var(--bad,#b00)"' : ""}><td>${s.i}</td><td><b>${esc(s.skill)}</b></td>
+    <td>${esc(s.target)}</td><td>${esc(s.why)}</td><td>${esc(s.result)}</td><td style="text-align:right">${s.seconds}</td></tr>`).join("");
+  return `<div class="panel"><h2>How the agent worked</h2>
+    <div class="note">Planner: ${esc(a.planner)}. Skills chosen for this goal: ${esc(Object.keys(a.selected || {}).sort().join(", "))}.
+    Each step names the skill it used and why.</div>
+    <div class="tblwrap" style="margin-top:10px"><table><thead><tr><th>#</th><th>Skill</th><th>On</th><th>Why</th><th>Result</th><th>s</th></tr></thead>
+    <tbody>${rows}</tbody></table></div></div>`;
+}
+
+// ---------------- answer to the request
+function answerTable(a) {
+  const q = a.query;
+  const head = `<div class="panel" style="margin-bottom:14px"><h2>Answer: ${esc(q.prompt)}</h2>
+    <div class="note">Understood: ${esc(q.properties.join(", ") || "no known property")}${q.materials.length ? " · material: " + esc(q.materials.join(", ")) : ""}
+      · read by ${esc(q.method)}${q.unmatched && q.unmatched.length ? " · not understood: " + esc(q.unmatched.join(", ")) : ""}</div>
+    ${a.message ? `<div class="err">${esc(a.message)}</div>` : ""}`;
+  if (!a.rows.length) return head + `<div class="empty" style="margin-top:10px">No values found for this request in these papers.</div></div>`;
+  const rows = a.rows.slice(0, 400).map(r => `<tr>
+      <td>${esc(r.paper)}</td><td>${esc(r.property)}</td>
+      <td style="font-variant-numeric:tabular-nums;white-space:nowrap">${esc(+r.value.toPrecision(6))} ${esc(r.unit || "")}${r.uncertainty ? " ± " + esc(r.uncertainty) : ""}</td>
+      <td>${esc(r.sample || "")}${r.versus ? `<div class="note">at ${esc(r.versus)} = ${esc(+(+r.versus_value).toPrecision(5))} ${esc(r.versus_unit || "")}</div>` : ""}</td>
+      <td>${esc(r.source)}<div class="note">${esc(r.location)}</div></td>
+      <td><span class="pill ${esc(r.status)}">${esc(r.status)}</span><div class="note">${r.confidence}</div></td>
+      <td class="note">${esc((r.notes || []).join("; "))}</td></tr>`).join("");
+  return head + `<div class="tblwrap" style="margin-top:10px"><table><thead><tr><th>Paper</th><th>Property</th><th>Value</th><th>Sample / condition</th><th>From</th><th>Status</th><th>Notes</th></tr></thead>
+    <tbody>${rows}</tbody></table></div>${a.rows.length > 400 ? `<div class="note">First 400 of ${a.rows.length}; all are in the Excel 'Answer' sheet.</div>` : ""}</div>`;
+}
+
+// ---------------- review
+async function renderFigures() {
+  const figs = await api(`/api/runs/${current}/figures`);
+  let answer = null;
+  try { answer = await api(`/api/runs/${current}/answer`); } catch (_) {}
+  let agent = null;
+  try { agent = await api(`/api/runs/${current}/agent`); } catch (_) {}
+  if (answer && filter === "review" && !renderFigures.seen) { filter = "answer"; renderFigures.seen = true; }
+  const shown = filter === "review" ? figs.filter(f => f.pending || f.needs_review) : figs;
+  const box = $("#review");
+  box.innerHTML = `
+    <div class="tabs" role="tablist">
+      ${answer ? `<button class="${filter === "answer" ? "on" : ""}" data-f="answer">Answer (${answer.rows.length})</button>` : ""}
+      <button class="${filter === "review" ? "on" : ""}" data-f="review">Needs review (${figs.filter(f => f.pending || f.needs_review).length})</button>
+      <button class="${filter === "all" ? "on" : ""}" data-f="all">All figures (${figs.length})</button>
+      ${agent ? `<button class="${filter === "agent" ? "on" : ""}" data-f="agent">Agent steps (${agent.steps.length})</button>` : ""}</div>
+    ${filter === "agent" && agent ? agentTable(agent)
+      : filter === "answer" && answer ? answerTable(answer)
+      : shown.length ? shown.map(figCard).join("") : `<div class="empty">Nothing to review. Download the Excel above.</div>`}`;
+  box.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { filter = b.dataset.f; renderFigures(); });
+  box.querySelectorAll("[data-act]").forEach(b => b.onclick = () => act(b));
+}
+
+function axis(a) { return a ? `${esc(a.label || "?")}${a.unit ? " [" + esc(a.unit) + "]" : ""}` : "?"; }
+
+function figCard(f) {
+  const rows = f.series.map(s => `
+    <tr data-paper="${esc(f.paper)}" data-figure="${esc(f.figure)}" data-sid="${esc(s.series_id)}">
+      <td><input type="text" value="${esc(s.name || "")}" aria-label="series name" placeholder="(no name)"></td>
+      <td>${axis(s.y)} vs ${axis(s.x)}<div class="note">${s.n_points} points · ${esc(s.kind)}</div></td>
+      <td><div class="chips">${(s.conditions || []).map(c => `<span class="chip" title="${esc(c.source)}">${esc(c.name)}=${esc(c.value)}${c.unit ? " " + esc(c.unit) : ""}</span>`).join("") || '<span class="note">none</span>'}</div>
+          ${s.dataset ? `<div class="note">${esc(s.dataset)}</div>` : ""}${(s.notes || []).length ? `<div class="note">${esc(s.notes.join("; "))}</div>` : ""}</td>
+      <td><span class="pill ${esc(s.status)}">${esc(s.status)}</span><div class="note">${s.confidence}</div></td>
+      <td><div class="acts"><button data-act="approve">Approve</button><button data-act="reject">Reject</button><button data-act="rename">Save name</button></div></td>
+    </tr>`).join("");
+  return `
+    <article class="fig">
+      <div><img loading="lazy" src="/api/runs/${esc(current)}/overlay/${esc(f.paper)}/${esc(f.figure)}" alt="Figure ${esc(f.figure)} of ${esc(f.paper)} with the extracted curves drawn over it"></div>
+      <div style="min-width:0">
+        <h3>${esc(f.paper)} · ${esc(f.figure)}</h3>
+        <div class="meta"><span>page ${f.page}</span><span>method: ${esc(f.tier || "none")}</span>${f.pending ? `<span class="pill review">${f.pending} to review</span>` : ""}</div>
+        ${f.caption ? `<div class="caption">${esc(f.caption)}</div>` : ""}
+        ${f.series.length ? `<div class="tblwrap"><table><thead><tr><th>Name</th><th>Axes</th><th>Conditions</th><th>Status</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>`
+                           : `<div class="note">No curves extracted. ${esc(f.reasons.join("; "))}</div>`}
+        ${f.reasons.length && f.series.length ? `<div class="note" style="margin-top:6px">Flags: ${esc(f.reasons.join("; "))}</div>` : ""}
+        <details><summary>Agent conversation (${f.trace.length} messages)</summary>
+          <ol>${f.trace.map(m => `<li><span class="who">${esc(m.from)} → ${esc(m.to)}</span> ${esc(m.kind)}: ${esc(m.note)}</li>`).join("")}</ol></details>
+      </div>
+    </article>`;
+}
+
+async function act(btn) {
+  const tr = btn.closest("tr");
+  const body = { paper: tr.dataset.paper, figure: tr.dataset.figure, series_id: tr.dataset.sid,
+                 action: btn.dataset.act, name: tr.querySelector("input").value };
+  btn.disabled = true;
+  try { await api(`/api/runs/${current}/review`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); renderFigures(); }
+  catch (x) { btn.disabled = false; btn.textContent = "Failed: retry"; btn.title = x.message; }
+}
+
+// ---------------- boot
+(async () => {
+  defs = await api("/api/definitions");
+  $("#definition").innerHTML += defs.map(d => `<option value="${esc(d.name)}">${esc(d.name.replace(/_/g, " "))}</option>`).join("");
+  await loadRuns();
+})();
+</script>
+</body>
+</html>

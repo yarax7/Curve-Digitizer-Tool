@@ -1,0 +1,25 @@
+[
+  {
+    "file": "fig_p1_1.png",
+    "page": 1,
+    "box_px": [
+      0,
+      0,
+      563,
+      1008
+    ],
+    "raw_box_px": [
+      0,
+      0,
+      563,
+      1008
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "curves",
+    "class_confidence": 1.0,
+    "class_scores": {
+      "curves": 1.0
+    }
+  }
+]

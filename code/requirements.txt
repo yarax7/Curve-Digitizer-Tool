@@ -1,0 +1,23 @@
+# Curve digitizer: curve_digitizer.py, curve_digitizer_gui.py, figure_extractor.py
+# Install:  pip install -r requirements.txt
+# tkinter (the window) ships with Python; on Linux it may need: sudo apt install python3-tk
+
+# --- Required ---------------------------------------------------------------
+numpy
+pillow
+pdfplumber          # reads PDFs: vector plots, page rendering
+openpyxl            # .xlsx export / reopening results
+
+# --- Recommended --------------------------------------------------------------
+scipy               # faster marker detection in images (a slower built-in fallback is used without it)
+rapidocr-onnxruntime  # OCR engine: reads axis numbers and titles on image figures
+
+# --- Figure extraction (Figure dropdown, figure_extractor.py) -------------------
+doclayout-yolo      # DocLayout-YOLO layout model
+torch               # runs the model (uses the Mac GPU via Metal when available)
+huggingface_hub     # downloads the model weights once
+pymupdf             # fast page rendering for the model (pdfplumber is used without it)
+
+# --- Optional alternatives (only if RapidOCR is not used) -----------------------
+# pytesseract       # needs the Tesseract program too (macOS: brew install tesseract)
+# easyocr

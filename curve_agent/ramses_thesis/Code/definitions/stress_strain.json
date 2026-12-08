@@ -1,0 +1,12 @@
+{
+  "name": "stress_strain",
+  "description": "Mechanical response: stress as a function of strain, with test temperature and material when stated. Typical target for predicting tensile behaviour of alloys.",
+  "target": {"name": "stress", "unit": "MPa", "synonyms": ["stress", "σ", "true stress", "engineering stress", "tensile stress", "load"]},
+  "inputs": [
+    {"name": "strain", "unit": "%", "source": "axis", "required": true, "synonyms": ["strain", "ε", "true strain", "engineering strain", "elongation"]},
+    {"name": "temperature", "unit": "°C", "source": "condition", "required": false, "synonyms": ["T", "temperature", "test temperature"]},
+    {"name": "strain rate", "unit": "1/s", "source": "condition", "required": false, "synonyms": ["strain rate", "rate"]},
+    {"name": "material", "source": "condition", "required": false, "quantity": "material", "synonyms": ["material", "alloy", "sample"]}
+  ],
+  "points_per_series": 50
+}

@@ -1,0 +1,448 @@
+{
+  "paper": {
+    "id": "img_1cf9be350336",
+    "title": null,
+    "field": "uploaded"
+  },
+  "figures": [
+    {
+      "figure": "fig_p1_1",
+      "page": 1,
+      "class": "curves",
+      "tier": "C_model",
+      "caption": {
+        "number": null,
+        "text": "",
+        "source": null
+      },
+      "conditions": [],
+      "panels": [
+        {
+          "x": {
+            "label": "(%)",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "y": {
+            "label": "kPa",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "title": null,
+          "panel_label": null
+        }
+      ],
+      "series": [
+        {
+          "series_id": "p1_s1",
+          "panel": 1,
+          "name": null,
+          "kind": "markers",
+          "x": {
+            "label": "(%)",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "y": {
+            "label": "kPa",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "conditions": [],
+          "n_points": 23,
+          "points": [
+            [
+              0.00287138,
+              15.0774
+            ],
+            [
+              0.00343698,
+              34.3251
+            ],
+            [
+              0.00481118,
+              43.0844
+            ],
+            [
+              0.0103615,
+              163.393
+            ],
+            [
+              0.0110754,
+              177.323
+            ],
+            [
+              0.0165657,
+              136.395
+            ],
+            [
+              0.0177144,
+              264.072
+            ],
+            [
+              0.0202486,
+              291.194
+            ],
+            [
+              0.0229828,
+              321.313
+            ],
+            [
+              0.0249721,
+              219.888
+            ],
+            [
+              0.0266556,
+              361.585
+            ],
+            [
+              0.02778,
+              236.844
+            ],
+            [
+              0.0292791,
+              389.446
+            ],
+            [
+              0.0308211,
+              257.107
+            ],
+            [
+              0.0336776,
+              274.885
+            ],
+            [
+              0.0365441,
+              291.835
+            ],
+            [
+              0.0366034,
+              462.137
+            ],
+            [
+              0.038231,
+              475.815
+            ],
+            [
+              0.0395588,
+              490.758
+            ],
+            [
+              0.0396445,
+              309.662
+            ],
+            [
+              0.0428783,
+              328.342
+            ],
+            [
+              0.0460143,
+              345.484
+            ],
+            [
+              0.0697466,
+              322.113
+            ]
+          ],
+          "confidence": 0.65,
+          "status": "review",
+          "notes": []
+        },
+        {
+          "series_id": "p1_s2",
+          "panel": 1,
+          "name": null,
+          "kind": "markers",
+          "x": {
+            "label": "(%)",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "y": {
+            "label": "kPa",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "conditions": [],
+          "n_points": 20,
+          "points": [
+            [
+              0.0224259,
+              317.894
+            ],
+            [
+              0.0245675,
+              336.89
+            ],
+            [
+              0.02521,
+              346.951
+            ],
+            [
+              0.0317205,
+              414.521
+            ],
+            [
+              0.0455553,
+              341.956
+            ],
+            [
+              0.0494297,
+              364.003
+            ],
+            [
+              0.0521943,
+              591.437
+            ],
+            [
+              0.0526702,
+              377.767
+            ],
+            [
+              0.0565387,
+              397.587
+            ],
+            [
+              0.0583622,
+              630.822
+            ],
+            [
+              0.0595294,
+              412.558
+            ],
+            [
+              0.0637019,
+              431.659
+            ],
+            [
+              0.0641874,
+              664.255
+            ],
+            [
+              0.0669715,
+              676.919
+            ],
+            [
+              0.0676675,
+              448.175
+            ],
+            [
+              0.0686847,
+              685.784
+            ],
+            [
+              0.0714688,
+              464.797
+            ],
+            [
+              0.0751096,
+              478.094
+            ],
+            [
+              0.079568,
+              495.478
+            ],
+            [
+              0.083676,
+              509.754
+            ]
+          ],
+          "confidence": 0.65,
+          "status": "review",
+          "notes": []
+        },
+        {
+          "series_id": "p1_s3",
+          "panel": 1,
+          "name": null,
+          "kind": "markers",
+          "x": {
+            "label": "(%)",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "y": {
+            "label": "kPa",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "conditions": [],
+          "n_points": 6,
+          "points": [
+            [
+              0.00293727,
+              41.818
+            ],
+            [
+              0.0177144,
+              170.991
+            ],
+            [
+              0.0264093,
+              228.866
+            ],
+            [
+              0.0409723,
+              318.78
+            ],
+            [
+              0.0615318,
+              421.359
+            ],
+            [
+              0.0773797,
+              487.212
+            ]
+          ],
+          "confidence": 0.65,
+          "status": "review",
+          "notes": []
+        },
+        {
+          "series_id": "p1_s4",
+          "panel": 1,
+          "name": null,
+          "kind": "markers",
+          "x": {
+            "label": "(%)",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "y": {
+            "label": "kPa",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "conditions": [],
+          "n_points": 3,
+          "points": [
+            [
+              0.13501,
+              366.271
+            ],
+            [
+              0.138477,
+              358.349
+            ],
+            [
+              0.150923,
+              350.187
+            ]
+          ],
+          "confidence": 0.65,
+          "status": "review",
+          "notes": []
+        }
+      ],
+      "needs_review": false,
+      "review_reasons": [
+        "panel 1: y axis has 2 unread tick label(s) between the ones found",
+        "legend has a single entry (may be a false positive)"
+      ],
+      "trace": [
+        {
+          "sender": "orchestrator",
+          "to": "figure",
+          "kind": "extract",
+          "content": {},
+          "note": "extract the data from this figure",
+          "t": 1796376781.494996
+        },
+        {
+          "sender": "figure",
+          "to": "context",
+          "kind": "extracted",
+          "content": {
+            "tier": "C_model",
+            "n_series": 4,
+            "round": 0
+          },
+          "note": "extracted with tier C_model, 4 series",
+          "t": 1796376790.519319
+        },
+        {
+          "sender": "context",
+          "to": "checker",
+          "kind": "context_ready",
+          "content": {
+            "n_series": 4
+          },
+          "note": "caption from nowhere; conditions found for 0 of 4 series",
+          "t": 1796376790.519774
+        },
+        {
+          "sender": "checker",
+          "to": "context",
+          "kind": "find_unit",
+          "content": {},
+          "note": "8 axis label(s) without a unit",
+          "t": 1796376790.519808
+        },
+        {
+          "sender": "context",
+          "to": "checker",
+          "kind": "unit_answer",
+          "content": {
+            "found": []
+          },
+          "note": "caption gives no unit",
+          "t": 1796376790.5198221
+        },
+        {
+          "sender": "checker",
+          "to": "checker",
+          "kind": "context_ready",
+          "content": {
+            "found": []
+          },
+          "note": "continuing checks",
+          "t": 1796376790.51983
+        },
+        {
+          "sender": "checker",
+          "to": "dataset",
+          "kind": "checked",
+          "content": {
+            "checks": {
+              "plausibility_issues": 0
+            }
+          },
+          "note": "checks done (0 plausibility issue(s))",
+          "t": 1796376790.51985
+        },
+        {
+          "sender": "dataset",
+          "to": "orchestrator",
+          "kind": "done",
+          "content": {
+            "n_series": 4
+          },
+          "note": "4 series ready (no data definition)",
+          "t": 1796376790.5198631
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "micrographs": []
+}

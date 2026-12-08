@@ -1,0 +1,432 @@
+{
+  "paper": {
+    "id": "img_5f5f724ee191",
+    "title": null,
+    "field": "uploaded"
+  },
+  "figures": [
+    {
+      "figure": "fig_p1_1",
+      "page": 1,
+      "class": "curves",
+      "tier": "C_model",
+      "caption": {
+        "number": null,
+        "text": "",
+        "source": null
+      },
+      "conditions": [],
+      "panels": [
+        {
+          "x": {
+            "label": "Vertical effective stress",
+            "unit": "kPa",
+            "quantity": "stress",
+            "reference": null,
+            "scale": "log"
+          },
+          "y": {
+            "label": "voild ratio e",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "title": null,
+          "panel_label": null
+        }
+      ],
+      "series": [
+        {
+          "series_id": "p1_s1",
+          "panel": 1,
+          "name": null,
+          "kind": "markers",
+          "x": {
+            "label": "Vertical effective stress",
+            "unit": "kPa",
+            "quantity": "stress",
+            "reference": null,
+            "scale": "log"
+          },
+          "y": {
+            "label": "voild ratio e",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "conditions": [],
+          "n_points": 20,
+          "points": [
+            [
+              18.3911,
+              0.624331
+            ],
+            [
+              18.7653,
+              0.567343
+            ],
+            [
+              31.2997,
+              0.567343
+            ],
+            [
+              31.5953,
+              0.616598
+            ],
+            [
+              37.2309,
+              0.614128
+            ],
+            [
+              37.608,
+              0.567051
+            ],
+            [
+              45.159,
+              0.566839
+            ],
+            [
+              63.8793,
+              0.566151
+            ],
+            [
+              64.1137,
+              0.605599
+            ],
+            [
+              72.2663,
+              0.516551
+            ],
+            [
+              74.6388,
+              0.602444
+            ],
+            [
+              76.2393,
+              0.56583
+            ],
+            [
+              123.131,
+              0.56583
+            ],
+            [
+              126.839,
+              0.589327
+            ],
+            [
+              129.751,
+              0.500016
+            ],
+            [
+              145.439,
+              0.496738
+            ],
+            [
+              148.892,
+              0.584888
+            ],
+            [
+              154.291,
+              0.56583
+            ],
+            [
+              241.083,
+              0.564649
+            ],
+            [
+              255.782,
+              0.569865
+            ]
+          ],
+          "confidence": 0.65,
+          "status": "review",
+          "notes": []
+        },
+        {
+          "series_id": "p1_s2",
+          "panel": 1,
+          "name": null,
+          "kind": "markers",
+          "x": {
+            "label": "Vertical effective stress",
+            "unit": "kPa",
+            "quantity": "stress",
+            "reference": null,
+            "scale": "log"
+          },
+          "y": {
+            "label": "voild ratio e",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "conditions": [],
+          "n_points": 13,
+          "points": [
+            [
+              17.1368,
+              0.544379
+            ],
+            [
+              17.2035,
+              0.567312
+            ],
+            [
+              17.2148,
+              0.625227
+            ],
+            [
+              34.1953,
+              0.615353
+            ],
+            [
+              34.3514,
+              0.567267
+            ],
+            [
+              69.0667,
+              0.565903
+            ],
+            [
+              69.2028,
+              0.604158
+            ],
+            [
+              69.2083,
+              0.516483
+            ],
+            [
+              138.015,
+              0.587042
+            ],
+            [
+              138.231,
+              0.565893
+            ],
+            [
+              138.433,
+              0.497514
+            ],
+            [
+              274.585,
+              0.565784
+            ],
+            [
+              276.627,
+              0.474607
+            ]
+          ],
+          "confidence": 0.65,
+          "status": "review",
+          "notes": []
+        },
+        {
+          "series_id": "p1_s3",
+          "panel": 1,
+          "name": null,
+          "kind": "markers",
+          "x": {
+            "label": "Vertical effective stress",
+            "unit": "kPa",
+            "quantity": "stress",
+            "reference": null,
+            "scale": "log"
+          },
+          "y": {
+            "label": "voild ratio e",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "conditions": [],
+          "n_points": 8,
+          "points": [
+            [
+              17.4628,
+              0.542848
+            ],
+            [
+              17.9726,
+              0.544216
+            ],
+            [
+              34.3242,
+              0.474631
+            ],
+            [
+              34.5587,
+              0.532486
+            ],
+            [
+              69.209,
+              0.474565
+            ],
+            [
+              138.624,
+              0.474548
+            ],
+            [
+              243.239,
+              0.473035
+            ],
+            [
+              265.294,
+              0.473264
+            ]
+          ],
+          "confidence": 0.65,
+          "status": "review",
+          "notes": []
+        },
+        {
+          "series_id": "p1_s4",
+          "panel": 1,
+          "name": null,
+          "kind": "markers",
+          "x": {
+            "label": "Vertical effective stress",
+            "unit": "kPa",
+            "quantity": "stress",
+            "reference": null,
+            "scale": "log"
+          },
+          "y": {
+            "label": "voild ratio e",
+            "unit": null,
+            "quantity": null,
+            "reference": null,
+            "scale": "linear"
+          },
+          "conditions": [],
+          "n_points": 7,
+          "points": [
+            [
+              115.396,
+              0.591896
+            ],
+            [
+              126.289,
+              0.500845
+            ],
+            [
+              155.539,
+              0.495225
+            ],
+            [
+              176.109,
+              0.580666
+            ],
+            [
+              234.724,
+              0.572658
+            ],
+            [
+              236.476,
+              0.472783
+            ],
+            [
+              258.911,
+              0.478961
+            ]
+          ],
+          "confidence": 0.65,
+          "status": "review",
+          "notes": []
+        }
+      ],
+      "needs_review": false,
+      "review_reasons": [
+        "panel 1: y axis has 3 unread tick label(s) between the ones found",
+        "legend has a single entry (may be a false positive)"
+      ],
+      "trace": [
+        {
+          "sender": "orchestrator",
+          "to": "figure",
+          "kind": "extract",
+          "content": {},
+          "note": "extract the data from this figure",
+          "t": 1796498393.5638
+        },
+        {
+          "sender": "figure",
+          "to": "context",
+          "kind": "extracted",
+          "content": {
+            "tier": "C_model",
+            "n_series": 4,
+            "round": 0
+          },
+          "note": "extracted with tier C_model, 4 series",
+          "t": 1796498404.233151
+        },
+        {
+          "sender": "context",
+          "to": "checker",
+          "kind": "context_ready",
+          "content": {
+            "n_series": 4
+          },
+          "note": "caption from nowhere; conditions found for 0 of 4 series",
+          "t": 1796498404.233378
+        },
+        {
+          "sender": "checker",
+          "to": "context",
+          "kind": "find_unit",
+          "content": {},
+          "note": "4 axis label(s) without a unit",
+          "t": 1796498404.233396
+        },
+        {
+          "sender": "context",
+          "to": "checker",
+          "kind": "unit_answer",
+          "content": {
+            "found": []
+          },
+          "note": "caption gives no unit",
+          "t": 1796498404.233407
+        },
+        {
+          "sender": "checker",
+          "to": "checker",
+          "kind": "context_ready",
+          "content": {
+            "found": []
+          },
+          "note": "continuing checks",
+          "t": 1796498404.2334132
+        },
+        {
+          "sender": "checker",
+          "to": "dataset",
+          "kind": "checked",
+          "content": {
+            "checks": {
+              "plausibility_issues": 0
+            }
+          },
+          "note": "checks done (0 plausibility issue(s))",
+          "t": 1796498404.233432
+        },
+        {
+          "sender": "dataset",
+          "to": "orchestrator",
+          "kind": "done",
+          "content": {
+            "n_series": 4
+          },
+          "note": "4 series ready (no data definition)",
+          "t": 1796498404.233439
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "micrographs": []
+}

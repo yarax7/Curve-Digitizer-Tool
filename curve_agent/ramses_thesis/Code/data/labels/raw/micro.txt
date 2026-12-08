@@ -1,0 +1,64 @@
+# Provisional model labels for micrograph scale bars (micro_test_*.png): the scale labels printed in each figure.
+# figure | labels printed (; separated, in nm-free text as printed) or none | kind
+# kind: micrograph (sizing makes sense: particles/grains/precipitates), mixed (micrograph + chart/schematic),
+#       map (EBSD/EDS/colour map), not (schematic, render, photo, chart)
+1209.4546/fig_p26_1 | 20 µm | mixed
+1209.4546/fig_p26_2 | 20 µm | micrograph
+1209.4546/fig_p27_1 | 20 µm | micrograph
+1209.4546/fig_p28_1 | 200 nm | micrograph
+1209.4546/fig_p29_1 | 20 µm | micrograph
+1209.4546/fig_p29_2 | 20 µm | micrograph
+1209.4546/fig_p32_1 | 20 µm | mixed
+1209.4546/fig_p33_2 | 20 µm | micrograph
+1209.4546/fig_p34_2 | 5 µm | micrograph
+1209.4546/fig_p36_1 | 500 nm | mixed
+1605.04251/fig_p18_1 | 25 mm | not
+1605.04251/fig_p19_1 | none | not
+1605.04251/fig_p19_2 | 10 µm; 5 µm | mixed
+1605.04251/fig_p22_1 | 500 µm; 90 µm | map
+1605.04251/fig_p23_1 | 2000 µm; 50 µm | micrograph
+1605.04251/fig_p23_2 | 90 µm | map
+1605.04251/fig_p23_3 | 90 µm | map
+1605.04251/fig_p24_1 | 50 µm; 20 µm | micrograph
+1605.04251/fig_p24_2 | 100 nm | micrograph
+1605.04251/fig_p25_1 | 100 nm; 40 nm | mixed
+1605.04251/fig_p26_1 | 300 nm | micrograph
+1707.01920/fig_p12_1 | 0.5 µm; 0.2 µm; 300 µm; 400 nm | micrograph
+1707.01920/fig_p14_1 | none | not
+1707.01920/fig_p16_1 | 50 nm | micrograph
+1707.01920/fig_p18_1 | 20 nm | micrograph
+1707.01920/fig_p19_1 | 20 nm | mixed
+1707.01920/fig_p22_2 | 0.05 µm | mixed
+1707.01920/fig_p25_3 | none | not
+1707.01920/fig_p40_1 | 200 nm | micrograph
+1707.01920/fig_p41_1 | 1 µm; 0.5 µm | micrograph
+1707.01920/fig_p42_1 | none | not
+1707.01920/fig_p43_1 | 0.2 µm; 2 µm; 0.5 µm | micrograph
+1707.01920/fig_p44_1 | 1 µm; 2 µm | micrograph
+1707.01920/fig_p47_1 | 10 µm | micrograph
+1707.01920/fig_p51_1 | 50 µm | mixed
+1707.01920/fig_p66_1 | 50 µm | map
+1707.01920/fig_p66_2 | 50 µm | map
+1707.01920/fig_p67_1 | 5 µm; 500 nm | micrograph
+1707.01920/fig_p73_1 | 100 µm | micrograph
+1707.01920/fig_p75_1 | none | mixed
+1707.01920/fig_p77_1 | 100 µm | micrograph
+1712.09177/fig_p18_1 | 20 µm | micrograph
+1712.09177/fig_p19_1 | 20 µm | micrograph
+1712.09177/fig_p19_2 | 1 mm | micrograph
+1712.09177/fig_p22_1 | 1 µm | mixed
+1712.09177/fig_p23_1 | 1 µm | micrograph
+1712.09177/fig_p24_1 | 10 µm | micrograph
+1712.09177/fig_p25_1 | 10 µm | map
+1712.09177/fig_p27_1 | 25 µm; 10 µm | micrograph
+1712.09177/fig_p28_1 | 100 µm; 10 µm | micrograph
+2312.03308/fig_p7_1 | 500 µm; 5 nm | mixed
+2312.03308/fig_p11_1 | 13 nm; 20 µm | not
+2405.08900/fig_p11_1 | none | not
+2405.08900/fig_p15_1 | none | not
+2405.08900/fig_p27_1 | 200 µm; 20 µm | micrograph
+2405.08900/fig_p28_1 | 500 µm | map
+2405.08900/fig_p34_1 | none | not
+2405.08900/fig_p40_1 | none | not
+2505.00401/fig_p12_1 | none | not
+2511.10108/fig_p21_1 | 100 µm; 5 µm; 2 µm; 30 nm; 3 nm | mixed

@@ -1,0 +1,27 @@
+{
+ "papers": [
+  "Zeng_2010"
+ ],
+ "definition": null,
+ "prompt": "JSC material specific information",
+ "planner": "rules",
+ "skills_used": {
+  "paper-intake": 1,
+  "figure-finding": 1,
+  "table-extraction": 1,
+  "property-request": 1,
+  "quality-review": 1,
+  "dataset-builder": 1
+ },
+ "finished": "2026-11-20T10:37:48",
+ "counts": {
+  "papers": 1,
+  "figures": 0,
+  "series": 0,
+  "points": 0,
+  "review": 0,
+  "tables": 0,
+  "answer_rows": 0,
+  "answer_accept": 0
+ }
+}

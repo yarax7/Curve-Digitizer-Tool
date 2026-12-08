@@ -1,0 +1,422 @@
+{
+  "figure": "img_5f5f724ee191/fig_p1_1",
+  "size": [
+    670,
+    590
+  ],
+  "panels": [
+    {
+      "title": null,
+      "panel_label": null,
+      "x": {
+        "label": "Vertical effective stress (kPa)",
+        "label_name": "Vertical effective stress",
+        "unit": "kPa",
+        "tick_labels": [
+          {
+            "text": "10",
+            "value": 10.0,
+            "px": 78.3,
+            "box": [
+              67.0,
+              389.4,
+              89.6,
+              409.1
+            ],
+            "kept": true,
+            "ocr_conf": 0.875
+          },
+          {
+            "text": "100",
+            "value": 100.0,
+            "px": 364.3,
+            "box": [
+              348.4,
+              389.9,
+              380.2,
+              409.1
+            ],
+            "kept": true,
+            "ocr_conf": 0.909
+          },
+          {
+            "text": "1000",
+            "value": 1000.0,
+            "px": 649.9,
+            "box": [
+              630.6,
+              389.9,
+              669.2,
+              408.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.94
+          }
+        ],
+        "step": null,
+        "step_uniform": false,
+        "missing_ticks": 0,
+        "scale": "log",
+        "calibration": {
+          "a": 285.796875,
+          "b": -207.42083333333338,
+          "r2": 1.0,
+          "rmse_px": 0.099
+        }
+      },
+      "y": {
+        "label": "voild ratio e",
+        "label_name": "voild ratio e",
+        "unit": null,
+        "tick_labels": [
+          {
+            "text": "0.64",
+            "value": 0.64,
+            "px": 13.8,
+            "box": [
+              24.3,
+              4.2,
+              67.4,
+              23.5
+            ],
+            "kept": true,
+            "ocr_conf": 0.848
+          },
+          {
+            "text": "0.62",
+            "value": 0.62,
+            "px": 53.6,
+            "box": [
+              25.1,
+              43.1,
+              67.4,
+              64.1
+            ],
+            "kept": true,
+            "ocr_conf": 0.696
+          },
+          {
+            "text": "0.6",
+            "value": 0.6,
+            "px": 93.8,
+            "box": [
+              33.5,
+              83.3,
+              67.0,
+              104.3
+            ],
+            "kept": true,
+            "ocr_conf": 0.842
+          },
+          {
+            "text": "0.58",
+            "value": 0.58,
+            "px": 132.5,
+            "box": [
+              25.7,
+              122.3,
+              67.0,
+              142.8
+            ],
+            "kept": true,
+            "ocr_conf": 0.77
+          },
+          {
+            "text": "0.5",
+            "value": 0.5,
+            "px": 290.6,
+            "box": [
+              32.7,
+              279.7,
+              67.0,
+              301.5
+            ],
+            "kept": true,
+            "ocr_conf": 0.864
+          },
+          {
+            "text": "0.48",
+            "value": 0.48,
+            "px": 332.3,
+            "box": [
+              24.3,
+              322.0,
+              66.2,
+              342.5
+            ],
+            "kept": true,
+            "ocr_conf": 0.86
+          },
+          {
+            "text": "0.46",
+            "value": 0.46,
+            "px": 370.6,
+            "box": [
+              24.3,
+              360.5,
+              66.2,
+              380.6
+            ],
+            "kept": true,
+            "ocr_conf": 0.856
+          }
+        ],
+        "step": 0.02,
+        "step_uniform": true,
+        "missing_ticks": 3,
+        "scale": "linear",
+        "calibration": {
+          "a": -1982.8678619604289,
+          "b": 1282.9664006294954,
+          "r2": 0.99998,
+          "rmse_px": 0.604
+        }
+      },
+      "annotations": [],
+      "plot_box": [
+        66.7,
+        -15.9,
+        661.5,
+        400.3
+      ]
+    }
+  ],
+  "legend": {
+    "present": true,
+    "entries": [
+      {
+        "text": "Test 1 -- - - Test 2",
+        "box": [
+          301.9,
+          464.8,
+          477.4,
+          484.1
+        ],
+        "swatch": {
+          "bbox": [
+            254,
+            470,
+            299,
+            480
+          ],
+          "color": [
+            78,
+            75,
+            75
+          ]
+        }
+      }
+    ]
+  },
+  "confidence": 0.864,
+  "warnings": [
+    "panel 1: y axis has 3 unread tick label(s) between the ones found",
+    "legend has a single entry (may be a false positive)"
+  ],
+  "_labels": [
+    {
+      "text": "Vertical effective stress (kPa)",
+      "box": [
+        219.8,
+        420.4,
+        503.8,
+        438.9
+      ],
+      "role": "label"
+    },
+    {
+      "text": "voild ratio e",
+      "box": [
+        4.0,
+        115.7,
+        18.3,
+        262.7
+      ],
+      "role": "label"
+    }
+  ],
+  "_ocr": {
+    "main": [
+      {
+        "text": "0.64",
+        "box": [
+          24.3,
+          4.2,
+          67.4,
+          23.5
+        ],
+        "conf": 0.848
+      },
+      {
+        "text": "0.62",
+        "box": [
+          25.1,
+          43.1,
+          67.4,
+          64.1
+        ],
+        "conf": 0.696
+      },
+      {
+        "text": "0.6",
+        "box": [
+          33.5,
+          83.3,
+          67.0,
+          104.3
+        ],
+        "conf": 0.842
+      },
+      {
+        "text": "0 0.58",
+        "box": [
+          5.0,
+          122.3,
+          67.0,
+          142.8
+        ],
+        "conf": 0.77
+      },
+      {
+        "text": "o . 56\nO. 56",
+        "box": [
+          0.0,
+          141.5,
+          68.7,
+          198.9
+        ],
+        "conf": 0.631
+      },
+      {
+        "text": "ca 0.54\nPTOA",
+        "box": [
+          0.0,
+          198.9,
+          68.7,
+          263.4
+        ],
+        "conf": 0.741
+      },
+      {
+        "text": "0.5",
+        "box": [
+          32.7,
+          279.7,
+          67.0,
+          301.5
+        ],
+        "conf": 0.864
+      },
+      {
+        "text": "0.48",
+        "box": [
+          24.3,
+          322.0,
+          66.2,
+          342.5
+        ],
+        "conf": 0.86
+      },
+      {
+        "text": "▲",
+        "box": [
+          139.4,
+          335.0,
+          156.2,
+          345.9
+        ],
+        "conf": 0.633
+      },
+      {
+        "text": "0.46",
+        "box": [
+          24.3,
+          360.5,
+          66.2,
+          380.6
+        ],
+        "conf": 0.856
+      },
+      {
+        "text": "10",
+        "box": [
+          67.0,
+          389.4,
+          89.6,
+          409.1
+        ],
+        "conf": 0.875
+      },
+      {
+        "text": "100",
+        "box": [
+          348.4,
+          389.9,
+          380.2,
+          409.1
+        ],
+        "conf": 0.909
+      },
+      {
+        "text": "1000",
+        "box": [
+          630.6,
+          389.9,
+          669.2,
+          408.7
+        ],
+        "conf": 0.94
+      },
+      {
+        "text": "Vertical effective stress (kPa)",
+        "box": [
+          219.8,
+          420.4,
+          503.8,
+          438.9
+        ],
+        "conf": 0.997
+      },
+      {
+        "text": "Test 1 -- - - Test 2",
+        "box": [
+          301.9,
+          464.8,
+          477.4,
+          484.1
+        ],
+        "conf": 0.936
+      },
+      {
+        "text": "Fig. 5. Plot of e versus p for JSC-1A",
+        "box": [
+          140.3,
+          521.3,
+          533.1,
+          544.4
+        ],
+        "conf": 0.999
+      }
+    ],
+    "rot": [
+      {
+        "text": "voild ratio e",
+        "box": [
+          4.0,
+          115.7,
+          18.3,
+          262.7
+        ],
+        "conf": 0.998
+      }
+    ],
+    "rot_strips": [
+      [
+        0,
+        0,
+        24,
+        483
+      ]
+    ]
+  }
+}

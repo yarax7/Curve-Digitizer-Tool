@@ -1,0 +1,45 @@
+{
+  "paper": {
+    "id": "img_fce42a16f5cd",
+    "title": null,
+    "field": "uploaded"
+  },
+  "figures": [
+    {
+      "figure": "fig_p1_1",
+      "page": 1,
+      "class": "curves",
+      "tier": null,
+      "caption": null,
+      "conditions": [],
+      "panels": [],
+      "series": [],
+      "needs_review": false,
+      "review_reasons": [
+        "no tier produced data: M: Step 2 found no panel with both axes; C: Step 2 found no panel with both axes"
+      ],
+      "trace": [
+        {
+          "sender": "orchestrator",
+          "to": "figure",
+          "kind": "extract",
+          "content": {},
+          "note": "extract the data from this figure",
+          "t": 1796374640.6955478
+        },
+        {
+          "sender": "figure",
+          "to": "orchestrator",
+          "kind": "no_data",
+          "content": {
+            "reason": "M: Step 2 found no panel with both axes; C: Step 2 found no panel with both axes"
+          },
+          "note": "no tier produced data: M: Step 2 found no panel with both axes; C: Step 2 found no panel with both axes",
+          "t": 1796374646.689868
+        }
+      ]
+    }
+  ],
+  "tables": [],
+  "micrographs": []
+}

@@ -1,0 +1,12 @@
+{
+  "name": "battery_voltage_capacity",
+  "description": "Battery charge/discharge curves: cell voltage as a function of specific capacity, per cycle number and C-rate. Typical target for capacity-fade models.",
+  "target": {"name": "voltage", "unit": "V", "synonyms": ["E", "V", "voltage", "potential", "cell voltage"]},
+  "inputs": [
+    {"name": "specific capacity", "unit": "mAh/g", "source": "axis", "required": true, "synonyms": ["capacity", "specific capacity", "Q"]},
+    {"name": "cycle", "source": "condition", "required": false, "synonyms": ["cycle", "cycle number"]},
+    {"name": "C-rate", "source": "condition", "required": false, "synonyms": ["C-rate", "rate"]},
+    {"name": "material", "source": "condition", "required": false, "quantity": "material", "synonyms": ["material", "cathode", "anode"]}
+  ],
+  "points_per_series": 60
+}

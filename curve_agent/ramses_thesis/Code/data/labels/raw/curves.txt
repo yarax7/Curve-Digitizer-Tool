@@ -1,0 +1,97 @@
+# Provisional model labels for Step 2/3 output, from review cards (data/labels/sheets/cards_*.png).
+# figure | calib | true | found | spurious | splits | values_ok | named_ok | named_wrong | legend_curves | x_unit | y_unit | note
+#  calib         y = predicted tick lines sit on the printed ticks for every data axis; p = some axes; n = none
+#  true          real data series in the figure (curves, marker sets, fitted lines with data meaning)
+#  found         true series that were extracted (at least about half of their length)
+#  spurious      extracted series that are not data (frame, arrows, legend swatches, text, insets' decoration)
+#  splits        extra series that are pieces of a curve already counted (fragmentation)
+#  values_ok     found series whose values are right (correct axis calibration and on the curve)
+#  named_ok / named_wrong   series whose name matches / contradicts the legend
+#  legend_curves true series that have a legend entry (the most that could be named)
+#  x_unit/y_unit y = unit printed on the axis and read correctly; n = printed but missed or wrong; - = none printed
+#  note may say merged=N: N true series of identical style extracted as one series (found, but not separated)
+# Series precision is computed as (extracted - spurious) / extracted, with "extracted" from the Step 3 JSON.
+0709.0266/fig_p5_1 | p | 10 | 10 | 1 | 7 | 5 | 0 | 0 | 10 | y | y | right-axis ε' curves converted with the left axis; legend not matched
+1305.2876/fig_p10_1 | y | 3 | 3 | 1 | 0 | 3 | 0 | 0 | 2 | - | - | legend 304/316 not matched to the markers
+1305.2876/fig_p5_1 | y | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 | y | y | ~40 repeated scans in 2 colours, extracted as 2 series (one per material, same as the paper's grouping); y is log10(mA)
+1305.2876/fig_p6_1 | y | 3 | 3 | 1 | 0 | 3 | 0 | 0 | 2 | - | - | legend box extracted as a line
+1305.2876/fig_p7_1 | y | 3 | 3 | 1 | 0 | 3 | 0 | 0 | 2 | - | - | same layout as p6
+1305.2876/fig_p8_1 | y | 3 | 3 | 1 | 0 | 3 | 0 | 0 | 2 | - | - | same layout as p6
+1305.2876/fig_p9_1 | y | 3 | 3 | 1 | 0 | 3 | 0 | 0 | 2 | - | - | same layout as p6
+1506.03583/fig_p16_1 | y | 4 | 4 | 1 | 0 | 4 | 0 | 0 | 4 | - | - | merged=4 (same black line); inline labels γ=… not used; tick marks extracted as markers
+1506.03583/fig_p17_1 | y | 4 | 4 | 1 | 0 | 4 | 0 | 1 | 4 | - | - | merged=4; the merged line named 'γ = 0.02'; tick marks extracted as markers
+1605.05477/fig_p24_1 | p | 78 | 0 | 0 | 0 | 0 | 0 | 0 | 78 | n | n | 6 panels x 13 pale curves; only 4 short fragments traced; units misread (Q for Ω)
+1909.06572/fig_p15_1 | n | 40 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 5x8 grid of histograms; axes of most panels not found; 4 fragments
+1909.06572/fig_p18_2 | y | 4 | 4 | 0 | 2 | 4 | 4 | 0 | 4 | n | - | x 'Number of Clusters, K' read with unit K (kelvin) although no unit is printed
+1909.06572/fig_p25_2 | y | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 0 | - | - | y label lost its first letter ('alinski')
+2102.02006/fig_p11_1 | p | 7 | 0 | 4 | 0 | 0 | 0 | 3 | 4 | y | n | labelled big markers not traced; traces follow the ellipse and arrows; names from legend put on non-data
+2102.02006/fig_p4_2 | p | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | y | y | dense semi-transparent markers + dotted fits: only a 2-point fragment traced
+2102.02006/fig_p5_1 | p | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | y | y | same as p4_2
+2102.02006/fig_p6_1 | p | 15 | 4 | 1 | 4 | 4 | 4 | 0 | 15 | y | n | Bode panel not extracted; Nyquist series emitted twice (identical point counts); C8 read as Cg
+2102.02006/fig_p7_1 | p | 18 | 6 | 1 | 5 | 5 | 5 | 1 | 18 | y | n | Bode panel not extracted; each Nyquist series emitted twice, one copy with another name
+2106.09188/fig_p12_1 | y | 8 | 8 | 0 | 0 | 8 | 0 | 0 | 8 | - | y | legend lines (solid/dash-dot/dashed/dotted) not matched to names
+2106.09188/fig_p6_1 | y | 3 | 3 | 0 | 0 | 3 | 0 | 0 | 0 | y | - | markers, fitted line and confidence band all extracted; y label θ_C read as 'C'
+2205.03349/fig_p5_4 | y | 8 | 8 | 0 | 8 | 8 | 8 | 0 | 8 | - | - | each MF/MB series extracted twice: as markers and as the connecting line
+2205.03349/fig_p6_2 | y | 4 | 4 | 0 | 4 | 4 | 4 | 0 | 4 | - | - | same as p5_4
+2206.12658/fig_p4_1 | y | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | - | y | clean single stress-strain curve, image tracing
+2302.01930/fig_p16_1 | p | 4 | 3 | 1 | 0 | 2 | 0 | 0 | 3 | n | - | panel (a) not calibrated; ᾱ on the right axis converted with the left one; 'N [Cycle]' read as '(b)'
+2302.01930/fig_p18_1 | y | 8 | 8 | 4 | 14 | 8 | 0 | 0 | 8 | n | - | markers and connecting lines extracted separately; legend glyphs not matched; x label read as panel letter
+2302.01930/fig_p19_1 | p | 6 | 1 | 1 | 0 | 1 | 0 | 0 | 6 | n | - | panel (a) y axis not found, its 4 series lost
+2302.01930/fig_p20_1 | y | 20 | 10 | 5 | 40 | 10 | 0 | 0 | 10 | n | - | main curves found, insets not; markers/lines split; legend glyphs not matched
+2302.01930/fig_p23_1 | p | 18 | 16 | 3 | 6 | 0 | 0 | 0 | 18 | n | n | y axis is log (10^2..10^3) but read as linear from only 2 tick labels: all y values wrong; MPa missed
+2302.01930/fig_p23_2 | y | 16 | 14 | 3 | 29 | 14 | 0 | 0 | 16 | n | n | log-log read right; [MPa] missed; heavy splitting
+2401.13468/fig_p12_1 | y | 10 | 4 | 0 | 0 | 4 | 0 | 0 | 0 | y | n | marker series by phase only partly traced; panel (b) unit Å^3 missed
+2610.04713/fig_p18_1 | p | 6 | 0 | 2 | 0 | 0 | 0 | 1 | 6 | n | - | histograms in (a)(b) not traced; traces run through the scatter cloud of (c); legend text read reversed
+2610.04797/fig_p7_2 | y | 5 | 5 | 0 | 3 | 4 | 5 | 0 | 5 | - | - | noisy overlapping traces; Co2+/Co3+ partly mixed; x label missing in the figure
+2610.04903/fig_p6_1 | y | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | y | y | 8 maps + 2 small plots; plot axes calibrated but their series not traced
+2610.04903/fig_p7_2 | y | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | y | - | markers and line of one series emitted separately
+2610.04958/fig_p33_1 | p | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | y | - | 2D intensity maps (should not be class curves); traces are noise
+2610.04958/fig_p37_1 | p | 0 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | y | - | 2D maps; 26 spurious traces named from panel text
+2610.05133/fig_p76_1 | p | 12 | 1 | 0 | 11 | 1 | 0 | 2 | 8 | n | n | only the tail of one curve in (d) traced, in 12 pieces; units in axis titles missed
+2610.05133/fig_p80_1 | n | 24 | 0 | 3 | 0 | 0 | 0 | 0 | 20 | n | n | six dense panels, x axes not calibrated; 3 four-point fragments
+2610.05363/fig_p18_1 | p | 30 | 22 | 2 | 4 | 16 | 4 | 4 | 14 | y | n | 6 panels; (a) 4 tiny subpanels not calibrated; labels mislead names ('on Tc', 'T=0'); bands as areas
+2610.05436/fig_p14_1 | p | 18 | 6 | 0 | 0 | 6 | 3 | 0 | 18 | y | n | 3x3 grid; only top row extracted (other rows' y axes not found); 'mean radius (nm)' unit missed
+2610.05496/fig_p4_1 | p | 4 | 2 | 1 | 1 | 1 | 0 | 0 | 0 | y | y | phase-diagram lines; panel 2 axes misread from annotation text
+2610.05496/fig_p6_1 | n | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | - | - | contour maps (not curves); one spurious trace
+2610.05496/fig_p7_1 | y | 7 | 6 | 0 | 7 | 6 | 3 | 4 | 7 | y | n | inline end labels used as names, some OCR garbage; second panel y read as unit C
+2610.05710/fig_p9_1 | p | 5 | 1 | 0 | 1 | 1 | 0 | 0 | 4 | - | - | panel (a) log y axis not found: 4 series lost; (b) ×1e-16 multiplier visible, values ok
+2610.05714/fig_p11_1 | p | 6 | 3 | 0 | 30 | 3 | 0 | 0 | 0 | - | n | colour-mapped bands split into dozens of marker groups; panel (a) not extracted
+2610.05844/fig_p28_1 | p | 12 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | - | - | 6 small panels; only one panel's axes found
+2610.05844/fig_p43_1 | y | 7 | 1 | 0 | 0 | 1 | 0 | 0 | 6 | - | - | 3 stacked panels; only the top one calibrated; 2θ (°) unit not read
+2610.05844/fig_p46_1 | y | 9 | 1 | 0 | 0 | 1 | 0 | 0 | 8 | - | - | same layout as p43_1
+2610.05844/fig_p8_1 | y | 16 | 16 | 0 | 16 | 16 | 0 | 0 | 0 | - | - | 8 panels x 2 series, all found; markers and lines emitted separately
+2610.05849/fig_p16_1 | n | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 2 | n | y | x axes not calibrated; 2- and 7-point fragments
+2610.05905/fig_p16_1 | y | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | n | n | phase-map regions (not curves); traces follow region boundaries; unit 10^12 cm^-2 misread
+2610.06158/fig_p5_2 | p | 18 | 2 | 1 | 0 | 2 | 0 | 0 | 18 | n | n | 3 panels x 6 series with error bars, faint colours; units meV/atom etc. missed
+2610.06158/fig_p8_1 | y | 3 | 3 | 0 | 0 | 2 | 2 | 1 | 3 | - | - | 250 cfgs (orange) traced as red and left unnamed; 500 cfgs follows the error bar at the end
+2610.06173/fig_p22_1 | p | 11 | 8 | 0 | 0 | 8 | 0 | 0 | 0 | - | y | (a) categorical strip plot not extracted; scatter groups in (b)(c) found by colour
+2610.06173/fig_p23_2 | p | 8 | 2 | 2 | 0 | 0 | 0 | 2 | 2 | - | n | (c) strip plot not extracted; (d) histograms extracted but x calibration wrong (eV unit missed)
+2610.06173/fig_p28_1 | y | 4 | 4 | 0 | 0 | 4 | 0 | 0 | 4 | - | - | 4 lines found; legend (line colours) not matched; (b) is a confusion matrix, correctly ignored
+2610.06173/fig_p32_4 | y | 3 | 3 | 1 | 5 | 3 | 0 | 0 | 0 | - | - | markers, lines and bands of 3 series emitted separately; heat map ignored
+2610.06173/fig_p7_1 | p | 12 | 0 | 1 | 0 | 0 | 0 | 1 | 12 | - | n | grey scatter + median lines + coloured markers; one 14-point trace named from legend
+2610.06283/fig_p11_3 | y | 14 | 9 | 0 | 0 | 9 | 8 | 0 | 14 | y | n | 7 adsorbates x 2 panels; panel (b) mostly lost; one-letter-off names mostly right
+2610.06696/fig_p6_1 | p | 18 | 6 | 0 | 4 | 6 | 2 | 2 | 18 | - | y | only the first panel; DFT markers named, k.p lines mostly unnamed; two names swapped
+1209.4546/fig_p30_1 | p | 4 | 2 | 0 | 0 | 2 | 0 | 0 | 0 | - | - | 4 XRD patterns; top panels' y axes not found
+1209.4546/fig_p35_1 | p | 12 | 3 | 0 | 2 | 3 | 1 | 3 | 12 | n | n | only panel (d) traced; most traces named 'Method B'; equation text used as a name; mm-2 read as mm2
+1209.4546/fig_p38_1 | y | 4 | 3 | 0 | 0 | 3 | 2 | 1 | 3 | y | n | fit line traced and named 'Method A'; 'MPa' read as 'MP'
+1605.04251/fig_p20_1 | p | 16 | 4 | 1 | 0 | 4 | 0 | 0 | 12 | y | y | only panel A (4 curves) traced; marker panels B-D not extracted
+1605.04251/fig_p21_1 | y | 9 | 3 | 0 | 0 | 3 | 0 | 0 | 9 | y | y | merged=9: three black curves per panel traced as one
+1707.01920/fig_p28_1 | y | 5 | 1 | 0 | 0 | 1 | 0 | 0 | 5 | y | y | black curves: only Si traced
+1707.01920/fig_p34_1 | y | 5 | 0 | 8 | 0 | 0 | 0 | 4 | 5 | - | y | stacked bars: traces follow bar edges, legend names put on them; black curve not traced
+1707.01920/fig_p37_1 | y | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | - | - | clean single curve
+1707.01920/fig_p45_1 | p | 6 | 1 | 0 | 0 | 0 | 0 | 1 | 6 | n | n | black curves of one style family: trace jumps between f curves; named from a region label
+1707.01920/fig_p46_2 | y | 8 | 1 | 0 | 0 | 1 | 0 | 0 | 5 | y | n | grey markers not traced; one black line found
+1707.01920/fig_p52_1 | y | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 4 | y | - | black lines cross: the one trace switches lines at the crossing
+1707.01920/fig_p56_1 | y | 3 | 2 | 0 | 0 | 2 | 2 | 0 | 3 | y | n | black dashed series lost; mm3 read without N.m
+1707.01920/fig_p58_1 | y | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 4 | y | y | old scanned black plot; the one trace hops between curves
+1707.01920/fig_p59_1 | y | 4 | 3 | 0 | 0 | 3 | 3 | 0 | 4 | y | n | black AFe3 series lost; coloured ones right
+1707.01920/fig_p62_1 | y | 3 | 1 | 0 | 0 | 1 | 0 | 0 | 3 | y | - | log x read right; two black series lost
+1712.09177/fig_p21_1 | y | 8 | 7 | 0 | 0 | 7 | 7 | 0 | 8 | y | y | vector bars; one white bar series not extracted
+1712.09177/fig_p25_2 | y | 6 | 6 | 0 | 6 | 6 | 6 | 0 | 6 | y | y | vector; markers and spline lines emitted separately
+2405.08900/fig_p12_2 | p | 50 | 5 | 0 | 2 | 2 | 2 | 0 | 50 | - | n | ~25 coloured curves per panel; bottom panel x axis not found; noisy traces
+2405.08900/fig_p19_1 | n | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | composition bar chart + number table: no curves; 21 bogus panels from table numbers, correctly no series
+2405.08900/fig_p19_2 | n | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | same as p19_1
+2505.00401/fig_p10_1 | y | 2 | 1 | 0 | 0 | 1 | 1 | 0 | 2 | y | y | grey Cu series lost
+2505.00401/fig_p6_1 | y | 6 | 4 | 0 | 0 | 4 | 4 | 0 | 6 | - | y | 4 of 6 MD stress-strain curves, names right; Ag_r=3.5 (black) and Ag_r=4.5 lost
+2603.19905/fig_p11_2 | p | 4 | 4 | 4 | 0 | 0 | 0 | 0 | 4 | y | y | vector, but y offset wrong: every trace sits below zero; faint per-sample curves also emitted
+2603.19905/fig_p17_1 | p | 32 | 21 | 2 | 0 | 21 | 0 | 3 | 0 | - | n | 4 parity panels; bottom row lost; panel titles used as names; x unit not read

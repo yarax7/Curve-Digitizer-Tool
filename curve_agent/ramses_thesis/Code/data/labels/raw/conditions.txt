@@ -1,0 +1,128 @@
+# Provisional model labels for the conditions parser: 120 legend names sampled (seed 16102026) from the corpus run
+# of 6 Oct; texts in conditions_texts.json. Labels are what a careful reader would extract as an
+# experimental or simulation condition of that curve.
+# id | expected conditions separated by ';' as quantity:value:unit (- if none)
+# Rules: physical quantities with a value (and unit when printed); cycle numbers as cycle:N;
+# a chemical formula or alloy naming the sample as material:<text> (also when OCR garbled C8 to Cg); ions (Co2+), methods (DFT, Tucker),
+# ranges (100 < r < 175 nm), axis-title fragments and OCR garbage give no condition.
+# Concentrations are mol/dm3 (superscript minus lost in "mol dm3").
+c1 | -
+c2 | material:NO2/BNGr-3
+c3 | material:HfCrTaTiZr
+c4 | -
+c5 | concentration:0.005:mol/dm3
+c6 | material:AlScMnTiV
+c7 | -
+c8 | -
+c9 | -
+c10 | frequency:4:GHz
+c11 | cycle:1
+c12 | -
+c13 | temperature:0:K
+c14 | -
+c15 | -
+c16 | -
+c17 | -
+c18 | -
+c19 | energy:0.4:eV
+c20 | -
+c21 | cycle:80
+c22 | temperature:800:K
+c23 | -
+c24 | -
+c25 | -
+c26 | -
+c27 | -
+c28 | time:50:min
+c29 | -
+c30 | -
+c31 | -
+c32 | -
+c33 | -
+c34 | -
+c35 | concentration:0.001:mol/dm3
+c36 | temperature:4103:K
+c37 | -
+c38 | time:0:fs
+c39 | -
+c40 | -
+c41 | -
+c42 | -
+c43 | -
+c44 | material:CgMIM Cl
+c45 | -
+c46 | -
+c47 | -
+c48 | concentration:0:mol/dm3
+c49 | -
+c50 | frequency:1:GHz
+c51 | frequency:3:GHz
+c52 | -
+c53 | temperature:300:K
+c54 | temperature:0:K
+c55 | -
+c56 | cycle:5
+c57 | -
+c58 | concentration:0:mol/dm3
+c59 | -
+c60 | energy:0.2:eV
+c61 | -
+c62 | -
+c63 | length:20:nm
+c64 | -
+c65 | concentration:0.001:mol/dm3
+c66 | -
+c67 | -
+c68 | -
+c69 | material:MoSe2
+c70 | -
+c71 | -
+c72 | -
+c73 | -
+c74 | -
+c75 | -
+c76 | -
+c77 | -
+c78 | -
+c79 | -
+c80 | -
+c81 | -
+c82 | concentration:0.001:mol/dm3
+c83 | energy:0.2:eV
+c84 | time:90:min
+c85 | -
+c86 | time:40:s
+c87 | -
+c88 | -
+c89 | -
+c90 | -
+c91 | material:NO/BNGr-3
+c92 | material:CgMImHSO4
+c93 | potential:490:V
+c94 | -
+c95 | -
+c96 | -
+c97 | material:CsPbCl3
+c98 | temperature:513:K; potential:250:V; length:0.9:mm
+c99 | energy:1.5:eV
+c100 | -
+c101 | -
+c102 | material:Cr12 Ir20 Ti2 V4W2
+c103 | angle:30:°
+c104 | -
+c105 | -
+c106 | material:C4MImHSO4
+c107 | angle:30:°
+c108 | time:333:s
+c109 | material:CgMIM Br
+c110 | material:CgMImBr
+c111 | -
+c112 | -
+c113 | material:WS2
+c114 | -
+c115 | -
+c116 | -
+c117 | time:10:min
+c118 | length:1:µm
+c119 | energy:1:eV
+c120 | -

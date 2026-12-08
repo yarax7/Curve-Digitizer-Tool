@@ -1,0 +1,287 @@
+{
+  "figure": "img_fce42a16f5cd/fig_p1_1",
+  "size": [
+    1000,
+    881
+  ],
+  "panels": [
+    {
+      "title": null,
+      "panel_label": null,
+      "x": {
+        "label": "Vertical effective stress (kPa)",
+        "label_name": "Vertical effective stress",
+        "unit": "kPa",
+        "tick_labels": [
+          {
+            "text": "10",
+            "value": 10.0,
+            "px": 116.9,
+            "box": [
+              100.0,
+              581.2,
+              133.8,
+              610.6
+            ],
+            "kept": true,
+            "ocr_conf": 0.889
+          },
+          {
+            "text": "100",
+            "value": 100.0,
+            "px": 544.1,
+            "box": [
+              520.6,
+              582.5,
+              567.5,
+              610.6
+            ],
+            "kept": true,
+            "ocr_conf": 0.906
+          },
+          {
+            "text": "1000",
+            "value": 1000.0,
+            "px": 970.0,
+            "box": [
+              941.2,
+              582.5,
+              998.8,
+              610.0
+            ],
+            "kept": true,
+            "ocr_conf": 0.949
+          }
+        ],
+        "step": null,
+        "step_uniform": false,
+        "missing_ticks": 0,
+        "scale": "log",
+        "calibration": {
+          "a": 426.56249999999994,
+          "b": -309.4791666666665,
+          "r2": 1.0,
+          "rmse_px": 0.295
+        }
+      },
+      "y": null,
+      "annotations": [],
+      "plot_box": [
+        100.0,
+        0,
+        986.9,
+        596.2
+      ]
+    }
+  ],
+  "legend": {
+    "present": true,
+    "entries": [
+      {
+        "text": "Test 1 -- - - Test 2",
+        "box": [
+          450.6,
+          695.0,
+          711.2,
+          723.1
+        ],
+        "swatch": {
+          "bbox": [
+            379,
+            702,
+            448,
+            716
+          ],
+          "color": [
+            93,
+            90,
+            90
+          ]
+        }
+      }
+    ]
+  },
+  "confidence": 0.457,
+  "warnings": [
+    "panel 1: y axis ticks not found",
+    "legend has a single entry (may be a false positive)"
+  ],
+  "_labels": [
+    {
+      "text": "Vertical effective stress (kPa)",
+      "box": [
+        328.1,
+        626.9,
+        752.5,
+        656.9
+      ],
+      "role": "label"
+    }
+  ],
+  "_ocr": {
+    "main": [
+      {
+        "text": "0. 64",
+        "box": [
+          36.2,
+          6.2,
+          100.6,
+          35.0
+        ],
+        "conf": 0.871
+      },
+      {
+        "text": "0. 62",
+        "box": [
+          37.5,
+          65.0,
+          100.6,
+          95.6
+        ],
+        "conf": 0.72
+      },
+      {
+        "text": "0. 6",
+        "box": [
+          50.0,
+          124.4,
+          100.0,
+          155.6
+        ],
+        "conf": 0.835
+      },
+      {
+        "text": "0 0. 58",
+        "box": [
+          7.5,
+          181.9,
+          98.8,
+          212.5
+        ],
+        "conf": 0.79
+      },
+      {
+        "text": "o 0. 56\nTirol",
+        "box": [
+          0.0,
+          211.2,
+          101.2,
+          296.9
+        ],
+        "conf": 0.567
+      },
+      {
+        "text": "e 0. 54\nPTOA",
+        "box": [
+          0.0,
+          296.9,
+          101.9,
+          393.8
+        ],
+        "conf": 0.652
+      },
+      {
+        "text": "0. 5",
+        "box": [
+          48.8,
+          418.1,
+          100.0,
+          450.0
+        ],
+        "conf": 0.863
+      },
+      {
+        "text": "0. 48",
+        "box": [
+          36.2,
+          481.2,
+          98.8,
+          511.2
+        ],
+        "conf": 0.876
+      },
+      {
+        "text": "A",
+        "box": [
+          208.1,
+          500.6,
+          233.1,
+          516.2
+        ],
+        "conf": 0.589
+      },
+      {
+        "text": "0. 46",
+        "box": [
+          36.2,
+          538.8,
+          98.8,
+          569.4
+        ],
+        "conf": 0.852
+      },
+      {
+        "text": "10",
+        "box": [
+          100.0,
+          581.2,
+          133.8,
+          610.6
+        ],
+        "conf": 0.889
+      },
+      {
+        "text": "100",
+        "box": [
+          520.6,
+          582.5,
+          567.5,
+          610.6
+        ],
+        "conf": 0.906
+      },
+      {
+        "text": "1000",
+        "box": [
+          941.2,
+          582.5,
+          998.8,
+          610.0
+        ],
+        "conf": 0.949
+      },
+      {
+        "text": "Vertical effective stress (kPa)",
+        "box": [
+          328.1,
+          626.9,
+          752.5,
+          656.9
+        ],
+        "conf": 0.998
+      },
+      {
+        "text": "Test 1 -- - - Test 2",
+        "box": [
+          450.6,
+          695.0,
+          711.2,
+          723.1
+        ],
+        "conf": 0.941
+      },
+      {
+        "text": "Fig. 5. Plot of e versus p for JSC-1A",
+        "box": [
+          210.0,
+          777.5,
+          794.4,
+          813.1
+        ],
+        "conf": 0.999
+      }
+    ],
+    "rot": [],
+    "rot_strips": []
+  }
+}

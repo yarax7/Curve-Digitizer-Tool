@@ -1,0 +1,24 @@
+# Provisional model labels for table candidates (data/labels/sheets/tables_*.png).
+# sheet | one letter per tile: f = real data table, box covers it; p = real table, box covers only part;
+#                              t = real table but text only (no numeric data to extract)
+#                              n = not a table (figure, references, text, equation)
+tables_dev_001.png | ffppff
+tables_dev_002.png | pfnfnn
+tables_dev_003.png | nnnnnn
+tables_dev_004.png | nnnnnn
+tables_dev_005.png | nnnnnn
+tables_new_001.png | pnnntn
+tables_new_002.png | nnnnfn
+tables_new_003.png | ntnfnn
+tables_new_004.png | nnnnnn
+tables_new_005.png | pnfntt
+tables_new_006.png | nnnnnn
+tables_new_007.png | tnffnn
+tables_new_008.png | nnnnnn
+tables_new_009.png | nn
+tables_test_001.png | ttffpp
+tables_test_002.png | ffttff
+tables_test_003.png | ffffff
+tables_test_004.png | fffftt
+tables_test_005.png | tffffn
+tables_test_006.png | n

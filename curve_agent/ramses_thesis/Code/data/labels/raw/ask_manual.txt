@@ -1,0 +1,103 @@
+# Answer key for "extract the mechanical properties" on the test papers, typed from the page images
+# (askpage_*.png sheets) and from the text candidates. Reported measured/computed values only: no
+# thresholds ("> 1000 MPa"), model errors (MAE), percentage changes or model outputs.
+# paper | where | sample | property | value | unit
+# --- tables the PDF reader did not detect
+1209.4546 | table V p41 | Method A | yield strength | 637 | MPa
+1209.4546 | table V p41 | Method A heated 2 h | yield strength | 305 | MPa
+1209.4546 | table V p41 | Method B | yield strength | 400 | MPa
+1209.4546 | table V p41 | Method A | ultimate tensile strength | 970 | MPa
+1209.4546 | table V p41 | Method A heated 2 h | ultimate tensile strength | 682 | MPa
+1209.4546 | table V p41 | Method B | ultimate tensile strength | 748 | MPa
+1209.4546 | table V p41 | Method A | elongation | 44 | %
+1209.4546 | table V p41 | Method A heated 2 h | elongation | 34 | %
+1209.4546 | table V p41 | Method B | elongation | 32 | %
+1209.4546 | table V p41 | Method A | strain hardening exponent | 0.48 |
+1209.4546 | table V p41 | Method A heated 2 h | strain hardening exponent | 0.37 |
+1209.4546 | table V p41 | Method B | strain hardening exponent | 0.35 |
+1209.4546 | table IV p41 | Method A delta | hardness | 395 | HV
+1209.4546 | table IV p41 | Method A alpha+gamma | hardness | 453 | HV
+1209.4546 | table IV p41 | Method A gamma | hardness | 431 | HV
+1209.4546 | table IV p41 | Method A martensite | hardness | 530 | HV
+1209.4546 | table IV p41 | heated delta | hardness | 326 | HV
+1209.4546 | table IV p41 | heated alpha+gamma | hardness | 291 | HV
+1209.4546 | table IV p41 | heated gamma | hardness | 265 | HV
+1209.4546 | table IV p41 | heated martensite | hardness | 526 | HV
+1209.4546 | table IV p41 | Method B delta | hardness | 322 | HV
+1209.4546 | table IV p41 | Method B alpha+gamma | hardness | 332 | HV
+1209.4546 | table IV p41 | Method B gamma | hardness | 295 | HV
+1209.4546 | table IV p41 | Method B martensite | hardness | 532 | HV
+1712.09176 | table II p31 | Al-5.0Cu-0.6Mn-1.0Fe GC | ultimate tensile strength | 250 | MPa
+1712.09176 | table II p31 | Al-5.0Cu-0.6Mn-1.0Fe SC | ultimate tensile strength | 290 | MPa
+1712.09176 | table II p31 | Al-4.6Cu-0.3Mn-0.5Fe-0.3Mg-0.3Si-0.2Ti | ultimate tensile strength | 424 | MPa
+1712.09176 | table II p31 | Al-4.7Cu-0.2Mn-0.3Fe-0.3Si-0.3Mg | ultimate tensile strength | 510 | MPa
+1712.09176 | table II p31 | Al-4.4Cu-0.2Fe-1.2Si-0.4Mg-0.2Ti-1.2Si | ultimate tensile strength | 370 | MPa
+1712.09176 | table II p31 | Al-5.0Cu-0.7Fe-0.6Mn-1.1Si | ultimate tensile strength | 386 | MPa
+1712.09176 | table II p31 | Al-5.0Cu-0.6Mn-1.0Fe GC | elongation | 5.5 | %
+1712.09176 | table II p31 | Al-5.0Cu-0.6Mn-1.0Fe SC | elongation | 14 | %
+1712.09176 | table II p31 | Al-4.6Cu-0.3Mn-0.5Fe-0.3Mg-0.3Si-0.2Ti | elongation | 2.8 | %
+1712.09176 | table II p31 | Al-4.7Cu-0.2Mn-0.3Fe-0.3Si-0.3Mg | elongation | 1.5 | %
+1712.09176 | table II p31 | Al-4.4Cu-0.2Fe-1.2Si-0.4Mg-0.2Ti-1.2Si | elongation | 9 | %
+1712.09176 | table II p31 | Al-5.0Cu-0.7Fe-0.6Mn-1.1Si | elongation | 8.6 | %
+2312.03308 | table 1 p9 | monolithic | young's modulus | 75 | GPa
+2312.03308 | table 1 p9 | nano-sized pores | young's modulus | 17 | GPa
+2312.03308 | table 1 p9 | micron-sized pores | young's modulus | 5.85 | GPa
+2312.03308 | table 1 p9 | monolithic | yield strength | 800 | MPa
+2312.03308 | table 1 p9 | nano-sized pores | yield strength | 380 | MPa
+2312.03308 | table 1 p9 | micron-sized pores | yield strength | 4.2 | MPa
+2312.03308 | table 1 p9 | monolithic | ultimate tensile strength | 1900 | MPa
+2312.03308 | table 1 p9 | nano-sized pores | ultimate tensile strength | 1100 | MPa
+2312.03308 | table 1 p9 | micron-sized pores | ultimate tensile strength | 17.8 | MPa
+2312.03308 | table 1 p9 | nano-sized pores | elongation | 13.4 | %
+2312.03308 | table 1 p9 | micron-sized pores | elongation | 1.32 | %
+2312.03308 | table 2 p15 | nano-sized pores (Eq. 12) | young's modulus | 15.9 | GPa
+2312.03308 | table 2 p15 | micron-sized pores (Eq. 12) | young's modulus | 5.989 | GPa
+2312.03308 | table 2 p15 | nano-sized pores (Eq. 12) | yield strength | 183 | MPa
+2312.03308 | table 2 p15 | micron-sized pores (Eq. 12) | yield strength | 4.5 | MPa
+2312.03308 | table 2 p15 | nano-sized pores (Eq. 12) | ultimate tensile strength | 504 | MPa
+2312.03308 | table 2 p15 | micron-sized pores (Eq. 12) | ultimate tensile strength | 17.9 | MPa
+# --- values printed on a bar chart (figure, p13); experimental bars only
+2604.19939 | figure p13 | Mg-2Zn-1Mn | yield strength | 256 | MPa
+2604.19939 | figure p13 | Mg-2Zn-2Mn | yield strength | 290 | MPa
+2604.19939 | figure p13 | Mg-6Zn-0.3Mn | yield strength | 152 | MPa
+2604.19939 | figure p13 | Mg-1Zn-1Mn | yield strength | 246 | MPa
+2604.19939 | figure p13 | Mg-2Zn-1Mn | ultimate tensile strength | 291 | MPa
+2604.19939 | figure p13 | Mg-2Zn-2Mn | ultimate tensile strength | 315 | MPa
+2604.19939 | figure p13 | Mg-6Zn-0.3Mn | ultimate tensile strength | 264 | MPa
+2604.19939 | figure p13 | Mg-1Zn-1Mn | ultimate tensile strength | 280 | MPa
+2604.19939 | figure p13 | Mg-2Zn-1Mn | elongation | 23 | %
+2604.19939 | figure p13 | Mg-2Zn-2Mn | elongation | 24 | %
+2604.19939 | figure p13 | Mg-6Zn-0.3Mn | elongation | 23 | %
+2604.19939 | figure p13 | Mg-1Zn-1Mn | elongation | 21 | %
+# --- statements in the text
+1209.4546 | text p1,13,17 | Method A | ultimate tensile strength | 970 | MPa
+1209.4546 | text p1,13,17 | Method A | elongation | 40 | %
+1209.4546 | text p9 | Method A | yield strength | 649 | MPa
+1209.4546 | text p13 | Method A | yield strength | 642 | MPa
+1209.4546 | text p14 | | elongation | 34 | %
+1209.4546 | text p14 | | elongation | 32 | %
+1605.04251 | text p1,7 | parent 6061-T6 | yield strength | 312 | MPa
+1605.04251 | text p1,7 | parent 6061-T6 | ultimate tensile strength | 341 | MPa
+1605.04251 | text p1,7 | fusion zone | yield strength | 120 | MPa
+1605.04251 | text p1,7 | fusion zone | ultimate tensile strength | 162 | MPa
+1707.01920 | text p1,7 | Fe-Mn-Al-C | ultimate tensile strength | 1000 | MPa
+1707.01920 | text p13 | aged | elongation | 60 | %
+1707.01920 | text p13 | aged | elongation | 40 | %
+1712.09176 | text p1,14,21 | Al-5.0Cu-0.6Mn-0.7Fe-1.1Si | yield strength | 280 | MPa
+1712.09177 | text p1,11 | 1.1% Si, 75 MPa | ultimate tensile strength | 237 | MPa
+1712.09177 | text p1,11 | 1.1% Si, 75 MPa | yield strength | 140 | MPa
+1712.09177 | text p1,11 | 1.1% Si, 75 MPa | elongation | 9.8 | %
+1712.09177 | text p8 | 0% Si, 0 MPa | ultimate tensile strength | 206 | MPa
+1712.09177 | text p8 | 0% Si, 75 MPa | ultimate tensile strength | 223 | MPa
+1712.09177 | text p8 | 0% Si, 0 MPa | yield strength | 109 | MPa
+1712.09177 | text p8 | 0% Si, 75 MPa | yield strength | 114 | MPa
+1712.09177 | text p10 | 1.1% Si matrix, 0 MPa | hardness | 64.4 | HV
+1712.09177 | text p10 | 1.1% Si matrix, 75 MPa | hardness | 75.7 | HV
+2505.00401 | text p10 | Ag nanowire 3.4 nm | ultimate tensile strength | 11500 | MPa
+2505.00401 | text p10 | Ag nanowire 4.6 nm | ultimate tensile strength | 11000 | MPa
+2511.10108 | text p10,11 | MATAI Ti alloy | yield strength | 934 | MPa
+2511.10108 | text p10,11 | MATAI Ti alloy | ultimate tensile strength | 1045 | MPa
+2511.10108 | text p10,11 | MATAI Ti alloy | elongation | 5.6 | %
+2511.10108 | text p10 | best iteration | elongation | 9.7 | %
+2604.19939 | text p12 | Mg-1Zn-1Mn | yield strength | 246 | MPa
+2604.19939 | text p12 | Mg-6Zn-0.3Mn | yield strength | 152 | MPa

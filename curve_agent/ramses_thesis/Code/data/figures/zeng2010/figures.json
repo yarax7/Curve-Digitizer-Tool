@@ -1,0 +1,102 @@
+[
+  {
+    "file": "fig_p2_1.png",
+    "page": 2,
+    "box_px": [
+      903,
+      86,
+      1576,
+      660
+    ],
+    "raw_box_px": [
+      913,
+      86,
+      1576,
+      660
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "curves",
+    "class_confidence": 0.998,
+    "class_scores": {
+      "curves": 0.998,
+      "images": 0.0015,
+      "diagrams": 0.0005
+    }
+  },
+  {
+    "file": "fig_p3_1.png",
+    "page": 3,
+    "box_px": [
+      77,
+      86,
+      952,
+      718
+    ],
+    "raw_box_px": [
+      109,
+      86,
+      810,
+      718
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "curves",
+    "class_confidence": 0.9954,
+    "class_scores": {
+      "curves": 0.9954,
+      "images": 0.0036,
+      "diagrams": 0.001
+    }
+  },
+  {
+    "file": "fig_p4_1.png",
+    "page": 4,
+    "box_px": [
+      107,
+      87,
+      1578,
+      937
+    ],
+    "raw_box_px": [
+      150,
+      87,
+      1578,
+      935
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "curves",
+    "class_confidence": 0.9932,
+    "class_scores": {
+      "curves": 0.9932,
+      "images": 0.0014,
+      "diagrams": 0.0055
+    }
+  },
+  {
+    "file": "fig_p5_1.png",
+    "page": 5,
+    "box_px": [
+      76,
+      86,
+      952,
+      530
+    ],
+    "raw_box_px": [
+      127,
+      86,
+      798,
+      508
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "curves",
+    "class_confidence": 0.9958,
+    "class_scores": {
+      "curves": 0.9958,
+      "images": 0.0023,
+      "diagrams": 0.0019
+    }
+  }
+]

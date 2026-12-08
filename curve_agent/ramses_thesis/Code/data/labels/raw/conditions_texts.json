@@ -1,0 +1,482 @@
+[
+{
+"id": "c1",
+"text": "c-Si"
+},
+{
+"id": "c2",
+"text": "NO2/BNGr-3"
+},
+{
+"id": "c3",
+"text": "HfCrTaTiZr"
+},
+{
+"id": "c4",
+"text": "Eloguet All Kov Incoherent"
+},
+{
+"id": "c5",
+"text": "0.0050 mol dm-3"
+},
+{
+"id": "c6",
+"text": "AlScMnTiV"
+},
+{
+"id": "c7",
+"text": "D[meV"
+},
+{
+"id": "c8",
+"text": "Mn3+"
+},
+{
+"id": "c9",
+"text": "Tucker"
+},
+{
+"id": "c10",
+"text": "4 GHz"
+},
+{
+"id": "c11",
+"text": "1st cycle"
+},
+{
+"id": "c12",
+"text": "Thermodynamic Shift (meV/atom)"
+},
+{
+"id": "c13",
+"text": "DFT 0 K"
+},
+{
+"id": "c14",
+"text": "ky (1/Å"
+},
+{
+"id": "c15",
+"text": "- Point 3"
+},
+{
+"id": "c16",
+"text": "Scalar: unchanged"
+},
+{
+"id": "c17",
+"text": "2.4×10^3"
+},
+{
+"id": "c18",
+"text": "Polaron (165)"
+},
+{
+"id": "c19",
+"text": "J=0.4 eV"
+},
+{
+"id": "c20",
+"text": "MPCA = 32"
+},
+{
+"id": "c21",
+"text": "80th"
+},
+{
+"id": "c22",
+"text": "Experiment, 800 K"
+},
+{
+"id": "c23",
+"text": "Z X"
+},
+{
+"id": "c24",
+"text": "75°0="
+},
+{
+"id": "c25",
+"text": "A M M A M M M M M A M M A M M A M M A M M A M M M A M"
+},
+{
+"id": "c26",
+"text": "True residual after A"
+},
+{
+"id": "c27",
+"text": "Total RMSE"
+},
+{
+"id": "c28",
+"text": "50 min"
+},
+{
+"id": "c29",
+"text": "Gumbel prediction"
+},
+{
+"id": "c30",
+"text": "3D morphology"
+},
+{
+"id": "c31",
+"text": "Floquet+Volkov Incoherent"
+},
+{
+"id": "c32",
+"text": "Co"
+},
+{
+"id": "c33",
+"text": "insulator (ξ ≈4.1)"
+},
+{
+"id": "c34",
+"text": "Floquet Volkov Coherent"
+},
+{
+"id": "c35",
+"text": "0.0010 mol dm-3"
+},
+{
+"id": "c36",
+"text": "LED-B3 (4103 K)"
+},
+{
+"id": "c37",
+"text": "A: thermal"
+},
+{
+"id": "c38",
+"text": "t = 0 fs"
+},
+{
+"id": "c39",
+"text": "୧ର"
+},
+{
+"id": "c40",
+"text": "PhaseMatcher: joint re-estimation"
+},
+{
+"id": "c41",
+"text": "Ramberg-Osgood"
+},
+{
+"id": "c42",
+"text": "ɔ ‘Õ1"
+},
+{
+"id": "c43",
+"text": "hexyl"
+},
+{
+"id": "c44",
+"text": "CgMIM Cl"
+},
+{
+"id": "c45",
+"text": "Without physics guidance"
+},
+{
+"id": "c46",
+"text": "Total"
+},
+{
+"id": "c47",
+"text": "Ref. B"
+},
+{
+"id": "c48",
+"text": "0.0000 mol dm 3"
+},
+{
+"id": "c49",
+"text": "500 cfgs"
+},
+{
+"id": "c50",
+"text": "1 GHz"
+},
+{
+"id": "c51",
+"text": "3 GHz"
+},
+{
+"id": "c52",
+"text": "MF1"
+},
+{
+"id": "c53",
+"text": "MF1 rank {8} 300 K"
+},
+{
+"id": "c54",
+"text": "uncompressed 0 K"
+},
+{
+"id": "c55",
+"text": "ct/6"
+},
+{
+"id": "c56",
+"text": "5th cycle"
+},
+{
+"id": "c57",
+"text": "Co2+"
+},
+{
+"id": "c58",
+"text": "0.0000 mol dm-3"
+},
+{
+"id": "c59",
+"text": "CIE FL-10"
+},
+{
+"id": "c60",
+"text": "J = 0.2 eV"
+},
+{
+"id": "c61",
+"text": "c-si"
+},
+{
+"id": "c62",
+"text": "100 < r < 175 nm"
+},
+{
+"id": "c63",
+"text": "= 20 nm"
+},
+{
+"id": "c64",
+"text": "09 = Ho"
+},
+{
+"id": "c65",
+"text": "- 0.0010 mol dm3"
+},
+{
+"id": "c66",
+"text": "Scalar with true A removed"
+},
+{
+"id": "c67",
+"text": "modynamic Shift (meV/aton"
+},
+{
+"id": "c68",
+"text": "Theory"
+},
+{
+"id": "c69",
+"text": "MoSe2"
+},
+{
+"id": "c70",
+"text": "t (meV)"
+},
+{
+"id": "c71",
+"text": "Micromagnetic"
+},
+{
+"id": "c72",
+"text": "Kioxia"
+},
+{
+"id": "c73",
+"text": "expt."
+},
+{
+"id": "c74",
+"text": "Reference A"
+},
+{
+"id": "c75",
+"text": "yz"
+},
+{
+"id": "c76",
+"text": "α = 0.0"
+},
+{
+"id": "c77",
+"text": "ηgeo = 0"
+},
+{
+"id": "c78",
+"text": "^at = 0 me V"
+},
+{
+"id": "c79",
+"text": "SK hynix"
+},
+{
+"id": "c80",
+"text": "G3"
+},
+{
+"id": "c81",
+"text": "ntensity (A.U.)"
+},
+{
+"id": "c82",
+"text": "0.0010 mol dm3"
+},
+{
+"id": "c83",
+"text": "J=0.2 eV"
+},
+{
+"id": "c84",
+"text": "90 min"
+},
+{
+"id": "c85",
+"text": "qoop"
+},
+{
+"id": "c86",
+"text": "t = 40 s"
+},
+{
+"id": "c87",
+"text": "on Tc"
+},
+{
+"id": "c88",
+"text": "Tc"
+},
+{
+"id": "c89",
+"text": "Kynol"
+},
+{
+"id": "c90",
+"text": "θη"
+},
+{
+"id": "c91",
+"text": "NO/BNGr-3"
+},
+{
+"id": "c92",
+"text": "CgMImHSO4"
+},
+{
+"id": "c93",
+"text": "Vdc = 490V"
+},
+{
+"id": "c94",
+"text": "εs2"
+},
+{
+"id": "c95",
+"text": "O(2p)"
+},
+{
+"id": "c96",
+"text": "zfi"
+},
+{
+"id": "c97",
+"text": "CsPbCl3 - DFT"
+},
+{
+"id": "c98",
+"text": "Tp=513 K; Vp = 250V; d = 0.90mm"
+},
+{
+"id": "c99",
+"text": "U=1.50 eV"
+},
+{
+"id": "c100",
+"text": "Uncompressed"
+},
+{
+"id": "c101",
+"text": "Cr3+"
+},
+{
+"id": "c102",
+"text": "Cr12 Ir20 Ti2 V4W2"
+},
+{
+"id": "c103",
+"text": "θн = 30 ·"
+},
+{
+"id": "c104",
+"text": "Fe3+"
+},
+{
+"id": "c105",
+"text": "Precision"
+},
+{
+"id": "c106",
+"text": "C4MImHSO4"
+},
+{
+"id": "c107",
+"text": "Φ = 30°"
+},
+{
+"id": "c108",
+"text": "3.33 × 10^2s"
+},
+{
+"id": "c109",
+"text": "CgMIM Br"
+},
+{
+"id": "c110",
+"text": "CgMImBr"
+},
+{
+"id": "c111",
+"text": "With physics guidance"
+},
+{
+"id": "c112",
+"text": "experiment Tc"
+},
+{
+"id": "c113",
+"text": "WS2"
+},
+{
+"id": "c114",
+"text": "[0.1, 0.5]"
+},
+{
+"id": "c115",
+"text": "G3 (FEC)"
+},
+{
+"id": "c116",
+"text": "(mV)"
+},
+{
+"id": "c117",
+"text": "10 min"
+},
+{
+"id": "c118",
+"text": "Exp. 1 um depth"
+},
+{
+"id": "c119",
+"text": "U=1.00 eV"
+},
+{
+"id": "c120",
+"text": "Linewidth Г (ps-1)"
+}
+]

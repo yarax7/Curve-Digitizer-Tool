@@ -1,0 +1,667 @@
+{
+  "task": "micrographs",
+  "items": {
+    "1209.4546/fig_p26_1": {
+      "label": {
+        "scales": [
+          "20 µm"
+        ],
+        "kind": "mixed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1209.4546/fig_p26_2": {
+      "label": {
+        "scales": [
+          "20 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1209.4546/fig_p27_1": {
+      "label": {
+        "scales": [
+          "20 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1209.4546/fig_p28_1": {
+      "label": {
+        "scales": [
+          "200 nm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1209.4546/fig_p29_1": {
+      "label": {
+        "scales": [
+          "20 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1209.4546/fig_p29_2": {
+      "label": {
+        "scales": [
+          "20 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1209.4546/fig_p32_1": {
+      "label": {
+        "scales": [
+          "20 µm"
+        ],
+        "kind": "mixed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1209.4546/fig_p33_2": {
+      "label": {
+        "scales": [
+          "20 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1209.4546/fig_p34_2": {
+      "label": {
+        "scales": [
+          "5 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1209.4546/fig_p36_1": {
+      "label": {
+        "scales": [
+          "500 nm"
+        ],
+        "kind": "mixed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1605.04251/fig_p18_1": {
+      "label": {
+        "scales": [
+          "25 mm"
+        ],
+        "kind": "not"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1605.04251/fig_p19_1": {
+      "label": {
+        "scales": [],
+        "kind": "not"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1605.04251/fig_p19_2": {
+      "label": {
+        "scales": [
+          "10 µm",
+          "5 µm"
+        ],
+        "kind": "mixed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1605.04251/fig_p22_1": {
+      "label": {
+        "scales": [
+          "500 µm",
+          "90 µm"
+        ],
+        "kind": "map"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1605.04251/fig_p23_1": {
+      "label": {
+        "scales": [
+          "2000 µm",
+          "50 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1605.04251/fig_p23_2": {
+      "label": {
+        "scales": [
+          "90 µm"
+        ],
+        "kind": "map"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1605.04251/fig_p23_3": {
+      "label": {
+        "scales": [
+          "90 µm"
+        ],
+        "kind": "map"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1605.04251/fig_p24_1": {
+      "label": {
+        "scales": [
+          "50 µm",
+          "20 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1605.04251/fig_p24_2": {
+      "label": {
+        "scales": [
+          "100 nm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1605.04251/fig_p25_1": {
+      "label": {
+        "scales": [
+          "100 nm",
+          "40 nm"
+        ],
+        "kind": "mixed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1605.04251/fig_p26_1": {
+      "label": {
+        "scales": [
+          "300 nm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p12_1": {
+      "label": {
+        "scales": [
+          "0.5 µm",
+          "0.2 µm",
+          "300 µm",
+          "400 nm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p14_1": {
+      "label": {
+        "scales": [],
+        "kind": "not"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p16_1": {
+      "label": {
+        "scales": [
+          "50 nm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p18_1": {
+      "label": {
+        "scales": [
+          "20 nm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p19_1": {
+      "label": {
+        "scales": [
+          "20 nm"
+        ],
+        "kind": "mixed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p22_2": {
+      "label": {
+        "scales": [
+          "0.05 µm"
+        ],
+        "kind": "mixed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p25_3": {
+      "label": {
+        "scales": [],
+        "kind": "not"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p40_1": {
+      "label": {
+        "scales": [
+          "200 nm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p41_1": {
+      "label": {
+        "scales": [
+          "1 µm",
+          "0.5 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p42_1": {
+      "label": {
+        "scales": [],
+        "kind": "not"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p43_1": {
+      "label": {
+        "scales": [
+          "0.2 µm",
+          "2 µm",
+          "0.5 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p44_1": {
+      "label": {
+        "scales": [
+          "1 µm",
+          "2 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p47_1": {
+      "label": {
+        "scales": [
+          "10 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p51_1": {
+      "label": {
+        "scales": [
+          "50 µm"
+        ],
+        "kind": "mixed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p66_1": {
+      "label": {
+        "scales": [
+          "50 µm"
+        ],
+        "kind": "map"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p66_2": {
+      "label": {
+        "scales": [
+          "50 µm"
+        ],
+        "kind": "map"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p67_1": {
+      "label": {
+        "scales": [
+          "5 µm",
+          "500 nm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p73_1": {
+      "label": {
+        "scales": [
+          "100 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p75_1": {
+      "label": {
+        "scales": [],
+        "kind": "mixed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1707.01920/fig_p77_1": {
+      "label": {
+        "scales": [
+          "100 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1712.09177/fig_p18_1": {
+      "label": {
+        "scales": [
+          "20 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1712.09177/fig_p19_1": {
+      "label": {
+        "scales": [
+          "20 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1712.09177/fig_p19_2": {
+      "label": {
+        "scales": [
+          "1 mm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1712.09177/fig_p22_1": {
+      "label": {
+        "scales": [
+          "1 µm"
+        ],
+        "kind": "mixed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1712.09177/fig_p23_1": {
+      "label": {
+        "scales": [
+          "1 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1712.09177/fig_p24_1": {
+      "label": {
+        "scales": [
+          "10 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1712.09177/fig_p25_1": {
+      "label": {
+        "scales": [
+          "10 µm"
+        ],
+        "kind": "map"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1712.09177/fig_p27_1": {
+      "label": {
+        "scales": [
+          "25 µm",
+          "10 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "1712.09177/fig_p28_1": {
+      "label": {
+        "scales": [
+          "100 µm",
+          "10 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "2312.03308/fig_p7_1": {
+      "label": {
+        "scales": [
+          "500 µm",
+          "5 nm"
+        ],
+        "kind": "mixed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "2312.03308/fig_p11_1": {
+      "label": {
+        "scales": [
+          "13 nm",
+          "20 µm"
+        ],
+        "kind": "not"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "2405.08900/fig_p11_1": {
+      "label": {
+        "scales": [],
+        "kind": "not"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "2405.08900/fig_p15_1": {
+      "label": {
+        "scales": [],
+        "kind": "not"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "2405.08900/fig_p27_1": {
+      "label": {
+        "scales": [
+          "200 µm",
+          "20 µm"
+        ],
+        "kind": "micrograph"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "2405.08900/fig_p28_1": {
+      "label": {
+        "scales": [
+          "500 µm"
+        ],
+        "kind": "map"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "2405.08900/fig_p34_1": {
+      "label": {
+        "scales": [],
+        "kind": "not"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "2405.08900/fig_p40_1": {
+      "label": {
+        "scales": [],
+        "kind": "not"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "2505.00401/fig_p12_1": {
+      "label": {
+        "scales": [],
+        "kind": "not"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "2511.10108/fig_p21_1": {
+      "label": {
+        "scales": [
+          "100 µm",
+          "5 µm",
+          "2 µm",
+          "30 nm",
+          "3 nm"
+        ],
+        "kind": "mixed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    }
+  }
+}

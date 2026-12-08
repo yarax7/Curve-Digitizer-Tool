@@ -1,0 +1,71 @@
+{
+  "format": "figure-dataset/1.0",
+  "created": "2026-11-20T10:29:17",
+  "offline": false,
+  "pipeline": {
+    "commit": "b2d0527+uncommitted",
+    "python": "3.14.2"
+  },
+  "inputs": [
+    {
+      "paper": "Zeng_2010",
+      "file": "Zeng_2010.pdf",
+      "sha256": "92be4533e7bb16fc6cedf1afcfb99af36783d12cc75d8689243bc459427be4f2"
+    }
+  ],
+  "models": {
+    "figure detection (surya layout)": "vikp/surya_layout3",
+    "text detection (surya)": "vikp/surya_det3",
+    "OCR (surya)": "vikp/surya_rec2",
+    "figure classifier (CLIP)": "openai/clip-vit-base-patch32",
+    "curve model": {
+      "file": "models/curvenet.pt",
+      "sha256": "eb034433d1ac9aef0d86b13ebd7e6fb70f953ce1c7efd8dfdaa3d90317332b8b"
+    }
+  },
+  "settings": {
+    "accept_confidence": 0.75,
+    "drop_confidence": 0.35,
+    "definition": null,
+    "request": null
+  },
+  "counts": {
+    "papers": 1,
+    "series": 0,
+    "points": 0,
+    "series_by_status": {
+      "accept": 0,
+      "review": 0,
+      "drop": 0
+    },
+    "dataset_rows": null,
+    "answer_rows": null
+  },
+  "files": [
+    "manifest.json",
+    "series.csv",
+    "points.csv",
+    "tables.csv",
+    "dataset.xlsx",
+    "papers/",
+    "agent_trace.json",
+    "agent_log.md"
+  ],
+  "spec": "docs/dataset_format.md",
+  "agent": {
+    "planner": "rules",
+    "skills_selected": [
+      "curve-extraction",
+      "table-extraction"
+    ],
+    "skills_used": {
+      "paper-intake": 1,
+      "figure-finding": 1,
+      "table-extraction": 1,
+      "quality-review": 1,
+      "dataset-builder": 1
+    },
+    "steps": 6,
+    "trace": "agent_trace.json"
+  }
+}

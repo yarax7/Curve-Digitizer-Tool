@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verify Labels</title>
+<style>
+/* One item at a time: the evidence (image) on the left, the provisional label and the decision on the right.
+   Same palette as the extractor page. */
+:root {
+  --bg: #f5f7f9; --surface: #ffffff; --ink: #18212b; --muted: #5d6977; --rule: #d8dfe6; --soft: #eef2f6;
+  --accent: #2361a3; --ok: #2c7a4b; --bad: #b2362b; --warn: #a3620b;
+  --sans: "Segoe UI", system-ui, -apple-system, sans-serif; --mono: Consolas, "Cascadia Mono", monospace;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #0f141a; --surface: #161d26; --ink: #e4e9ef; --muted: #9aa6b3; --rule: #2a3542; --soft: #1c2530;
+  --accent: #6ea9ea; --ok: #5cbf86; --bad: #ff7b6e; --warn: #e2a447; color-scheme: dark } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); }
+header { padding: 14px 20px; border-bottom: 1px solid var(--rule); background: var(--surface); display: flex; gap: 14px; align-items: baseline; flex-wrap: wrap; }
+header h1 { margin: 0; font-size: 1.15rem; }
+header a { color: var(--accent); font-size: 0.9rem; }
+.wrap { padding: 18px 20px; display: grid; gap: 14px; }
+.tasks { display: flex; gap: 6px; flex-wrap: wrap; }
+.tasks button { font: inherit; padding: 6px 12px; border: 1px solid var(--rule); background: var(--soft); color: var(--ink); cursor: pointer; }
+.tasks button.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.item { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 16px; background: var(--surface); border: 1px solid var(--rule); padding: 14px; }
+@media (max-width: 900px) { .item { grid-template-columns: 1fr; } }
+.item img { width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); }
+.item > div { min-width: 0; }
+h2 { font-size: 1rem; margin: 0 0 6px; }
+.muted { color: var(--muted); font-size: 0.85rem; }
+textarea { width: 100%; min-height: 160px; font: 0.85rem/1.4 var(--mono); padding: 8px; border: 1px solid var(--rule); background: var(--bg); color: var(--ink); }
+.acts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.acts button { font: inherit; padding: 8px 14px; border: 1px solid var(--rule); background: var(--soft); color: var(--ink); cursor: pointer; }
+.acts .agree { background: var(--ok); border-color: var(--ok); color: #fff; font-weight: 600; }
+.acts .fix { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+button:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.bar { height: 8px; background: var(--soft); border: 1px solid var(--rule); }
+.bar > div { height: 100%; background: var(--ok); }
+.err { color: var(--bad); font-size: 0.88rem; }
+.help { font-size: 0.85rem; background: var(--soft); border: 1px solid var(--rule); padding: 10px 12px; }
+.help code { font-family: var(--mono); }
+.text { font: 0.95rem/1.5 var(--mono); background: var(--bg); border: 1px solid var(--rule); padding: 12px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<header><h1>Verify labels</h1><span class="muted">Check the reference answers the pipeline statistics are computed from</span>
+  <a href="/">Back to the extractor</a></header>
+<div class="wrap">
+  <div class="tasks" id="tasks" role="tablist"></div>
+  <div id="progress"></div>
+  <div id="item"></div>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const TASKS = {
+  classification: ["Figure classes", "Is the class right? curves = chart with numeric axes; images = photos, micrographs, 2D maps; diagrams = schematics; not_a_figure = equation/text."],
+  detection: ["Figure boxes", "Red boxes D1, D2… are detections. tp = detections that cover one whole paper figure; fp = wrong or partial boxes; missed = figures with no box."],
+  curves: ["Extracted curves", "Left: original, right: overlay. true = real data series; found = extracted; spurious = not data; splits = duplicates/fragments; values_ok = found series on the right values; calib y/p/n = tick lines on printed ticks."],
+  tables: ["Tables", "data_table = real numeric table fully boxed; data_table_partial = only partly boxed; text_table = table without numbers; not_a_table."],
+  conditions: ["Legend conditions", "expected = conditions of the curve stated in this legend text (quantity, value, unit)."],
+  prompts: ["Requests", "properties = names from the property dictionary the request asks for; materials = materials named."],
+  ask: ["Ask answer key", "facts = values the paper reports for 'extract the mechanical properties' (paper, property, value)."],
+};
+let task = "classification", queue = [], meta = null;
+
+async function api(u, o) { const r = await fetch(u, o); const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || r.status); return j; }
+
+function tabs() {
+  $("#tasks").innerHTML = Object.entries(TASKS).map(([k, [n]]) => `<button role="tab" class="${k === task ? "on" : ""}" data-t="${k}">${n}</button>`).join("");
+  document.querySelectorAll("#tasks button").forEach(b => b.onclick = () => { task = b.dataset.t; load(); });
+}
+
+async function load() {
+  tabs();
+  meta = await api(`/api/labels/${task}/queue`);
+  queue = meta.queue;
+  show();
+}
+
+function show() {
+  const done = meta.checked_in_sample, n = meta.sample;
+  $("#progress").innerHTML = `<div class="muted">${esc(TASKS[task][0])}: ${meta.total} provisional labels · sample to check: ${done}/${n} · checked in total: ${meta.checked}</div>
+    <div class="bar"><div style="width:${n ? 100 * done / n : 0}%"></div></div>`;
+  if (!queue.length) { $("#item").innerHTML = `<div class="help">The sample for this task is checked. Thank you. Run <code>python -m src.evaluation.stats_report</code> to update the statistics with your checks.</div>`; return; }
+  const it = queue[0];
+  const visual = ["detection", "classification", "curves", "tables"].includes(task);
+  const evidence = visual ? `<img src="/api/labels/${task}/image?item=${encodeURIComponent(it.item)}" alt="Evidence for ${esc(it.item)}">`
+    : `<div class="text">${esc(it.label.text || it.label.prompt || (task === "ask" ? it.item + ": see the paper's tables and text" : it.item))}</div>`;
+  $("#item").innerHTML = `<div class="item"><div>${evidence}</div><div>
+      <h2>${esc(it.item)}</h2><div class="muted">split: ${esc(it.split)}${it.note ? " · note: " + esc(it.note) : ""}</div>
+      <p class="help">${esc(TASKS[task][1])}</p>
+      <label class="muted" for="lab">Provisional label (edit to correct)</label>
+      <textarea id="lab">${esc(JSON.stringify(it.label, null, 1))}</textarea>
+      <label class="muted" for="note">Note (optional)</label>
+      <textarea id="note" style="min-height:44px"></textarea>
+      <div class="acts"><button class="agree" id="agree">Correct (Enter)</button><button class="fix" id="fix">Save my correction</button><button id="skip">Skip</button></div>
+      <div class="err" id="err"></div></div></div>`;
+  $("#agree").onclick = () => save(true);
+  $("#fix").onclick = () => save(false);
+  $("#skip").onclick = () => { queue.push(queue.shift()); show(); };
+}
+
+async function save(agree) {
+  const it = queue[0];
+  let label = null;
+  if (!agree) { try { label = JSON.parse($("#lab").value); } catch (e) { $("#err").textContent = "The label is not valid JSON: " + e.message; return; } }
+  try {
+    await api(`/api/labels/${task}`, { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ item: it.item, agree, label, note: $("#note").value || null }) });
+    queue.shift(); meta.checked++; meta.checked_in_sample++; show();
+  } catch (e) { $("#err").textContent = "Not saved: " + e.message; }
+}
+
+document.addEventListener("keydown", e => { if (e.key === "Enter" && document.activeElement.tagName !== "TEXTAREA" && queue.length) save(true); });
+load();
+</script>
+</body>
+</html>

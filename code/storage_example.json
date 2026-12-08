@@ -1,0 +1,43 @@
+{
+  "paper": "",
+  "figure": "",
+  "calibration": {
+    "min_x": {
+      "value": null,
+      "pixel": { "x": null, "y": null }
+    },
+    "max_x": {
+      "value": null,
+      "pixel": { "x": null, "y": null }
+    },
+    "min_y": {
+      "value": null,
+      "pixel": { "x": null, "y": null }
+    },
+    "max_y": {
+      "value": null,
+      "pixel": { "x": null, "y": null }
+    },
+    "units": {
+      "physics_x": "",
+      "physics_y": ""
+    }
+  },
+  "pixel_units": {
+    "pixel_unit_x": "(max_x.value - min_x.value) / (max_x.pixel.x - min_x.pixel.x)",
+    "pixel_unit_y": "(max_y.value - min_y.value) / (max_y.pixel.y - min_y.pixel.y)"
+  },
+
+  "conversion_formulas": {
+    "converted_x": "(point.x - min_x.pixel.x) * pixel_unit_x + min_x.value",
+    "converted_y": "(point.y - min_y.pixel.y) * pixel_unit_y + min_y.value"
+  },
+
+  "group1_data_points": [
+    {
+      "point_id": 1,
+      "pixel": { "x": null, "y": null },
+      "converted": { "x": null, "y": null }
+    }
+  ]
+}

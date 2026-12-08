@@ -1,0 +1,1685 @@
+{
+  "task": "curves",
+  "items": {
+    "0709.0266/fig_p5_1": {
+      "label": {
+        "calib": "p",
+        "true": 10,
+        "found": 10,
+        "spurious": 1,
+        "splits": 7,
+        "values_ok": 5,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 10,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "right-axis ε' curves converted with the left axis; legend not matched"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p10_1": {
+      "label": {
+        "calib": "y",
+        "true": 3,
+        "found": 3,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 3,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 2,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "legend 304/316 not matched to the markers"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p5_1": {
+      "label": {
+        "calib": "y",
+        "true": 2,
+        "found": 2,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 2,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "~40 repeated scans in 2 colours, extracted as 2 series (one per material, same as the paper's grouping); y is log10(mA)"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p6_1": {
+      "label": {
+        "calib": "y",
+        "true": 3,
+        "found": 3,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 3,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 2,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "legend box extracted as a line"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p7_1": {
+      "label": {
+        "calib": "y",
+        "true": 3,
+        "found": 3,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 3,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 2,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "same layout as p6"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p8_1": {
+      "label": {
+        "calib": "y",
+        "true": 3,
+        "found": 3,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 3,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 2,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "same layout as p6"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1305.2876/fig_p9_1": {
+      "label": {
+        "calib": "y",
+        "true": 3,
+        "found": 3,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 3,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 2,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "same layout as p6"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1506.03583/fig_p16_1": {
+      "label": {
+        "calib": "y",
+        "true": 4,
+        "found": 4,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 4,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 4,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 4,
+        "note": "merged=4 (same black line); inline labels γ=… not used; tick marks extracted as markers"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1506.03583/fig_p17_1": {
+      "label": {
+        "calib": "y",
+        "true": 4,
+        "found": 4,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 4,
+        "named_ok": 0,
+        "named_wrong": 1,
+        "legend_curves": 4,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 4,
+        "note": "merged=4; the merged line named 'γ = 0.02'; tick marks extracted as markers"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.05477/fig_p24_1": {
+      "label": {
+        "calib": "p",
+        "true": 78,
+        "found": 0,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 78,
+        "x_unit": "n",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "6 panels x 13 pale curves; only 4 short fragments traced; units misread (Q for Ω)"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p15_1": {
+      "label": {
+        "calib": "n",
+        "true": 40,
+        "found": 0,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "5x8 grid of histograms; axes of most panels not found; 4 fragments"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p18_2": {
+      "label": {
+        "calib": "y",
+        "true": 4,
+        "found": 4,
+        "spurious": 0,
+        "splits": 2,
+        "values_ok": 4,
+        "named_ok": 4,
+        "named_wrong": 0,
+        "legend_curves": 4,
+        "x_unit": "n",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "x 'Number of Clusters, K' read with unit K (kelvin) although no unit is printed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1909.06572/fig_p25_2": {
+      "label": {
+        "calib": "y",
+        "true": 2,
+        "found": 2,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 2,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "y label lost its first letter ('alinski')"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p11_1": {
+      "label": {
+        "calib": "p",
+        "true": 7,
+        "found": 0,
+        "spurious": 4,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 3,
+        "legend_curves": 4,
+        "x_unit": "y",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "labelled big markers not traced; traces follow the ellipse and arrows; names from legend put on non-data"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p4_2": {
+      "label": {
+        "calib": "p",
+        "true": 6,
+        "found": 0,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 6,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "dense semi-transparent markers + dotted fits: only a 2-point fragment traced"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p5_1": {
+      "label": {
+        "calib": "p",
+        "true": 6,
+        "found": 0,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 6,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "same as p4_2"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p6_1": {
+      "label": {
+        "calib": "p",
+        "true": 15,
+        "found": 4,
+        "spurious": 1,
+        "splits": 4,
+        "values_ok": 4,
+        "named_ok": 4,
+        "named_wrong": 0,
+        "legend_curves": 15,
+        "x_unit": "y",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "Bode panel not extracted; Nyquist series emitted twice (identical point counts); C8 read as Cg"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2102.02006/fig_p7_1": {
+      "label": {
+        "calib": "p",
+        "true": 18,
+        "found": 6,
+        "spurious": 1,
+        "splits": 5,
+        "values_ok": 5,
+        "named_ok": 5,
+        "named_wrong": 1,
+        "legend_curves": 18,
+        "x_unit": "y",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "Bode panel not extracted; each Nyquist series emitted twice, one copy with another name"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2106.09188/fig_p12_1": {
+      "label": {
+        "calib": "y",
+        "true": 8,
+        "found": 8,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 8,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 8,
+        "x_unit": "-",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "legend lines (solid/dash-dot/dashed/dotted) not matched to names"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2106.09188/fig_p6_1": {
+      "label": {
+        "calib": "y",
+        "true": 3,
+        "found": 3,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 3,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "y",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "markers, fitted line and confidence band all extracted; y label θ_C read as 'C'"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2205.03349/fig_p5_4": {
+      "label": {
+        "calib": "y",
+        "true": 8,
+        "found": 8,
+        "spurious": 0,
+        "splits": 8,
+        "values_ok": 8,
+        "named_ok": 8,
+        "named_wrong": 0,
+        "legend_curves": 8,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "each MF/MB series extracted twice: as markers and as the connecting line"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2205.03349/fig_p6_2": {
+      "label": {
+        "calib": "y",
+        "true": 4,
+        "found": 4,
+        "spurious": 0,
+        "splits": 4,
+        "values_ok": 4,
+        "named_ok": 4,
+        "named_wrong": 0,
+        "legend_curves": 4,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "same as p5_4"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2206.12658/fig_p4_1": {
+      "label": {
+        "calib": "y",
+        "true": 1,
+        "found": 1,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "clean single stress-strain curve, image tracing"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p16_1": {
+      "label": {
+        "calib": "p",
+        "true": 4,
+        "found": 3,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 2,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 3,
+        "x_unit": "n",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "panel (a) not calibrated; ᾱ on the right axis converted with the left one; 'N [Cycle]' read as '(b)'"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p18_1": {
+      "label": {
+        "calib": "y",
+        "true": 8,
+        "found": 8,
+        "spurious": 4,
+        "splits": 14,
+        "values_ok": 8,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 8,
+        "x_unit": "n",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "markers and connecting lines extracted separately; legend glyphs not matched; x label read as panel letter"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p19_1": {
+      "label": {
+        "calib": "p",
+        "true": 6,
+        "found": 1,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 6,
+        "x_unit": "n",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "panel (a) y axis not found, its 4 series lost"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p20_1": {
+      "label": {
+        "calib": "y",
+        "true": 20,
+        "found": 10,
+        "spurious": 5,
+        "splits": 40,
+        "values_ok": 10,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 10,
+        "x_unit": "n",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "main curves found, insets not; markers/lines split; legend glyphs not matched"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p23_1": {
+      "label": {
+        "calib": "p",
+        "true": 18,
+        "found": 16,
+        "spurious": 3,
+        "splits": 6,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 18,
+        "x_unit": "n",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "y axis is log (10^2..10^3) but read as linear from only 2 tick labels: all y values wrong; MPa missed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2302.01930/fig_p23_2": {
+      "label": {
+        "calib": "y",
+        "true": 16,
+        "found": 14,
+        "spurious": 3,
+        "splits": 29,
+        "values_ok": 14,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 16,
+        "x_unit": "n",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "log-log read right; [MPa] missed; heavy splitting"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2401.13468/fig_p12_1": {
+      "label": {
+        "calib": "y",
+        "true": 10,
+        "found": 4,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 4,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "y",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "marker series by phase only partly traced; panel (b) unit Å^3 missed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04713/fig_p18_1": {
+      "label": {
+        "calib": "p",
+        "true": 6,
+        "found": 0,
+        "spurious": 2,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 1,
+        "legend_curves": 6,
+        "x_unit": "n",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "histograms in (a)(b) not traced; traces run through the scatter cloud of (c); legend text read reversed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04797/fig_p7_2": {
+      "label": {
+        "calib": "y",
+        "true": 5,
+        "found": 5,
+        "spurious": 0,
+        "splits": 3,
+        "values_ok": 4,
+        "named_ok": 5,
+        "named_wrong": 0,
+        "legend_curves": 5,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "noisy overlapping traces; Co2+/Co3+ partly mixed; x label missing in the figure"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04903/fig_p6_1": {
+      "label": {
+        "calib": "y",
+        "true": 2,
+        "found": 0,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "8 maps + 2 small plots; plot axes calibrated but their series not traced"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04903/fig_p7_2": {
+      "label": {
+        "calib": "y",
+        "true": 1,
+        "found": 1,
+        "spurious": 0,
+        "splits": 1,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "y",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "markers and line of one series emitted separately"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p33_1": {
+      "label": {
+        "calib": "p",
+        "true": 0,
+        "found": 0,
+        "spurious": 3,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "y",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "2D intensity maps (should not be class curves); traces are noise"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.04958/fig_p37_1": {
+      "label": {
+        "calib": "p",
+        "true": 0,
+        "found": 0,
+        "spurious": 26,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "y",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "2D maps; 26 spurious traces named from panel text"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p76_1": {
+      "label": {
+        "calib": "p",
+        "true": 12,
+        "found": 1,
+        "spurious": 0,
+        "splits": 11,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 2,
+        "legend_curves": 8,
+        "x_unit": "n",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "only the tail of one curve in (d) traced, in 12 pieces; units in axis titles missed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05133/fig_p80_1": {
+      "label": {
+        "calib": "n",
+        "true": 24,
+        "found": 0,
+        "spurious": 3,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 20,
+        "x_unit": "n",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "six dense panels, x axes not calibrated; 3 four-point fragments"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05363/fig_p18_1": {
+      "label": {
+        "calib": "p",
+        "true": 30,
+        "found": 22,
+        "spurious": 2,
+        "splits": 4,
+        "values_ok": 16,
+        "named_ok": 4,
+        "named_wrong": 4,
+        "legend_curves": 14,
+        "x_unit": "y",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "6 panels; (a) 4 tiny subpanels not calibrated; labels mislead names ('on Tc', 'T=0'); bands as areas"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05436/fig_p14_1": {
+      "label": {
+        "calib": "p",
+        "true": 18,
+        "found": 6,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 6,
+        "named_ok": 3,
+        "named_wrong": 0,
+        "legend_curves": 18,
+        "x_unit": "y",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "3x3 grid; only top row extracted (other rows' y axes not found); 'mean radius (nm)' unit missed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05496/fig_p4_1": {
+      "label": {
+        "calib": "p",
+        "true": 4,
+        "found": 2,
+        "spurious": 1,
+        "splits": 1,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "phase-diagram lines; panel 2 axes misread from annotation text"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05496/fig_p6_1": {
+      "label": {
+        "calib": "n",
+        "true": 0,
+        "found": 0,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "contour maps (not curves); one spurious trace"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05496/fig_p7_1": {
+      "label": {
+        "calib": "y",
+        "true": 7,
+        "found": 6,
+        "spurious": 0,
+        "splits": 7,
+        "values_ok": 6,
+        "named_ok": 3,
+        "named_wrong": 4,
+        "legend_curves": 7,
+        "x_unit": "y",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "inline end labels used as names, some OCR garbage; second panel y read as unit C"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05710/fig_p9_1": {
+      "label": {
+        "calib": "p",
+        "true": 5,
+        "found": 1,
+        "spurious": 0,
+        "splits": 1,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 4,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "panel (a) log y axis not found: 4 series lost; (b) ×1e-16 multiplier visible, values ok"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05714/fig_p11_1": {
+      "label": {
+        "calib": "p",
+        "true": 6,
+        "found": 3,
+        "spurious": 0,
+        "splits": 30,
+        "values_ok": 3,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "colour-mapped bands split into dozens of marker groups; panel (a) not extracted"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p28_1": {
+      "label": {
+        "calib": "p",
+        "true": 12,
+        "found": 1,
+        "spurious": 0,
+        "splits": 1,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "6 small panels; only one panel's axes found"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p43_1": {
+      "label": {
+        "calib": "y",
+        "true": 7,
+        "found": 1,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 6,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "3 stacked panels; only the top one calibrated; 2θ (°) unit not read"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p46_1": {
+      "label": {
+        "calib": "y",
+        "true": 9,
+        "found": 1,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 8,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "same layout as p43_1"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05844/fig_p8_1": {
+      "label": {
+        "calib": "y",
+        "true": 16,
+        "found": 16,
+        "spurious": 0,
+        "splits": 16,
+        "values_ok": 16,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "8 panels x 2 series, all found; markers and lines emitted separately"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05849/fig_p16_1": {
+      "label": {
+        "calib": "n",
+        "true": 2,
+        "found": 0,
+        "spurious": 2,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 2,
+        "x_unit": "n",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "x axes not calibrated; 2- and 7-point fragments"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.05905/fig_p16_1": {
+      "label": {
+        "calib": "y",
+        "true": 0,
+        "found": 0,
+        "spurious": 8,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "n",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "phase-map regions (not curves); traces follow region boundaries; unit 10^12 cm^-2 misread"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06158/fig_p5_2": {
+      "label": {
+        "calib": "p",
+        "true": 18,
+        "found": 2,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 2,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 18,
+        "x_unit": "n",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "3 panels x 6 series with error bars, faint colours; units meV/atom etc. missed"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06158/fig_p8_1": {
+      "label": {
+        "calib": "y",
+        "true": 3,
+        "found": 3,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 2,
+        "named_ok": 2,
+        "named_wrong": 1,
+        "legend_curves": 3,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "250 cfgs (orange) traced as red and left unnamed; 500 cfgs follows the error bar at the end"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p22_1": {
+      "label": {
+        "calib": "p",
+        "true": 11,
+        "found": 8,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 8,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "(a) categorical strip plot not extracted; scatter groups in (b)(c) found by colour"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p23_2": {
+      "label": {
+        "calib": "p",
+        "true": 8,
+        "found": 2,
+        "spurious": 2,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 2,
+        "legend_curves": 2,
+        "x_unit": "-",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "(c) strip plot not extracted; (d) histograms extracted but x calibration wrong (eV unit missed)"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p28_1": {
+      "label": {
+        "calib": "y",
+        "true": 4,
+        "found": 4,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 4,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 4,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "4 lines found; legend (line colours) not matched; (b) is a confusion matrix, correctly ignored"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p32_4": {
+      "label": {
+        "calib": "y",
+        "true": 3,
+        "found": 3,
+        "spurious": 1,
+        "splits": 5,
+        "values_ok": 3,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "markers, lines and bands of 3 series emitted separately; heat map ignored"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06173/fig_p7_1": {
+      "label": {
+        "calib": "p",
+        "true": 12,
+        "found": 0,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 1,
+        "legend_curves": 12,
+        "x_unit": "-",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "grey scatter + median lines + coloured markers; one 14-point trace named from legend"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06283/fig_p11_3": {
+      "label": {
+        "calib": "y",
+        "true": 14,
+        "found": 9,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 9,
+        "named_ok": 8,
+        "named_wrong": 0,
+        "legend_curves": 14,
+        "x_unit": "y",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "7 adsorbates x 2 panels; panel (b) mostly lost; one-letter-off names mostly right"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2610.06696/fig_p6_1": {
+      "label": {
+        "calib": "p",
+        "true": 18,
+        "found": 6,
+        "spurious": 0,
+        "splits": 4,
+        "values_ok": 6,
+        "named_ok": 2,
+        "named_wrong": 2,
+        "legend_curves": 18,
+        "x_unit": "-",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "only the first panel; DFT markers named, k.p lines mostly unnamed; two names swapped"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p30_1": {
+      "label": {
+        "calib": "p",
+        "true": 4,
+        "found": 2,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 2,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "4 XRD patterns; top panels' y axes not found"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p35_1": {
+      "label": {
+        "calib": "p",
+        "true": 12,
+        "found": 3,
+        "spurious": 0,
+        "splits": 2,
+        "values_ok": 3,
+        "named_ok": 1,
+        "named_wrong": 3,
+        "legend_curves": 12,
+        "x_unit": "n",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "only panel (d) traced; most traces named 'Method B'; equation text used as a name; mm-2 read as mm2"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1209.4546/fig_p38_1": {
+      "label": {
+        "calib": "y",
+        "true": 4,
+        "found": 3,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 3,
+        "named_ok": 2,
+        "named_wrong": 1,
+        "legend_curves": 3,
+        "x_unit": "y",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "fit line traced and named 'Method A'; 'MPa' read as 'MP'"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p20_1": {
+      "label": {
+        "calib": "p",
+        "true": 16,
+        "found": 4,
+        "spurious": 1,
+        "splits": 0,
+        "values_ok": 4,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 12,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "only panel A (4 curves) traced; marker panels B-D not extracted"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1605.04251/fig_p21_1": {
+      "label": {
+        "calib": "y",
+        "true": 9,
+        "found": 3,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 3,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 9,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 9,
+        "note": "merged=9: three black curves per panel traced as one"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p28_1": {
+      "label": {
+        "calib": "y",
+        "true": 5,
+        "found": 1,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 5,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "black curves: only Si traced"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p34_1": {
+      "label": {
+        "calib": "y",
+        "true": 5,
+        "found": 0,
+        "spurious": 8,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 4,
+        "legend_curves": 5,
+        "x_unit": "-",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "stacked bars: traces follow bar edges, legend names put on them; black curve not traced"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p37_1": {
+      "label": {
+        "calib": "y",
+        "true": 1,
+        "found": 1,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "clean single curve"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p45_1": {
+      "label": {
+        "calib": "p",
+        "true": 6,
+        "found": 1,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 1,
+        "legend_curves": 6,
+        "x_unit": "n",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "black curves of one style family: trace jumps between f curves; named from a region label"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p46_2": {
+      "label": {
+        "calib": "y",
+        "true": 8,
+        "found": 1,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 5,
+        "x_unit": "y",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "grey markers not traced; one black line found"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p52_1": {
+      "label": {
+        "calib": "y",
+        "true": 4,
+        "found": 1,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 4,
+        "x_unit": "y",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "black lines cross: the one trace switches lines at the crossing"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p56_1": {
+      "label": {
+        "calib": "y",
+        "true": 3,
+        "found": 2,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 2,
+        "named_ok": 2,
+        "named_wrong": 0,
+        "legend_curves": 3,
+        "x_unit": "y",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "black dashed series lost; mm3 read without N.m"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p58_1": {
+      "label": {
+        "calib": "y",
+        "true": 4,
+        "found": 1,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 4,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "old scanned black plot; the one trace hops between curves"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p59_1": {
+      "label": {
+        "calib": "y",
+        "true": 4,
+        "found": 3,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 3,
+        "named_ok": 3,
+        "named_wrong": 0,
+        "legend_curves": 4,
+        "x_unit": "y",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "black AFe3 series lost; coloured ones right"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1707.01920/fig_p62_1": {
+      "label": {
+        "calib": "y",
+        "true": 3,
+        "found": 1,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 1,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 3,
+        "x_unit": "y",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "log x read right; two black series lost"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p21_1": {
+      "label": {
+        "calib": "y",
+        "true": 8,
+        "found": 7,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 7,
+        "named_ok": 7,
+        "named_wrong": 0,
+        "legend_curves": 8,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "vector bars; one white bar series not extracted"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "1712.09177/fig_p25_2": {
+      "label": {
+        "calib": "y",
+        "true": 6,
+        "found": 6,
+        "spurious": 0,
+        "splits": 6,
+        "values_ok": 6,
+        "named_ok": 6,
+        "named_wrong": 0,
+        "legend_curves": 6,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "vector; markers and spline lines emitted separately"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p12_2": {
+      "label": {
+        "calib": "p",
+        "true": 50,
+        "found": 5,
+        "spurious": 0,
+        "splits": 2,
+        "values_ok": 2,
+        "named_ok": 2,
+        "named_wrong": 0,
+        "legend_curves": 50,
+        "x_unit": "-",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "~25 coloured curves per panel; bottom panel x axis not found; noisy traces"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p19_1": {
+      "label": {
+        "calib": "n",
+        "true": 0,
+        "found": 0,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "composition bar chart + number table: no curves; 21 bogus panels from table numbers, correctly no series"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2405.08900/fig_p19_2": {
+      "label": {
+        "calib": "n",
+        "true": 0,
+        "found": 0,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "-",
+        "merged": 0,
+        "note": "same as p19_1"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2505.00401/fig_p10_1": {
+      "label": {
+        "calib": "y",
+        "true": 2,
+        "found": 1,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 1,
+        "named_ok": 1,
+        "named_wrong": 0,
+        "legend_curves": 2,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "grey Cu series lost"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2505.00401/fig_p6_1": {
+      "label": {
+        "calib": "y",
+        "true": 6,
+        "found": 4,
+        "spurious": 0,
+        "splits": 0,
+        "values_ok": 4,
+        "named_ok": 4,
+        "named_wrong": 0,
+        "legend_curves": 6,
+        "x_unit": "-",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "4 of 6 MD stress-strain curves, names right; Ag_r=3.5 (black) and Ag_r=4.5 lost"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2603.19905/fig_p11_2": {
+      "label": {
+        "calib": "p",
+        "true": 4,
+        "found": 4,
+        "spurious": 4,
+        "splits": 0,
+        "values_ok": 0,
+        "named_ok": 0,
+        "named_wrong": 0,
+        "legend_curves": 4,
+        "x_unit": "y",
+        "y_unit": "y",
+        "merged": 0,
+        "note": "vector, but y offset wrong: every trace sits below zero; faint per-sample curves also emitted"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "2603.19905/fig_p17_1": {
+      "label": {
+        "calib": "p",
+        "true": 32,
+        "found": 21,
+        "spurious": 2,
+        "splits": 0,
+        "values_ok": 21,
+        "named_ok": 0,
+        "named_wrong": 3,
+        "legend_curves": 0,
+        "x_unit": "-",
+        "y_unit": "n",
+        "merged": 0,
+        "note": "4 parity panels; bottom row lost; panel titles used as names; x unit not read"
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    }
+  }
+}

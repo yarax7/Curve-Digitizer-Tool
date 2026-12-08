@@ -1,0 +1,131 @@
+{
+  "goal": {
+    "inputs": [
+      "zeng2010"
+    ],
+    "prompt": null,
+    "definition": null,
+    "text": null
+  },
+  "planner": "rules",
+  "selected": {
+    "curve-extraction": "no request: extract every curve figure",
+    "table-extraction": "tables go in the dataset package"
+  },
+  "steps": [
+    {
+      "i": 1,
+      "skill": "planner",
+      "tool": "rules",
+      "target": "goal",
+      "why": "goal: Extract all data from the papers' figures and tables into a dataset",
+      "result": "skills: curve-extraction, table-extraction",
+      "seconds": 0.0,
+      "ok": true,
+      "reasons": {
+        "curve-extraction": "no request: extract every curve figure",
+        "table-extraction": "tables go in the dataset package"
+      }
+    },
+    {
+      "i": 2,
+      "skill": "paper-intake",
+      "tool": "add_papers",
+      "target": "inputs",
+      "why": "every run starts from papers",
+      "result": "1 paper(s)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "i": 3,
+      "skill": "figure-finding",
+      "tool": "find_figures",
+      "target": "zeng2010",
+      "why": "figure skills need the paper's figures",
+      "result": "4 curves",
+      "seconds": 511.4,
+      "ok": true
+    },
+    {
+      "i": 4,
+      "skill": "curve-extraction",
+      "tool": "extract_curves",
+      "target": "zeng2010/fig_p2_1",
+      "why": "figure classified as curves",
+      "result": "tier -: 0 curve(s), 0 accept, needs review",
+      "seconds": 2238.4,
+      "ok": true
+    },
+    {
+      "i": 5,
+      "skill": "axis-reading",
+      "tool": "read_axes",
+      "target": "zeng2010/fig_p2_1",
+      "why": "curve extraction gave no data: find out why",
+      "result": "1 complete panel(s) of 1; no warnings",
+      "seconds": 312.0,
+      "ok": true
+    },
+    {
+      "i": 6,
+      "skill": "curve-extraction",
+      "tool": "extract_curves",
+      "target": "zeng2010/fig_p3_1",
+      "why": "figure classified as curves",
+      "result": "tier C_model: 9 curve(s), 0 accept, needs review",
+      "seconds": 16.1,
+      "ok": true
+    },
+    {
+      "i": 7,
+      "skill": "curve-extraction",
+      "tool": "extract_curves",
+      "target": "zeng2010/fig_p4_1",
+      "why": "figure classified as curves",
+      "result": "tier A_vector: 3 curve(s), 3 accept",
+      "seconds": 22.3,
+      "ok": true
+    },
+    {
+      "i": 8,
+      "skill": "curve-extraction",
+      "tool": "extract_curves",
+      "target": "zeng2010/fig_p5_1",
+      "why": "figure classified as curves",
+      "result": "tier A_vector: 11 curve(s), 11 accept",
+      "seconds": 8.9,
+      "ok": true
+    },
+    {
+      "i": 9,
+      "skill": "table-extraction",
+      "tool": "extract_tables",
+      "target": "zeng2010",
+      "why": "tables go in the dataset package",
+      "result": "0 table(s) kept",
+      "seconds": 12.5,
+      "ok": true
+    },
+    {
+      "i": 10,
+      "skill": "quality-review",
+      "tool": "review",
+      "target": "run",
+      "why": "every run lists what a person must check",
+      "result": "14 curves accept, 9 review, 0 drop; 11 item(s) to check",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "i": 11,
+      "skill": "dataset-builder",
+      "tool": "build_dataset",
+      "target": "run",
+      "why": "every run ends with the dataset package",
+      "result": "error: IllegalCharacterError: Fig. 3. Deviator stress versus axial strain recorded in triaxial tests on JSC-1A \u0001density=1,659 kg/m3\u0002 cannot be used in worksheets.",
+      "seconds": 0.2,
+      "ok": false
+    }
+  ]
+}

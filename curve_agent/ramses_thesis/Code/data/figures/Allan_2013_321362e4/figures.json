@@ -1,0 +1,227 @@
+[
+  {
+    "file": "fig_p4_1.png",
+    "page": 4,
+    "box_px": [
+      69,
+      85,
+      1595,
+      1444
+    ],
+    "raw_box_px": [
+      104,
+      85,
+      1595,
+      1433
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "diagrams",
+    "class_confidence": 0.5298,
+    "class_scores": {
+      "curves": 0.0083,
+      "images": 0.4619,
+      "diagrams": 0.5298
+    }
+  },
+  {
+    "file": "fig_p5_1.png",
+    "page": 5,
+    "box_px": [
+      95,
+      85,
+      952,
+      1096
+    ],
+    "raw_box_px": [
+      116,
+      85,
+      843,
+      1083
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "images",
+    "class_confidence": 0.9208,
+    "class_scores": {
+      "curves": 0.0022,
+      "images": 0.9208,
+      "diagrams": 0.077
+    }
+  },
+  {
+    "file": "fig_p6_1.png",
+    "page": 6,
+    "box_px": [
+      377,
+      81,
+      1275,
+      761
+    ],
+    "raw_box_px": [
+      423,
+      81,
+      1275,
+      761
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "diagrams",
+    "class_confidence": 0.8956,
+    "class_scores": {
+      "curves": 0.008,
+      "images": 0.0964,
+      "diagrams": 0.8956
+    }
+  },
+  {
+    "file": "fig_p6_2.png",
+    "page": 6,
+    "box_px": [
+      780,
+      1007,
+      1598,
+      1456
+    ],
+    "raw_box_px": [
+      874,
+      1014,
+      1598,
+      1456
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "curves",
+    "class_confidence": 0.9773,
+    "class_scores": {
+      "curves": 0.9773,
+      "images": 0.0211,
+      "diagrams": 0.0016
+    }
+  },
+  {
+    "file": "fig_p7_1.png",
+    "page": 7,
+    "box_px": [
+      162,
+      90,
+      1595,
+      1162
+    ],
+    "raw_box_px": [
+      162,
+      90,
+      1595,
+      1162
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "images",
+    "class_confidence": 1.0,
+    "class_scores": {
+      "curves": 0.0,
+      "images": 1.0,
+      "diagrams": 0.0
+    }
+  },
+  {
+    "file": "fig_p7_2.png",
+    "page": 7,
+    "box_px": [
+      90,
+      1449,
+      952,
+      1947
+    ],
+    "raw_box_px": [
+      96,
+      1449,
+      830,
+      1942
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "curves",
+    "class_confidence": 0.9418,
+    "class_scores": {
+      "curves": 0.9418,
+      "images": 0.045,
+      "diagrams": 0.0132
+    }
+  },
+  {
+    "file": "fig_p8_1.png",
+    "page": 8,
+    "box_px": [
+      232,
+      92,
+      708,
+      425
+    ],
+    "raw_box_px": [
+      232,
+      92,
+      708,
+      425
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "images",
+    "class_confidence": 0.908,
+    "class_scores": {
+      "curves": 0.031,
+      "images": 0.908,
+      "diagrams": 0.0609
+    }
+  },
+  {
+    "file": "fig_p8_2.png",
+    "page": 8,
+    "box_px": [
+      967,
+      93,
+      1509,
+      973
+    ],
+    "raw_box_px": [
+      967,
+      93,
+      1509,
+      973
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "images",
+    "class_confidence": 0.9631,
+    "class_scores": {
+      "curves": 0.0027,
+      "images": 0.9631,
+      "diagrams": 0.0341
+    }
+  },
+  {
+    "file": "fig_p8_3.png",
+    "page": 8,
+    "box_px": [
+      210,
+      466,
+      721,
+      903
+    ],
+    "raw_box_px": [
+      210,
+      466,
+      713,
+      903
+    ],
+    "dpi": 200,
+    "layout_label": "Figure",
+    "class": "images",
+    "class_confidence": 0.9986,
+    "class_scores": {
+      "curves": 0.0003,
+      "images": 0.9986,
+      "diagrams": 0.0011
+    }
+  }
+]

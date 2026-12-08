@@ -1,0 +1,1377 @@
+{
+  "task": "conditions",
+  "items": {
+    "c1": {
+      "label": {
+        "text": "c-Si",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c2": {
+      "label": {
+        "text": "NO2/BNGr-3",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "NO2/BNGr-3",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c3": {
+      "label": {
+        "text": "HfCrTaTiZr",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "HfCrTaTiZr",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c4": {
+      "label": {
+        "text": "Eloguet All Kov Incoherent",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c5": {
+      "label": {
+        "text": "0.0050 mol dm-3",
+        "expected": [
+          {
+            "quantity": "concentration",
+            "value": 0.005,
+            "unit": "mol/dm3"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c6": {
+      "label": {
+        "text": "AlScMnTiV",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "AlScMnTiV",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c7": {
+      "label": {
+        "text": "D[meV",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c8": {
+      "label": {
+        "text": "Mn3+",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c9": {
+      "label": {
+        "text": "Tucker",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c10": {
+      "label": {
+        "text": "4 GHz",
+        "expected": [
+          {
+            "quantity": "frequency",
+            "value": 4.0,
+            "unit": "GHz"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c11": {
+      "label": {
+        "text": "1st cycle",
+        "expected": [
+          {
+            "quantity": "cycle",
+            "value": 1.0,
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c12": {
+      "label": {
+        "text": "Thermodynamic Shift (meV/atom)",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c13": {
+      "label": {
+        "text": "DFT 0 K",
+        "expected": [
+          {
+            "quantity": "temperature",
+            "value": 0.0,
+            "unit": "K"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c14": {
+      "label": {
+        "text": "ky (1/Å",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c15": {
+      "label": {
+        "text": "- Point 3",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c16": {
+      "label": {
+        "text": "Scalar: unchanged",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c17": {
+      "label": {
+        "text": "2.4×10^3",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c18": {
+      "label": {
+        "text": "Polaron (165)",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c19": {
+      "label": {
+        "text": "J=0.4 eV",
+        "expected": [
+          {
+            "quantity": "energy",
+            "value": 0.4,
+            "unit": "eV"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c20": {
+      "label": {
+        "text": "MPCA = 32",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c21": {
+      "label": {
+        "text": "80th",
+        "expected": [
+          {
+            "quantity": "cycle",
+            "value": 80.0,
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c22": {
+      "label": {
+        "text": "Experiment, 800 K",
+        "expected": [
+          {
+            "quantity": "temperature",
+            "value": 800.0,
+            "unit": "K"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c23": {
+      "label": {
+        "text": "Z X",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c24": {
+      "label": {
+        "text": "75°0=",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c25": {
+      "label": {
+        "text": "A M M A M M M M M A M M A M M A M M A M M A M M M A M",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c26": {
+      "label": {
+        "text": "True residual after A",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c27": {
+      "label": {
+        "text": "Total RMSE",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c28": {
+      "label": {
+        "text": "50 min",
+        "expected": [
+          {
+            "quantity": "time",
+            "value": 50.0,
+            "unit": "min"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c29": {
+      "label": {
+        "text": "Gumbel prediction",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c30": {
+      "label": {
+        "text": "3D morphology",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c31": {
+      "label": {
+        "text": "Floquet+Volkov Incoherent",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c32": {
+      "label": {
+        "text": "Co",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c33": {
+      "label": {
+        "text": "insulator (ξ ≈4.1)",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c34": {
+      "label": {
+        "text": "Floquet Volkov Coherent",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c35": {
+      "label": {
+        "text": "0.0010 mol dm-3",
+        "expected": [
+          {
+            "quantity": "concentration",
+            "value": 0.001,
+            "unit": "mol/dm3"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c36": {
+      "label": {
+        "text": "LED-B3 (4103 K)",
+        "expected": [
+          {
+            "quantity": "temperature",
+            "value": 4103.0,
+            "unit": "K"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c37": {
+      "label": {
+        "text": "A: thermal",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c38": {
+      "label": {
+        "text": "t = 0 fs",
+        "expected": [
+          {
+            "quantity": "time",
+            "value": 0.0,
+            "unit": "fs"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c39": {
+      "label": {
+        "text": "୧ର",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c40": {
+      "label": {
+        "text": "PhaseMatcher: joint re-estimation",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c41": {
+      "label": {
+        "text": "Ramberg-Osgood",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c42": {
+      "label": {
+        "text": "ɔ ‘Õ1",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c43": {
+      "label": {
+        "text": "hexyl",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c44": {
+      "label": {
+        "text": "CgMIM Cl",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "CgMIM Cl",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c45": {
+      "label": {
+        "text": "Without physics guidance",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c46": {
+      "label": {
+        "text": "Total",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c47": {
+      "label": {
+        "text": "Ref. B",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c48": {
+      "label": {
+        "text": "0.0000 mol dm 3",
+        "expected": [
+          {
+            "quantity": "concentration",
+            "value": 0.0,
+            "unit": "mol/dm3"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c49": {
+      "label": {
+        "text": "500 cfgs",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c50": {
+      "label": {
+        "text": "1 GHz",
+        "expected": [
+          {
+            "quantity": "frequency",
+            "value": 1.0,
+            "unit": "GHz"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c51": {
+      "label": {
+        "text": "3 GHz",
+        "expected": [
+          {
+            "quantity": "frequency",
+            "value": 3.0,
+            "unit": "GHz"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c52": {
+      "label": {
+        "text": "MF1",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c53": {
+      "label": {
+        "text": "MF1 rank {8} 300 K",
+        "expected": [
+          {
+            "quantity": "temperature",
+            "value": 300.0,
+            "unit": "K"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c54": {
+      "label": {
+        "text": "uncompressed 0 K",
+        "expected": [
+          {
+            "quantity": "temperature",
+            "value": 0.0,
+            "unit": "K"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c55": {
+      "label": {
+        "text": "ct/6",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c56": {
+      "label": {
+        "text": "5th cycle",
+        "expected": [
+          {
+            "quantity": "cycle",
+            "value": 5.0,
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c57": {
+      "label": {
+        "text": "Co2+",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c58": {
+      "label": {
+        "text": "0.0000 mol dm-3",
+        "expected": [
+          {
+            "quantity": "concentration",
+            "value": 0.0,
+            "unit": "mol/dm3"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c59": {
+      "label": {
+        "text": "CIE FL-10",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c60": {
+      "label": {
+        "text": "J = 0.2 eV",
+        "expected": [
+          {
+            "quantity": "energy",
+            "value": 0.2,
+            "unit": "eV"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c61": {
+      "label": {
+        "text": "c-si",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c62": {
+      "label": {
+        "text": "100 < r < 175 nm",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c63": {
+      "label": {
+        "text": "= 20 nm",
+        "expected": [
+          {
+            "quantity": "length",
+            "value": 20.0,
+            "unit": "nm"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c64": {
+      "label": {
+        "text": "09 = Ho",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c65": {
+      "label": {
+        "text": "- 0.0010 mol dm3",
+        "expected": [
+          {
+            "quantity": "concentration",
+            "value": 0.001,
+            "unit": "mol/dm3"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c66": {
+      "label": {
+        "text": "Scalar with true A removed",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c67": {
+      "label": {
+        "text": "modynamic Shift (meV/aton",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c68": {
+      "label": {
+        "text": "Theory",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c69": {
+      "label": {
+        "text": "MoSe2",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "MoSe2",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c70": {
+      "label": {
+        "text": "t (meV)",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c71": {
+      "label": {
+        "text": "Micromagnetic",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c72": {
+      "label": {
+        "text": "Kioxia",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c73": {
+      "label": {
+        "text": "expt.",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c74": {
+      "label": {
+        "text": "Reference A",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c75": {
+      "label": {
+        "text": "yz",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c76": {
+      "label": {
+        "text": "α = 0.0",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c77": {
+      "label": {
+        "text": "ηgeo = 0",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c78": {
+      "label": {
+        "text": "^at = 0 me V",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c79": {
+      "label": {
+        "text": "SK hynix",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c80": {
+      "label": {
+        "text": "G3",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c81": {
+      "label": {
+        "text": "ntensity (A.U.)",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c82": {
+      "label": {
+        "text": "0.0010 mol dm3",
+        "expected": [
+          {
+            "quantity": "concentration",
+            "value": 0.001,
+            "unit": "mol/dm3"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c83": {
+      "label": {
+        "text": "J=0.2 eV",
+        "expected": [
+          {
+            "quantity": "energy",
+            "value": 0.2,
+            "unit": "eV"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c84": {
+      "label": {
+        "text": "90 min",
+        "expected": [
+          {
+            "quantity": "time",
+            "value": 90.0,
+            "unit": "min"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c85": {
+      "label": {
+        "text": "qoop",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c86": {
+      "label": {
+        "text": "t = 40 s",
+        "expected": [
+          {
+            "quantity": "time",
+            "value": 40.0,
+            "unit": "s"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c87": {
+      "label": {
+        "text": "on Tc",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c88": {
+      "label": {
+        "text": "Tc",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c89": {
+      "label": {
+        "text": "Kynol",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c90": {
+      "label": {
+        "text": "θη",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c91": {
+      "label": {
+        "text": "NO/BNGr-3",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "NO/BNGr-3",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c92": {
+      "label": {
+        "text": "CgMImHSO4",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "CgMImHSO4",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c93": {
+      "label": {
+        "text": "Vdc = 490V",
+        "expected": [
+          {
+            "quantity": "potential",
+            "value": 490.0,
+            "unit": "V"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c94": {
+      "label": {
+        "text": "εs2",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c95": {
+      "label": {
+        "text": "O(2p)",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c96": {
+      "label": {
+        "text": "zfi",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c97": {
+      "label": {
+        "text": "CsPbCl3 - DFT",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "CsPbCl3",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c98": {
+      "label": {
+        "text": "Tp=513 K; Vp = 250V; d = 0.90mm",
+        "expected": [
+          {
+            "quantity": "temperature",
+            "value": 513.0,
+            "unit": "K"
+          },
+          {
+            "quantity": "potential",
+            "value": 250.0,
+            "unit": "V"
+          },
+          {
+            "quantity": "length",
+            "value": 0.9,
+            "unit": "mm"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c99": {
+      "label": {
+        "text": "U=1.50 eV",
+        "expected": [
+          {
+            "quantity": "energy",
+            "value": 1.5,
+            "unit": "eV"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c100": {
+      "label": {
+        "text": "Uncompressed",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c101": {
+      "label": {
+        "text": "Cr3+",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c102": {
+      "label": {
+        "text": "Cr12 Ir20 Ti2 V4W2",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "Cr12 Ir20 Ti2 V4W2",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c103": {
+      "label": {
+        "text": "θн = 30 ·",
+        "expected": [
+          {
+            "quantity": "angle",
+            "value": 30.0,
+            "unit": "°"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c104": {
+      "label": {
+        "text": "Fe3+",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c105": {
+      "label": {
+        "text": "Precision",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c106": {
+      "label": {
+        "text": "C4MImHSO4",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "C4MImHSO4",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c107": {
+      "label": {
+        "text": "Φ = 30°",
+        "expected": [
+          {
+            "quantity": "angle",
+            "value": 30.0,
+            "unit": "°"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c108": {
+      "label": {
+        "text": "3.33 × 10^2s",
+        "expected": [
+          {
+            "quantity": "time",
+            "value": 333.0,
+            "unit": "s"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c109": {
+      "label": {
+        "text": "CgMIM Br",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "CgMIM Br",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c110": {
+      "label": {
+        "text": "CgMImBr",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "CgMImBr",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c111": {
+      "label": {
+        "text": "With physics guidance",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c112": {
+      "label": {
+        "text": "experiment Tc",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c113": {
+      "label": {
+        "text": "WS2",
+        "expected": [
+          {
+            "quantity": "material",
+            "value": "WS2",
+            "unit": null
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c114": {
+      "label": {
+        "text": "[0.1, 0.5]",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c115": {
+      "label": {
+        "text": "G3 (FEC)",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c116": {
+      "label": {
+        "text": "(mV)",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c117": {
+      "label": {
+        "text": "10 min",
+        "expected": [
+          {
+            "quantity": "time",
+            "value": 10.0,
+            "unit": "min"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c118": {
+      "label": {
+        "text": "Exp. 1 um depth",
+        "expected": [
+          {
+            "quantity": "length",
+            "value": 1.0,
+            "unit": "µm"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c119": {
+      "label": {
+        "text": "U=1.00 eV",
+        "expected": [
+          {
+            "quantity": "energy",
+            "value": 1.0,
+            "unit": "eV"
+          }
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    },
+    "c120": {
+      "label": {
+        "text": "Linewidth Г (ps-1)",
+        "expected": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:30"
+    }
+  }
+}

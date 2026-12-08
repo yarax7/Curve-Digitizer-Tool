@@ -1,0 +1,720 @@
+[
+  {
+    "id": "2202.13945",
+    "title": "Sample paper: X-ray defect detection (original test document)",
+    "field": "ndt",
+    "query": "manual",
+    "published": null,
+    "downloaded": null,
+    "source": "none",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "1506.03583",
+    "title": "Continuum dislocation theory accounting for statistically stored dislocations and Taylor hardening",
+    "published": "2015-06-11",
+    "field": "materials",
+    "query": "abs:\"stress-strain curve\" AND cat:cond-mat.mtrl-sci",
+    "downloaded": "2026-09-21",
+    "source": "tar",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "2206.12658",
+    "title": "The Yield Volume Fraction approach to the description of the stress-strain curve of a nickel-base superalloy",
+    "published": "2022-06-25",
+    "field": "materials",
+    "query": "abs:\"stress-strain curve\" AND cat:cond-mat.mtrl-sci",
+    "downloaded": "2026-09-21",
+    "source": "none",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "1408.5982",
+    "title": "More ferroelectrics discovered by switching spectroscopy piezoresponse force microscopy?",
+    "published": "2014-08-26",
+    "field": "materials",
+    "query": "abs:\"hysteresis loop\" AND cat:cond-mat.mtrl-sci",
+    "downloaded": "2026-09-21",
+    "source": "none",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "2205.03349",
+    "title": "A Monte Carlo study on the temperature dependence of hysteresis loops in Ising Spin-1 Square Bilayers",
+    "published": "2022-05-06",
+    "field": "materials",
+    "query": "abs:\"hysteresis loop\" AND cat:cond-mat.mtrl-sci",
+    "downloaded": "2026-09-21",
+    "source": "tar",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "2302.01930",
+    "title": "A phase field model for high-cycle fatigue: total-life analysis",
+    "published": "2023-02-01",
+    "field": "mechanical",
+    "query": "abs:\"fatigue\" AND abs:\"S-N curve\"",
+    "downloaded": "2026-09-21",
+    "source": "tar",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "2510.03355",
+    "title": "High Cycle S-N curve prediction for Al 7075-T6 alloy using Recurrent Neural Networks (RNNs)",
+    "published": "2025-10-02",
+    "field": "mechanical",
+    "query": "abs:\"fatigue\" AND abs:\"S-N curve\"",
+    "downloaded": "2026-09-21",
+    "source": "tar",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "1305.2876",
+    "title": "Multi-q Pattern Classification of Polarization Curves",
+    "published": "2013-05-10",
+    "field": "corrosion",
+    "query": "abs:\"polarization curve\" AND abs:\"corrosion\"",
+    "downloaded": "2026-09-21",
+    "source": "tar",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "2102.02006",
+    "title": "Inhibition of steel corrosion with imidazolium-based compounds -- experimental and theoretical study",
+    "published": "2021-02-03",
+    "field": "corrosion",
+    "query": "abs:\"polarization curve\" AND abs:\"corrosion\"",
+    "downloaded": "2026-09-21",
+    "source": "tar",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "2211.16148",
+    "title": "Implementation of Bounded Diffusion Impedance in a Model Pyeis to Correctly Simulate Flow Gradient on Channel-Electrode in Microfluidics",
+    "published": "2022-11-29",
+    "field": "electrical",
+    "query": "abs:\"impedance spectroscopy\" AND abs:\"Nyquist\" AND abs:\"measured\"",
+    "downloaded": "2026-09-21",
+    "source": "none",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "0709.0266",
+    "title": "Investigation of Bioglass-Electrode Interfaces after Thermal Poling",
+    "published": "2007-09-03",
+    "field": "electrical",
+    "query": "abs:\"impedance spectroscopy\" AND abs:\"Nyquist\" AND abs:\"measured\"",
+    "downloaded": "2026-09-21",
+    "source": "none",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "2106.09188",
+    "title": "Physics-informed CoKriging model of a redox flow battery",
+    "published": "2021-06-17",
+    "field": "energy",
+    "query": "abs:\"charge-discharge curves\" AND abs:\"battery\"",
+    "downloaded": "2026-09-21",
+    "source": "tar",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "1605.05477",
+    "title": "A TEM study of morphological and structural degradation phenomena in LiFePO4-CB cathodes",
+    "published": "2016-05-18",
+    "field": "energy",
+    "query": "abs:\"charge-discharge curves\" AND abs:\"battery\"",
+    "downloaded": "2026-09-21",
+    "source": "none",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "1909.06572",
+    "title": "Data-driven approach for synchrotron X-ray Laue microdiffraction scan analysis",
+    "published": "2019-09-14",
+    "field": "spectroscopy",
+    "query": "abs:\"X-ray diffraction\" AND abs:\"patterns\" AND cat:cond-mat.mtrl-sci",
+    "downloaded": "2026-09-21",
+    "source": "tar",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "2401.13468",
+    "title": "Revisiting the pressure-induced phase transitions of Methylammonium Lead Bromide Perovskite",
+    "published": "2024-01-24",
+    "field": "spectroscopy",
+    "query": "abs:\"X-ray diffraction\" AND abs:\"patterns\" AND cat:cond-mat.mtrl-sci",
+    "downloaded": "2026-09-21",
+    "source": "none",
+    "source_fetched": "2026-09-29"
+  },
+  {
+    "id": "2610.06763",
+    "title": "Unraveling Fermi liquid charge and heat transport in RuO$_{2}$",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.str-el",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06763v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06696",
+    "title": "Strain tunability of electron and hole g-factors in CsPb$X_3$: bulk and nanocrystals",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06696v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06655",
+    "title": "Structural, electronic, and magnetic properties of HoCo$_2$ thin films grown by pulsed laser deposition",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06655v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06568",
+    "title": "Dynamical Valence Fluctuations and Magnetic Anisotropy in Sm(Co,Cu)$_5$",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.str-el",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06568v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06467",
+    "title": "Quantum spectral thermodynamics and active learning enable million-scale exploration of high-entropy ceramics",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06467v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06449",
+    "title": "Exact vortex decomposition of the shift current",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mes-hall",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06449v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06395",
+    "title": "The phonomagnet: Spontaneous order of phonon angular momentum",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06395v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06363",
+    "title": "The future of 3D NAND flash technology",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mes-hall",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06363v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06322",
+    "title": "Agentic schema-guided extraction of materials process knowledge from scientific literature",
+    "published": "2026-10-05",
+    "primary_category": "cs.CL",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06322v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06283",
+    "title": "First-Principles Investigation of Multimodal Toxic Gas Sensing in Carbon-Tuned hBN-Graphene Alloys: Chemiresistive, Work-Function, and Optical Responses",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06283v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06253",
+    "title": "Influence of Electrode Thickness and Electrolyte Composition on SEI Formation and Cycle Stability in Binder-Free Hard Carbon Anodes for Na-Ion Batteries",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06253v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06245",
+    "title": "Probing Quantum Anomalous Hall Transport Under Microwave Irradiation Using a Topological Circulator",
+    "published": "2026-10-05",
+    "primary_category": "quant-ph",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06245v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06173",
+    "title": "State aligned graph wavelet fingerprints of electron trapping in amorphous Si$_3$N$_4$",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06173v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06158",
+    "title": "Compressed magnetic Moment Tensor Potentials via low-rank matrix and tensor factorizations",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06158v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.06157",
+    "title": "Two superconducting pairing models with a Kitaev spin-liquid glue: microscopic kernel and parity alternation on odd-fold bond stars",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.supr-con",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.06157v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05970",
+    "title": "Geometrical Confinement of Magnetic Domains and Domain Walls on Two-Dimensional Cylindrical-Shaped Ferromagnetic Surfaces",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05970v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05941",
+    "title": "Out-of-Plane Oscillating Electric Fields Unlock Low-Temperature Nonequilibrium Superionicity in Quasi-Two-Dimensional AgCrSe2",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05941v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05905",
+    "title": "Intrinsic spin-orbit coupling in graphene stacks",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mes-hall",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05905v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05881",
+    "title": "Giant Conductance Enhancement in Graphene Nanoscrolls via Interlayer-Coupled States",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mes-hall",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05881v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05849",
+    "title": "Deconvoluting Mechanisms of Radiation-Induced Grain Boundary Segregation in Dilute Ni-X (X = Fe, Cr, Mn) Alloys via Ion Irradiation and Phase-field Modeling",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05849v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05844",
+    "title": "PhaseMatcher: Autoregressive Phase-Set Identification with Spectral Decomposition",
+    "published": "2026-10-05",
+    "primary_category": "cs.CE",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05844v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05843",
+    "title": "AnchorPose for Geometry-Aware MOF Assembly through Meso-Grained Pose Generation",
+    "published": "2026-10-05",
+    "primary_category": "cs.CE",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05843v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05714",
+    "title": "Current selects the helicity of a chiral phonon",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mes-hall",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05714v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05710",
+    "title": "Chirality-induced spin selectivity as a nonequilibrium effect: a unified test of competing mechanisms",
+    "published": "2026-10-05",
+    "primary_category": "cond-mat.mes-hall",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05710v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05496",
+    "title": "Density Functional Theory for 2D Transition-Metal Dichalcogenides with Extended Hubbard Parameters",
+    "published": "2026-10-04",
+    "primary_category": "cond-mat.mes-hall",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05496v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05443",
+    "title": "New dimensions in magnetism and superconductivity via 3D nanoprinting with focused electron and ion beams",
+    "published": "2026-10-04",
+    "primary_category": "cond-mat.mes-hall",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05443v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05436",
+    "title": "A Scale-Separated Full-Field Monopole Method for Precipitation Modelling",
+    "published": "2026-10-04",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05436v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05363",
+    "title": "Sliding and stacking thin homo-monolayers from energy landscapes and combinatorics",
+    "published": "2026-10-04",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05363v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05210",
+    "title": "Solid-state reaction synthesis of superconducting refractory-metal germanides for Ge/SiGe quantum devices",
+    "published": "2026-10-04",
+    "primary_category": "cond-mat.supr-con",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05210v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05133",
+    "title": "Computing at the Edge Enabled by Indoor Photovoltaics and Ferroelectrics",
+    "published": "2026-10-04",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05133v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.05002",
+    "title": "Multi-bit Ferroelectric-NAND for High-throughput Massive Database Search",
+    "published": "2026-10-04",
+    "primary_category": "cond-mat.mes-hall",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.05002v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.04958",
+    "title": "Floquet dressing of bulk metallic bands in 2H-NbSe2",
+    "published": "2026-10-04",
+    "primary_category": "cond-mat.str-el",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.04958v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.04903",
+    "title": "Anisotropic mesoscale magnetic scattering across the spin-reorientation transition in TbMn6Sn6",
+    "published": "2026-10-04",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.04903v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.04892",
+    "title": "Identification and Structural Decomposition of Hidden Defect Configurations: A Case Study of Charged Oxygen Divacancies in HfO$_2$",
+    "published": "2026-10-04",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.04892v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.04866",
+    "title": "Phenomenon-first problem formulation with language models in metal-organic frameworks",
+    "published": "2026-10-04",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.04866v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.04797",
+    "title": "Quantitative near-atomic-resolution oxidation-state mapping in complex oxide heterostructures by electron energy-loss spectroscopy",
+    "published": "2026-10-03",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.04797v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.04760",
+    "title": "Site-Specific Orbital Symmetry Breaking in Epitaxial Graphene on Silicon Carbide",
+    "published": "2026-10-03",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.04760v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.04714",
+    "title": "Wavelength-Dependent Photoluminescence Mapping of Depth-Dependent Degradation Under Thermal Stress in Phenethylammonium Tetrafluoroborate Treated Perovskite Solar Cells",
+    "published": "2026-10-03",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.04714v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.04713",
+    "title": "The Hidden Cost of Two-Dimensional TEM Reconstruction of Magnetic Nanoparticle Morphology",
+    "published": "2026-10-03",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.04713v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2610.04599",
+    "title": "Development and Application of a Magnetoelectric Coupling Measurement System for Strain-Mediated Effects",
+    "published": "2026-10-03",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "cond-mat.mtrl-sci-recent",
+    "query": "cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2610.04599v1",
+    "downloaded": "2026-10-06"
+  },
+  {
+    "id": "2209.13949",
+    "title": "Application of Machine Learning to Mechanical Properties of Copper Graphene Composites",
+    "published": "2022-09-28",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2209.13949v1",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "1712.09176",
+    "title": "Effect of Si on Fe-rich intermetallic formation and mechanical properties of heattreated Al-Cu-Mn-Fe alloys",
+    "published": "2017-12-26",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/1712.09176v1",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "2505.00401",
+    "title": "Size-Dependent Tensile Behavior and Dislocation Dynamics in Cu and Ag Nanowires: A Molecular Dynamics Study",
+    "published": "2025-05-01",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2505.00401v1",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "1209.4546",
+    "title": "Nucleating Acicular Ferrite with Galaxite (Al2O3MnO) and Manganese Oxide (MnO2) in FeMnAlC steels",
+    "published": "2012-09-20",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/1209.4546v1",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "1707.01920",
+    "title": "A General Perspective of Fe-Mn-Al-C Steels",
+    "published": "2017-07-06",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/1707.01920v2",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "1605.04251",
+    "title": "Quantifying structure-property relationships during resistance spot welding of an aluminum 6061-T6 joint",
+    "published": "2016-05-13",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/1605.04251v1",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "2405.08900",
+    "title": "Accelerated Multi-Objective Alloy Discovery through Efficient Bayesian Methods: Application to the FCC Alloy Space",
+    "published": "2024-05-14",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2405.08900v2",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "2511.10108",
+    "title": "MATAI: A Generalist Machine Learning Framework for Property Prediction and Inverse Design of Advanced Alloys",
+    "published": "2025-11-13",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2511.10108v1",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "2312.03308",
+    "title": "A Unified Empirical Equation for Determining the Mechanical Properties of Porous NiTi Alloy: From Nanoporosity to Microporosity",
+    "published": "2023-12-06",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2312.03308v1",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "1712.09177",
+    "title": "The effect of Si addition on the microstructure and tensile properties of casting Al-5.0Cu-0.6Mn-1.2Fe alloys",
+    "published": "2017-12-26",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/1712.09177v2",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "2604.19939",
+    "title": "Accelerating the Design of Resorbable Magnesium Alloys: A Machine Learning Approach to Property Prediction",
+    "published": "2026-04-21",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2604.19939v1",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "2209.12605",
+    "title": "MechProNet: Machine Learning Prediction of Mechanical Properties in Metal Additive Manufacturing",
+    "published": "2022-08-21",
+    "primary_category": "cs.LG",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2209.12605v2",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "2603.19905",
+    "title": "DSC curve fingerprints directly encode mechanical properties of aluminum alloys",
+    "published": "2026-03-20",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2603.19905v1",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "2410.08452",
+    "title": "Kolmogorov-Arnold Neural Networks for High-Entropy Alloys Design",
+    "published": "2024-10-11",
+    "primary_category": "cond-mat.mtrl-sci",
+    "field": "test-mech",
+    "query": "abs:\"yield strength\" AND abs:\"ultimate tensile strength\" AND cat:cond-mat.mtrl-sci",
+    "pdf_url": "https://arxiv.org/pdf/2410.08452v1",
+    "downloaded": "2026-10-16"
+  },
+  {
+    "id": "zeng2010",
+    "title": "zeng2010.pdf",
+    "field": "uploaded",
+    "query": "upload",
+    "downloaded": "2026-11-19"
+  },
+  {
+    "id": "Zeng_2010",
+    "title": "Zeng_2010.pdf",
+    "field": "uploaded",
+    "query": "upload",
+    "downloaded": "2026-11-20"
+  },
+  {
+    "id": "Zeng_2010_e77b347b",
+    "title": "Zeng_2010.pdf",
+    "field": "uploaded",
+    "query": "upload",
+    "downloaded": "2026-12-04"
+  },
+  {
+    "id": "Allan_2013_321362e4",
+    "title": "Allan_2013.pdf",
+    "field": "uploaded",
+    "query": "upload",
+    "downloaded": "2026-12-04"
+  }
+]

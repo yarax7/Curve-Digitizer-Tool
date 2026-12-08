@@ -1,0 +1,1123 @@
+{
+  "figure": "zeng2010/fig_p4_1",
+  "size": [
+    1471,
+    850
+  ],
+  "panels": [
+    {
+      "title": null,
+      "panel_label": null,
+      "x": null,
+      "y": {
+        "label": "eviator Stress,",
+        "label_name": "eviator Stress,",
+        "unit": null,
+        "tick_labels": [
+          {
+            "text": "900",
+            "value": 900.0,
+            "px": 17.9,
+            "box": [
+              99.3,
+              9.2,
+              133.3,
+              26.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.751
+          },
+          {
+            "text": "800",
+            "value": 800.0,
+            "px": 96.5,
+            "box": [
+              99.3,
+              88.3,
+              133.3,
+              104.8
+            ],
+            "kept": true,
+            "ocr_conf": 0.738
+          },
+          {
+            "text": "700",
+            "value": 700.0,
+            "px": 175.1,
+            "box": [
+              99.3,
+              166.4,
+              133.3,
+              183.9
+            ],
+            "kept": true,
+            "ocr_conf": 0.809
+          },
+          {
+            "text": "600",
+            "value": 600.0,
+            "px": 255.1,
+            "box": [
+              99.3,
+              247.3,
+              133.3,
+              262.9
+            ],
+            "kept": true,
+            "ocr_conf": 0.818
+          },
+          {
+            "text": "500",
+            "value": 500.0,
+            "px": 335.6,
+            "box": [
+              97.5,
+              327.3,
+              132.4,
+              343.8
+            ],
+            "kept": true,
+            "ocr_conf": 0.883
+          },
+          {
+            "text": "400",
+            "value": 400.0,
+            "px": 412.8,
+            "box": [
+              99.3,
+              403.6,
+              133.3,
+              422.0
+            ],
+            "kept": true,
+            "ocr_conf": 0.917
+          },
+          {
+            "text": "300",
+            "value": 300.0,
+            "px": 490.9,
+            "box": [
+              99.3,
+              481.8,
+              133.3,
+              500.1
+            ],
+            "kept": true,
+            "ocr_conf": 0.78
+          },
+          {
+            "text": "200",
+            "value": 200.0,
+            "px": 570.9,
+            "box": [
+              99.3,
+              562.7,
+              133.3,
+              579.2
+            ],
+            "kept": true,
+            "ocr_conf": 0.817
+          },
+          {
+            "text": "100",
+            "value": 100.0,
+            "px": 650.5,
+            "box": [
+              100.2,
+              642.6,
+              133.3,
+              658.3
+            ],
+            "kept": true,
+            "ocr_conf": 0.872
+          },
+          {
+            "text": "0",
+            "value": 0.0,
+            "px": 727.2,
+            "box": [
+              119.5,
+              719.9,
+              130.6,
+              734.6
+            ],
+            "kept": true,
+            "ocr_conf": 0.958
+          }
+        ],
+        "step": 100.0,
+        "step_uniform": true,
+        "missing_ticks": 0,
+        "scale": "linear",
+        "calibration": {
+          "a": -0.7893809469696964,
+          "b": 728.4876761363635,
+          "r2": 0.99999,
+          "rmse_px": 0.842
+        }
+      },
+      "annotations": [
+        "Shear Stress",
+        "Normal stress, kPa",
+        "Fig. 4. Mohr stress circles for JSC-1A (density=1,659 kg/m3)",
+        "However, the measured cohesion was too low, as is consistent",
+        "for typical silty sands, to make a meaningful conclusion here. The",
+        "reason is that the triaxial tests were conducted with a pretty high",
+        "effective confining pressure while to measure cohesion accurately.",
+        "one needs to use a very low effective confining pressure. As",
+        "pointed out by Das (1985), determination of cohesion from tri-",
+        "axial tests may be difficult as a straight-line extrapolation of the",
+        "failure envelope back to the normal stress of zero is not very",
+        "accurate. In fact, the strength envelope is more likely to be curved",
+        "near small confining pressure. However, due to the fact that there",
+        "contraction of the many and",
+        "Sun and State of S",
+        "Shear Stress, kPa"
+      ],
+      "plot_box": [
+        133.3,
+        -21.5,
+        1471,
+        766.6
+      ]
+    },
+    {
+      "title": null,
+      "panel_label": null,
+      "x": {
+        "label": "Normal stress, kPa",
+        "label_name": "Normal stress",
+        "unit": "kPa",
+        "tick_labels": [
+          {
+            "text": "0",
+            "value": 0.0,
+            "px": 856.9,
+            "box": [
+              849.5,
+              297.0,
+              864.2,
+              311.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.702
+          },
+          {
+            "text": "100",
+            "value": 100.0,
+            "px": 910.6,
+            "box": [
+              894.6,
+              297.9,
+              926.7,
+              311.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.83
+          },
+          {
+            "text": "200",
+            "value": 200.0,
+            "px": 965.3,
+            "box": [
+              948.8,
+              297.0,
+              981.9,
+              311.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.808
+          },
+          {
+            "text": "300",
+            "value": 300.0,
+            "px": 1020.5,
+            "box": [
+              1004.0,
+              296.0,
+              1037.1,
+              311.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.801
+          },
+          {
+            "text": "400",
+            "value": 400.0,
+            "px": 1076.6,
+            "box": [
+              1060.0,
+              297.0,
+              1093.1,
+              311.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.825
+          },
+          {
+            "text": "500",
+            "value": 500.0,
+            "px": 1131.3,
+            "box": [
+              1114.3,
+              296.0,
+              1148.3,
+              311.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.901
+          },
+          {
+            "text": "600",
+            "value": 600.0,
+            "px": 1186.5,
+            "box": [
+              1169.4,
+              297.0,
+              1203.5,
+              311.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.9
+          },
+          {
+            "text": "700",
+            "value": 700.0,
+            "px": 1240.2,
+            "box": [
+              1222.8,
+              296.0,
+              1257.7,
+              312.6
+            ],
+            "kept": true,
+            "ocr_conf": 0.858
+          },
+          {
+            "text": "800",
+            "value": 800.0,
+            "px": 1296.8,
+            "box": [
+              1279.8,
+              297.0,
+              1313.8,
+              311.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.788
+          },
+          {
+            "text": "900",
+            "value": 900.0,
+            "px": 1352.9,
+            "box": [
+              1335.9,
+              296.0,
+              1369.9,
+              311.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.717
+          },
+          {
+            "text": "1000",
+            "value": 1000.0,
+            "px": 1406.2,
+            "box": [
+              1384.6,
+              296.0,
+              1427.8,
+              311.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.908
+          }
+        ],
+        "step": 100.0,
+        "step_uniform": true,
+        "missing_ticks": 0,
+        "scale": "linear",
+        "calibration": {
+          "a": 0.5508309943181824,
+          "b": 855.8336505681816,
+          "r2": 0.99998,
+          "rmse_px": 0.702
+        }
+      },
+      "y": {
+        "label": null,
+        "label_name": null,
+        "unit": null,
+        "tick_labels": [
+          {
+            "text": "400",
+            "value": 400.0,
+            "px": 65.7,
+            "box": [
+              818.2,
+              57.9,
+              853.2,
+              73.5
+            ],
+            "kept": true,
+            "ocr_conf": 0.863
+          },
+          {
+            "text": "300",
+            "value": 300.0,
+            "px": 121.8,
+            "box": [
+              818.2,
+              114.0,
+              849.5,
+              129.6
+            ],
+            "kept": true,
+            "ocr_conf": 0.895
+          },
+          {
+            "text": "200",
+            "value": 200.0,
+            "px": 176.5,
+            "box": [
+              817.3,
+              167.3,
+              850.4,
+              185.7
+            ],
+            "kept": true,
+            "ocr_conf": 0.826
+          },
+          {
+            "text": "100",
+            "value": 100.0,
+            "px": 231.7,
+            "box": [
+              820.1,
+              222.5,
+              853.2,
+              240.9
+            ],
+            "kept": true,
+            "ocr_conf": 0.859
+          },
+          {
+            "text": "0",
+            "value": 0.0,
+            "px": 304.3,
+            "box": [
+              849.5,
+              297.0,
+              864.2,
+              311.7
+            ],
+            "kept": false,
+            "ocr_conf": 0.702
+          }
+        ],
+        "step": 100.0,
+        "step_uniform": true,
+        "missing_ticks": 0,
+        "scale": "linear",
+        "calibration": {
+          "a": -0.552544375,
+          "b": 287.07484374999996,
+          "r2": 0.99998,
+          "rmse_px": 0.308
+        }
+      },
+      "annotations": [],
+      "plot_box": [
+        848.0,
+        35.9,
+        1415.0,
+        334.1
+      ]
+    }
+  ],
+  "legend": {
+    "present": true,
+    "entries": [
+      {
+        "text": "100 kPa ----- 150 kPa ---- 200 kPa",
+        "box": [
+          251.9,
+          816.4,
+          579.2,
+          833.9
+        ],
+        "swatch": {
+          "bbox": [
+            203,
+            825,
+            249,
+            827
+          ],
+          "color": [
+            121,
+            120,
+            120
+          ]
+        }
+      }
+    ]
+  },
+  "confidence": 0.629,
+  "warnings": [
+    "panel 1: x axis ticks not found",
+    "panel 2: y axis dropped 1 inconsistent tick(s) (likely OCR misread)",
+    "legend has a single entry (may be a false positive)"
+  ],
+  "_labels": [
+    {
+      "text": "eviator Stress,",
+      "box": [
+        69.9,
+        319.9,
+        97.5,
+        456.0
+      ],
+      "role": "label"
+    },
+    {
+      "text": "Normal stress, kPa",
+      "box": [
+        1074.7,
+        319.9,
+        1232.0,
+        335.6
+      ],
+      "role": "label"
+    }
+  ],
+  "_ocr": {
+    "main": [
+      {
+        "text": "900",
+        "box": [
+          99.3,
+          9.2,
+          133.3,
+          26.7
+        ],
+        "conf": 0.751
+      },
+      {
+        "text": "400",
+        "box": [
+          818.2,
+          57.9,
+          853.2,
+          73.5
+        ],
+        "conf": 0.863
+      },
+      {
+        "text": "800",
+        "box": [
+          99.3,
+          88.3,
+          133.3,
+          104.8
+        ],
+        "conf": 0.738
+      },
+      {
+        "text": "300",
+        "box": [
+          818.2,
+          114.0,
+          849.5,
+          129.6
+        ],
+        "conf": 0.895
+      },
+      {
+        "text": "Shear Stress",
+        "box": [
+          787.0,
+          122.3,
+          810.9,
+          221.6
+        ],
+        "conf": 0.953
+      },
+      {
+        "text": "700",
+        "box": [
+          99.3,
+          166.4,
+          133.3,
+          183.9
+        ],
+        "conf": 0.809
+      },
+      {
+        "text": "200",
+        "box": [
+          817.3,
+          167.3,
+          850.4,
+          185.7
+        ],
+        "conf": 0.826
+      },
+      {
+        "text": "100",
+        "box": [
+          820.1,
+          222.5,
+          853.2,
+          240.9
+        ],
+        "conf": 0.859
+      },
+      {
+        "text": "600",
+        "box": [
+          99.3,
+          247.3,
+          133.3,
+          262.9
+        ],
+        "conf": 0.818
+      },
+      {
+        "text": "kPa",
+        "box": [
+          71.7,
+          277.7,
+          91.0,
+          303.4
+        ],
+        "conf": 0.846
+      },
+      {
+        "text": "300",
+        "box": [
+          1004.0,
+          296.0,
+          1037.1,
+          311.7
+        ],
+        "conf": 0.801
+      },
+      {
+        "text": "500",
+        "box": [
+          1114.3,
+          296.0,
+          1148.3,
+          311.7
+        ],
+        "conf": 0.901
+      },
+      {
+        "text": "700",
+        "box": [
+          1222.8,
+          296.0,
+          1257.7,
+          312.6
+        ],
+        "conf": 0.858
+      },
+      {
+        "text": "900",
+        "box": [
+          1335.9,
+          296.0,
+          1369.9,
+          311.7
+        ],
+        "conf": 0.717
+      },
+      {
+        "text": "1000",
+        "box": [
+          1384.6,
+          296.0,
+          1427.8,
+          311.7
+        ],
+        "conf": 0.908
+      },
+      {
+        "text": "0",
+        "box": [
+          849.5,
+          297.0,
+          864.2,
+          311.7
+        ],
+        "conf": 0.702
+      },
+      {
+        "text": "200",
+        "box": [
+          948.8,
+          297.0,
+          981.9,
+          311.7
+        ],
+        "conf": 0.808
+      },
+      {
+        "text": "400",
+        "box": [
+          1060.0,
+          297.0,
+          1093.1,
+          311.7
+        ],
+        "conf": 0.825
+      },
+      {
+        "text": "600",
+        "box": [
+          1169.4,
+          297.0,
+          1203.5,
+          311.7
+        ],
+        "conf": 0.9
+      },
+      {
+        "text": "800",
+        "box": [
+          1279.8,
+          297.0,
+          1313.8,
+          311.7
+        ],
+        "conf": 0.788
+      },
+      {
+        "text": "100",
+        "box": [
+          894.6,
+          297.9,
+          926.7,
+          311.7
+        ],
+        "conf": 0.83
+      },
+      {
+        "text": "eviator Stress,",
+        "box": [
+          69.9,
+          319.9,
+          97.5,
+          456.0
+        ],
+        "conf": 0.979
+      },
+      {
+        "text": "Normal stress, kPa",
+        "box": [
+          1074.7,
+          319.9,
+          1232.0,
+          335.6
+        ],
+        "conf": 0.992
+      },
+      {
+        "text": "500",
+        "box": [
+          97.5,
+          327.3,
+          132.4,
+          343.8
+        ],
+        "conf": 0.883
+      },
+      {
+        "text": "Fig. 4. Mohr stress circles for JSC-1A (density=1,659 kg/m3)",
+        "box": [
+          799.9,
+          370.5,
+          1443.4,
+          392.6
+        ],
+        "conf": 0.991
+      },
+      {
+        "text": "400",
+        "box": [
+          99.3,
+          403.6,
+          133.3,
+          422.0
+        ],
+        "conf": 0.917
+      },
+      {
+        "text": "However, the measured cohesion was too low, as is consistent",
+        "box": [
+          805.4,
+          454.2,
+          1469.2,
+          476.2
+        ],
+        "conf": 0.986
+      },
+      {
+        "text": "300",
+        "box": [
+          99.3,
+          481.8,
+          133.3,
+          500.1
+        ],
+        "conf": 0.78
+      },
+      {
+        "text": "for typical silty sands, to make a meaningful conclusion here. The",
+        "box": [
+          772.3,
+          485.4,
+          1469.2,
+          507.5
+        ],
+        "conf": 0.999
+      },
+      {
+        "text": "reason is that the triaxial tests were conducted with a pretty high",
+        "box": [
+          772.3,
+          515.8,
+          1469.2,
+          537.8
+        ],
+        "conf": 1.0
+      },
+      {
+        "text": "effective confining pressure while to measure cohesion accurately.",
+        "box": [
+          772.3,
+          547.0,
+          1469.2,
+          568.2
+        ],
+        "conf": 0.998
+      },
+      {
+        "text": "200",
+        "box": [
+          99.3,
+          562.7,
+          133.3,
+          579.2
+        ],
+        "conf": 0.817
+      },
+      {
+        "text": "one needs to use a very low effective confining pressure. As",
+        "box": [
+          772.3,
+          578.3,
+          1469.2,
+          600.4
+        ],
+        "conf": 0.995
+      },
+      {
+        "text": "pointed out by Das (1985), determination of cohesion from tri-",
+        "box": [
+          772.3,
+          608.6,
+          1469.2,
+          630.7
+        ],
+        "conf": 0.997
+      },
+      {
+        "text": "axial tests may be difficult as a straight-line extrapolation of the",
+        "box": [
+          772.3,
+          639.9,
+          1469.2,
+          662.9
+        ],
+        "conf": 1.0
+      },
+      {
+        "text": "100",
+        "box": [
+          100.2,
+          642.6,
+          133.3,
+          658.3
+        ],
+        "conf": 0.872
+      },
+      {
+        "text": "failure envelope back to the normal stress of zero is not very",
+        "box": [
+          772.3,
+          671.1,
+          1469.2,
+          693.2
+        ],
+        "conf": 0.995
+      },
+      {
+        "text": "accurate. In fact, the strength envelope is more likely to be curved",
+        "box": [
+          772.3,
+          702.4,
+          1469.2,
+          724.5
+        ],
+        "conf": 1.0
+      },
+      {
+        "text": "0",
+        "box": [
+          119.5,
+          719.9,
+          130.6,
+          734.6
+        ],
+        "conf": 0.958
+      },
+      {
+        "text": "near small confining pressure. However, due to the fact that there",
+        "box": [
+          772.3,
+          732.7,
+          1469.2,
+          754.8
+        ],
+        "conf": 0.998
+      },
+      {
+        "text": "0. 00",
+        "box": [
+          126.9,
+          745.6,
+          171.0,
+          763.1
+        ],
+        "conf": 0.812
+      },
+      {
+        "text": "0. 10",
+        "box": [
+          364.1,
+          745.6,
+          409.1,
+          763.1
+        ],
+        "conf": 0.892
+      },
+      {
+        "text": "0. 20",
+        "box": [
+          600.4,
+          745.6,
+          643.6,
+          763.1
+        ],
+        "conf": 0.891
+      },
+      {
+        "text": "0. 05",
+        "box": [
+          246.4,
+          746.5,
+          290.5,
+          763.1
+        ],
+        "conf": 0.849
+      },
+      {
+        "text": "0. 15",
+        "box": [
+          481.8,
+          746.5,
+          526.8,
+          763.1
+        ],
+        "conf": 0.647
+      },
+      {
+        "text": "is neither an easy way to perform tensile test on a soil nor a",
+        "box": [
+          771.4,
+          764.9,
+          1469.2,
+          786.1
+        ],
+        "conf": 0.996
+      },
+      {
+        "text": "Strain (%)",
+        "box": [
+          340.2,
+          775.0,
+          436.7,
+          791.6
+        ],
+        "conf": 0.97
+      },
+      {
+        "text": "reliable way to conduct triaxial test at a low effective stress",
+        "box": [
+          772.3,
+          796.2,
+          1469.2,
+          818.2
+        ],
+        "conf": 0.99
+      },
+      {
+        "text": "100 kPa ----- 150 kPa ---- 200 kPa",
+        "box": [
+          251.9,
+          816.4,
+          579.2,
+          833.9
+        ],
+        "conf": 0.927
+      },
+      {
+        "text": "(Mitchell 1993), how to determine accurately the cohesion of a",
+        "box": [
+          771.4,
+          827.4,
+          1469.2,
+          849.5
+        ],
+        "conf": 0.994
+      }
+    ],
+    "rot": [
+      {
+        "text": "Deviator Stress, kPa",
+        "box": [
+          73.3,
+          263.5,
+          93.0,
+          476.0
+        ],
+        "conf": 0.999
+      },
+      {
+        "text": "Stress, kPa",
+        "box": [
+          72.7,
+          269.0,
+          94.7,
+          384.7
+        ],
+        "conf": 0.967
+      },
+      {
+        "text": "00",
+        "box": [
+          95.0,
+          320.0,
+          135.0,
+          347.0
+        ],
+        "conf": 0.87
+      },
+      {
+        "text": "009",
+        "box": [
+          95.7,
+          242.3,
+          134.3,
+          268.7
+        ],
+        "conf": 0.605
+      },
+      {
+        "text": "00L",
+        "box": [
+          96.7,
+          163.0,
+          135.3,
+          188.3
+        ],
+        "conf": 0.547
+      },
+      {
+        "text": "008",
+        "box": [
+          96.7,
+          85.0,
+          134.7,
+          111.0
+        ],
+        "conf": 0.662
+      },
+      {
+        "text": "006",
+        "box": [
+          97.3,
+          5.3,
+          135.0,
+          32.3
+        ],
+        "conf": 0.699
+      },
+      {
+        "text": "contraction of the many and",
+        "box": [
+          394.0,
+          106.3,
+          521.3,
+          126.3
+        ],
+        "conf": 0.448
+      },
+      {
+        "text": "Sun and State of S",
+        "box": [
+          399.0,
+          265.3,
+          469.3,
+          281.0
+        ],
+        "conf": 0.365
+      },
+      {
+        "text": "Shear Stress, kPa",
+        "box": [
+          790.3,
+          78.0,
+          810.0,
+          229.0
+        ],
+        "conf": 0.977
+      },
+      {
+        "text": "F",
+        "box": [
+          801.7,
+          368.7,
+          816.3,
+          393.0
+        ],
+        "conf": 0.827
+      }
+    ],
+    "rot_strips": [
+      [
+        0,
+        0,
+        97,
+        850
+      ],
+      [
+        0,
+        0,
+        817,
+        393
+      ]
+    ]
+  }
+}

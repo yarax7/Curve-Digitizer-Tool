@@ -1,0 +1,31 @@
+# Provisional model labels for figure detection, from data/labels/sheets/pages_new_*.png (81 sampled pages)
+# page | true detections | false detections | missed figures | note
+2610.04713/p8 | 1 | | 0 |
+2610.04714/p8 | 1 | | 0 |
+2610.04797/p5 | 1 | | 0 |
+2610.04797/p8 | 1,2,3 | | 0 |
+2610.05002/p52 | 1 | | 0 |
+2610.05133/p30 | 1 | | 0 | figure inside a text box
+2610.05133/p82 | 1 | | 0 |
+2610.05210/p4 | 1 | | 0 |
+2610.05210/p6 | 1 | | 0 |
+2610.05436/p44 | 1 | | 0 |
+2610.05710/p11 | 1,2 | | 0 |
+2610.05843/p5 | 1 | | 0 |
+2610.05843/p27 | | 1,2,3 | 2 | sparse molecule drawings: Fig. 11 split in two strips, Fig. 12 only its left half
+2610.05844/p33 | 1 | | 0 |
+2610.05844/p40 | 1 | | 0 |
+2610.05844/p49 | 1 | | 0 |
+2610.05881/p3 | 1 | | 0 |
+2610.05905/p4 | 1 | | 0 |
+2610.05941/p2 | 1 | | 0 |
+2610.05941/p3 | 1,2 | | 0 |
+2610.05970/p6 | 1 | | 0 |
+2610.06158/p4 | 1 | | 0 |
+2610.06283/p6 | 1 | | 0 |
+2610.06322/p5 | 1 | | 0 |
+2610.06363/p24 | 1 | 2 | 0 | Fig. 1 (a render + b plot) split; D1 covers most of it
+2610.06395/p6 | 1 | | 0 |
+2610.06449/p11 | 1 | | 1 | Figs. 5 and 6 side by side merged into one box
+2610.06467/p4 | | 1 | 0 | part of an equation detected
+2610.06655/p4 | 1 | | 0 |

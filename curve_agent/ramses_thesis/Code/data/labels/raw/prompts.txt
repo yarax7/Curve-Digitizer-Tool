@@ -1,0 +1,43 @@
+# Requests a researcher might type, with the expected properties (names from definitions/properties.json)
+# and materials. Written before running either parser. Half are direct, half colloquial or indirect.
+# id | request | properties (; separated) | materials (; separated, - if none)
+q1 | extract the mechanical properties of Ti-6Al-4V | yield strength; ultimate tensile strength; elongation; young's modulus; hardness; fracture toughness; fatigue limit; compressive strength; shear strength; strain hardening exponent | Ti-6Al-4V
+q2 | yield strength of AA6061-T6 | yield strength | AA6061-T6
+q3 | give me UTS and elongation for the Fe-Mn-Al-C steels | ultimate tensile strength; elongation | Fe-Mn-Al-C
+q4 | hardness of the coatings | hardness | -
+q5 | Young's modulus and yield strength of porous NiTi | young's modulus; yield strength | NiTi
+q6 | band gap of MoS2 | band gap | MoS2
+q7 | tensile properties of Mg-2Zn-1Mn | yield strength; ultimate tensile strength; elongation; young's modulus | Mg-2Zn-1Mn
+q8 | thermal conductivity of graphene composites | thermal conductivity | graphene
+q9 | specific capacity of LiFePO4 cathodes | specific capacity | LiFePO4
+q10 | fracture toughness of alumina | fracture toughness | alumina
+q11 | vickers hardness versus aging time | hardness | -
+q12 | elastic modulus of the high entropy alloys | young's modulus | high entropy alloy
+q13 | the 0.2% proof stress of the welds | yield strength | -
+q14 | fatigue limit of 316L | fatigue limit | 316L
+q15 | coulombic efficiency of the anode | coulombic efficiency | -
+q16 | melting point of the solder alloys | melting point | -
+q17 | grain size and hardness | grain size; hardness | -
+q18 | resistivity of the thin films | resistivity | -
+q19 | density and porosity of the sintered parts | density; porosity | -
+q20 | the tensile strength of CoCrFeNi | ultimate tensile strength | CoCrFeNi
+q21 | how stiff is Ti-6Al-4V? | young's modulus | Ti-6Al-4V
+q22 | how hard are the samples | hardness | -
+q23 | how strong is the weld | yield strength; ultimate tensile strength | -
+q24 | how much can the alloy stretch before it breaks | elongation | -
+q25 | how much charge can the battery store per gram | specific capacity | -
+q26 | at what temperature does it melt | melting point | -
+q27 | how well does the composite conduct heat | thermal conductivity | -
+q28 | resistance to crack growth of the ceramics | fracture toughness | -
+q29 | how ductile are the Al-Cu alloys | elongation | Al-Cu
+q30 | stiffness of the bone implants | young's modulus | -
+q31 | when does the steel start to deform plastically | yield strength | -
+q32 | maximum stress before failure for the nanowires | ultimate tensile strength | nanowire
+q33 | how many cycles until fatigue failure at low stress (endurance) | fatigue limit | -
+q34 | conductivity of the electrolyte | electrical conductivity | -
+q35 | how fast do the electrons cross the gap: optical gap of perovskites | band gap | perovskite
+q36 | scratch resistance (indentation) of the films | hardness | -
+q37 | how heavy per volume is the foam | density | -
+q38 | strain-hardening behaviour, n value | strain hardening exponent | -
+q39 | expansion when heated, CTE of Invar | thermal expansion | Invar
+q40 | energy needed to heat 1 kg by 1 K | specific heat | -

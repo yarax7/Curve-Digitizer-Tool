@@ -1,0 +1,31 @@
+# Provisional model labels for figure detection on the frozen test split (90 sampled pages, pages_test_*.png)
+# page | true detections | false detections | missed figures | note
+1209.4546/p28 | 1 | | 0 |
+1209.4546/p33 | 1,2 | | 0 |
+1209.4546/p34 | 1,2 | | 0 |
+1605.04251/p19 | 1,2 | | 0 |
+1605.04251/p20 | 1 | | 0 |
+1605.04251/p24 | 1 | 2 | 0 | Fig. 9 split: panels a+b and panel c
+1605.04251/p25 | 1 | | 0 |
+1707.01920/p10 | 1 | | 0 |
+1707.01920/p18 | 1 | | 0 |
+1707.01920/p19 | 1 | | 0 |
+1707.01920/p20 | 1 | | 0 |
+1707.01920/p25 | | 1,2,3,4 | 1 | schematic Fig. 16 split into its four drawings
+1707.01920/p36 | 1,2 | | 0 |
+1707.01920/p42 | 1 | | 0 |
+1707.01920/p43 | 1 | | 0 |
+1707.01920/p53 | 1 | | 0 |
+1707.01920/p56 | 1 | | 0 |
+1707.01920/p59 | 1 | | 0 |
+1707.01920/p66 | 1,2 | | 0 |
+1707.01920/p73 | 1 | | 0 |
+1712.09177/p20 | 1 | | 0 |
+1712.09177/p24 | 1 | | 0 |
+2209.12605/p4 | 1 | | 0 |
+2209.12605/p20 | 1 | | 0 |
+2209.13949/p7 | 1,2 | | 0 |
+2410.08452/p18 | 1,2 | | 0 | one figure (a-d) split in two halves, each counted as a figure by the caption layout
+2511.10108/p16 | 1 | | 0 |
+2511.10108/p20 | 1 | | 0 |
+2603.19905/p11 | 1,2 | | 0 |

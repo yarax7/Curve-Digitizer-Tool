@@ -1,0 +1,25 @@
+# Versions read from the working .venv (Python 3.13).
+# torch/torchvision are NOT listed: install them separately from a CUDA index
+# (see README), otherwise pip resolves to the CPU-only wheel on Windows.
+surya-ocr==0.6.0
+pymupdf==1.28.2
+transformers==4.57.6
+pillow==10.4.0
+datasets==5.0.1
+numpy==2.5.3
+truststore==0.10.4   # HF downloads behind TLS-inspecting networks (src/common/net.py)
+matplotlib==3.11.2   # annotate.py (labelling window) and synth_plots.py
+mcp==2.2.0           # src/mcp_server/figure2data.py (MCP server)
+anthropic==1.9.0     # optional AI tier only (src/step3_extraction/vlm.py)
+arxiv==4.0.1         # corpus search (src/corpus/fetch_papers.py)
+openpyxl==3.1.5      # Excel export (src/dataset/export.py)
+pdfplumber==0.11.4   # second table reader for Ask's cross-check (0.11.5+ needs pillow>=12, which breaks surya)
+pypdfium2==4.30.0    # pinned for surya 0.6.0 (pdfplumber would pull 5.x)
+pdfminer.six==20231228
+pymupdf4llm==1.28.2  # table-tool comparison (skills evaluation)
+scipy==1.18.1        # micrograph prototype
+scikit-image==0.26.0 # micrograph prototype
+python-pptx==1.0.2   # group presentation (docs/presentation)
+# local language model for Ask (optional): Qwen/Qwen2.5-1.5B-Instruct from Hugging Face via transformers
+# web app: starlette + uvicorn come with mcp; pandas comes with datasets
+pyyaml               # pipeline agent: reads the skills' SKILL.md front matter

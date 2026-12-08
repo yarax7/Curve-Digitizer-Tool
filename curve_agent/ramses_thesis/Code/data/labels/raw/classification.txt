@@ -1,0 +1,46 @@
+# Provisional model labels for figure classes, blind (crops without the classifier's answer).
+# One line per contact sheet: sheet name | one letter per tile, in tile order.
+# c = curves (any chart with numeric axes: lines, scatter, bars, spectra)
+# i = images (photographs, micrographs, diffraction patterns, colour maps of samples)
+# d = diagrams (schematics, drawings, flowcharts, molecular renders, conceptual sketches without numbers)
+# o = not a figure (equation, text, table fragment)
+# 2D data maps with numeric axes (ARPES, scattering maps, heat maps) count as i: they are not curves
+# the pipeline can trace.
+# Mixed figures take the class covering most of the area.
+crops_dev_001.png | ccccccdocccccccdcccd
+crops_dev_002.png | dcccccdiiiciiiiiiddc
+crops_dev_003.png | iiciiiicdiiiciicicic
+crops_dev_004.png | icicccccccccdddddddd
+crops_dev_005.png | dcccccccidcciidccccc
+crops_dev_006.png | ccccdcccddcccdcccccc
+crops_dev_007.png | ccdcccdcdcccdcc
+crops_new_001.png | dccdcccccdcccdccccic
+crops_new_002.png | cicddcdcdccccccccdic
+crops_new_003.png | cccccdcicccddccddddd
+crops_new_004.png | cciiiiciiiiiiiiiicii
+crops_new_005.png | iiidcdccccdddcddddcc
+crops_new_006.png | dcccdddcccccciiidddd
+crops_new_007.png | ddccccccciicciccccdi
+crops_new_008.png | iiiiiiodcciccddciccc
+crops_new_009.png | cccccccdcccddddcdddd
+crops_new_010.png | ddddddddddcdcdcdcccc
+crops_new_011.png | ccccccccccccccccccii
+crops_new_012.png | iicccicddcccdccdccic
+crops_new_013.png | cdcccccccidcidcdcccc
+crops_new_014.png | cccccdcccccccccccccc
+crops_new_015.png | ccccccccicoocccdiccc
+crops_new_016.png | cccidiccccccicicdcdd
+crops_new_017.png | dcccccddddcddddddddd
+crops_new_018.png | dccccccoccdccccdcccc
+crops_new_019.png | cccccccoiiccccccccc
+crops_test_001.png | cioiciiiccciccicicic
+crops_test_002.png | ccddccciiiiiiiiicccc
+crops_test_003.png | idciiicdddddddddiccc
+crops_test_004.png | cdcccccciiciiccciccc
+crops_test_005.png | ccccccccccccdciiicci
+crops_test_006.png | ciiiiiccciiiicciicdc
+crops_test_007.png | cccciccccooocccccccd
+crops_test_008.png | iccccdidccddoiccccic
+crops_test_009.png | cccciicccicccccciccc
+crops_test_010.png | dccccccccccccccddccd
+crops_test_011.png | ccccccccccdicccci

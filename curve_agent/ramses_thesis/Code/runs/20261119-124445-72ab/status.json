@@ -1,0 +1,41 @@
+{
+  "run_id": "20261119-124445-72ab",
+  "state": "done",
+  "inputs": [
+    "/Users/yhsalamah/Documents/Tesis/Code/runs/20261119-124445-72ab/uploads/zeng2010.pdf"
+  ],
+  "definition": null,
+  "llm": true,
+  "created": "2026-11-19T12:44:45",
+  "prompt": null,
+  "ask_llm": "none",
+  "planner": "rules",
+  "log": [
+    "[planner] rules goal: skills: curve-extraction, table-extraction",
+    "[paper-intake] add_papers inputs: 1 paper(s)",
+    "zeng2010: finding figures (Step 1)",
+    "[figure-finding] find_figures zeng2010: 4 curves",
+    "[curve-extraction] extract_curves zeng2010/fig_p2_1: tier -: 0 curve(s), 0 accept, needs review",
+    "[axis-reading] read_axes zeng2010/fig_p2_1: 1 complete panel(s) of 1; no warnings",
+    "[curve-extraction] extract_curves zeng2010/fig_p3_1: tier C_model: 9 curve(s), 0 accept, needs review",
+    "[curve-extraction] extract_curves zeng2010/fig_p4_1: tier A_vector: 3 curve(s), 3 accept",
+    "[curve-extraction] extract_curves zeng2010/fig_p5_1: tier A_vector: 11 curve(s), 11 accept",
+    "[table-extraction] extract_tables zeng2010: 0 table(s) kept",
+    "[quality-review] review run: 14 curves accept, 9 review, 0 drop; 11 item(s) to check",
+    "[dataset-builder] build_dataset run: error: IllegalCharacterError: Fig. 3. Deviator stress versus axial strain recorded in triaxial tests on JSC-1A \u0001density=1,659 kg/m3\u0002 cannot be used in worksheets."
+  ],
+  "started": "2026-11-19T12:44:45",
+  "papers": [
+    "zeng2010"
+  ],
+  "progress": {
+    "paper": "zeng2010",
+    "figure": "fig_p5_1",
+    "i": 4,
+    "n": 4,
+    "paper_index": 1,
+    "papers": 1
+  },
+  "counts": {},
+  "finished": "2026-11-19T13:36:47"
+}

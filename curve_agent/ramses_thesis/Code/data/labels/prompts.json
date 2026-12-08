@@ -1,0 +1,536 @@
+{
+  "task": "prompts",
+  "items": {
+    "q1": {
+      "label": {
+        "prompt": "extract the mechanical properties of Ti-6Al-4V",
+        "properties": [
+          "yield strength",
+          "ultimate tensile strength",
+          "elongation",
+          "young's modulus",
+          "hardness",
+          "fracture toughness",
+          "fatigue limit",
+          "compressive strength",
+          "shear strength",
+          "strain hardening exponent"
+        ],
+        "materials": [
+          "Ti-6Al-4V"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q2": {
+      "label": {
+        "prompt": "yield strength of AA6061-T6",
+        "properties": [
+          "yield strength"
+        ],
+        "materials": [
+          "AA6061-T6"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q3": {
+      "label": {
+        "prompt": "give me UTS and elongation for the Fe-Mn-Al-C steels",
+        "properties": [
+          "ultimate tensile strength",
+          "elongation"
+        ],
+        "materials": [
+          "Fe-Mn-Al-C"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q4": {
+      "label": {
+        "prompt": "hardness of the coatings",
+        "properties": [
+          "hardness"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q5": {
+      "label": {
+        "prompt": "Young's modulus and yield strength of porous NiTi",
+        "properties": [
+          "young's modulus",
+          "yield strength"
+        ],
+        "materials": [
+          "NiTi"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q6": {
+      "label": {
+        "prompt": "band gap of MoS2",
+        "properties": [
+          "band gap"
+        ],
+        "materials": [
+          "MoS2"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q7": {
+      "label": {
+        "prompt": "tensile properties of Mg-2Zn-1Mn",
+        "properties": [
+          "yield strength",
+          "ultimate tensile strength",
+          "elongation",
+          "young's modulus"
+        ],
+        "materials": [
+          "Mg-2Zn-1Mn"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q8": {
+      "label": {
+        "prompt": "thermal conductivity of graphene composites",
+        "properties": [
+          "thermal conductivity"
+        ],
+        "materials": [
+          "graphene"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q9": {
+      "label": {
+        "prompt": "specific capacity of LiFePO4 cathodes",
+        "properties": [
+          "specific capacity"
+        ],
+        "materials": [
+          "LiFePO4"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q10": {
+      "label": {
+        "prompt": "fracture toughness of alumina",
+        "properties": [
+          "fracture toughness"
+        ],
+        "materials": [
+          "alumina"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q11": {
+      "label": {
+        "prompt": "vickers hardness versus aging time",
+        "properties": [
+          "hardness"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q12": {
+      "label": {
+        "prompt": "elastic modulus of the high entropy alloys",
+        "properties": [
+          "young's modulus"
+        ],
+        "materials": [
+          "high entropy alloy"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q13": {
+      "label": {
+        "prompt": "the 0.2% proof stress of the welds",
+        "properties": [
+          "yield strength"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q14": {
+      "label": {
+        "prompt": "fatigue limit of 316L",
+        "properties": [
+          "fatigue limit"
+        ],
+        "materials": [
+          "316L"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q15": {
+      "label": {
+        "prompt": "coulombic efficiency of the anode",
+        "properties": [
+          "coulombic efficiency"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q16": {
+      "label": {
+        "prompt": "melting point of the solder alloys",
+        "properties": [
+          "melting point"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q17": {
+      "label": {
+        "prompt": "grain size and hardness",
+        "properties": [
+          "grain size",
+          "hardness"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q18": {
+      "label": {
+        "prompt": "resistivity of the thin films",
+        "properties": [
+          "resistivity"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q19": {
+      "label": {
+        "prompt": "density and porosity of the sintered parts",
+        "properties": [
+          "density",
+          "porosity"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q20": {
+      "label": {
+        "prompt": "the tensile strength of CoCrFeNi",
+        "properties": [
+          "ultimate tensile strength"
+        ],
+        "materials": [
+          "CoCrFeNi"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q21": {
+      "label": {
+        "prompt": "how stiff is Ti-6Al-4V?",
+        "properties": [
+          "young's modulus"
+        ],
+        "materials": [
+          "Ti-6Al-4V"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q22": {
+      "label": {
+        "prompt": "how hard are the samples",
+        "properties": [
+          "hardness"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q23": {
+      "label": {
+        "prompt": "how strong is the weld",
+        "properties": [
+          "yield strength",
+          "ultimate tensile strength"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q24": {
+      "label": {
+        "prompt": "how much can the alloy stretch before it breaks",
+        "properties": [
+          "elongation"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q25": {
+      "label": {
+        "prompt": "how much charge can the battery store per gram",
+        "properties": [
+          "specific capacity"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q26": {
+      "label": {
+        "prompt": "at what temperature does it melt",
+        "properties": [
+          "melting point"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q27": {
+      "label": {
+        "prompt": "how well does the composite conduct heat",
+        "properties": [
+          "thermal conductivity"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q28": {
+      "label": {
+        "prompt": "resistance to crack growth of the ceramics",
+        "properties": [
+          "fracture toughness"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q29": {
+      "label": {
+        "prompt": "how ductile are the Al-Cu alloys",
+        "properties": [
+          "elongation"
+        ],
+        "materials": [
+          "Al-Cu"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q30": {
+      "label": {
+        "prompt": "stiffness of the bone implants",
+        "properties": [
+          "young's modulus"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q31": {
+      "label": {
+        "prompt": "when does the steel start to deform plastically",
+        "properties": [
+          "yield strength"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q32": {
+      "label": {
+        "prompt": "maximum stress before failure for the nanowires",
+        "properties": [
+          "ultimate tensile strength"
+        ],
+        "materials": [
+          "nanowire"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q33": {
+      "label": {
+        "prompt": "how many cycles until fatigue failure at low stress (endurance)",
+        "properties": [
+          "fatigue limit"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q34": {
+      "label": {
+        "prompt": "conductivity of the electrolyte",
+        "properties": [
+          "electrical conductivity"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q35": {
+      "label": {
+        "prompt": "how fast do the electrons cross the gap: optical gap of perovskites",
+        "properties": [
+          "band gap"
+        ],
+        "materials": [
+          "perovskite"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q36": {
+      "label": {
+        "prompt": "scratch resistance (indentation) of the films",
+        "properties": [
+          "hardness"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q37": {
+      "label": {
+        "prompt": "how heavy per volume is the foam",
+        "properties": [
+          "density"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q38": {
+      "label": {
+        "prompt": "strain-hardening behaviour, n value",
+        "properties": [
+          "strain hardening exponent"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q39": {
+      "label": {
+        "prompt": "expansion when heated, CTE of Invar",
+        "properties": [
+          "thermal expansion"
+        ],
+        "materials": [
+          "Invar"
+        ]
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    },
+    "q40": {
+      "label": {
+        "prompt": "energy needed to heat 1 kg by 1 K",
+        "properties": [
+          "specific heat"
+        ],
+        "materials": []
+      },
+      "source": "model",
+      "note": null,
+      "updated": "2026-10-16T04:55:32"
+    }
+  }
+}
