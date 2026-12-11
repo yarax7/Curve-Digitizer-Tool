@@ -60,7 +60,7 @@ The GUI finds it automatically at `ramses_thesis/Code/.venv`.
 cd agentic_gui/ramses_thesis/Code
 python -m venv .venv
 .venv/bin/pip install torch torchvision      # Windows: .venv\Scripts\pip
-.venv/bin/pip install -r requirements.txt
+.venv/bin/pip install -r requirements.txt    # Windows: .venv\Scripts\pip
 
 # 2. Run the GUI
 cd ../../digitizer
