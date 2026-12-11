@@ -23,8 +23,9 @@ Curve-Digitizer-Tool/
 │   ├── curve_digitizer.py         calibration, auto-digitizing, export
 │   ├── figure_extractor.py        optional DocLayout-YOLO figure finder
 │   ├── requirements.txt
-│   ├── synthetic/                 synthetic test figures (PDF/PNG + ground-truth JSON)
-│   └── Zeng2010_extraction_annotated/   example output on a real paper
+│   ├── storage_example.json       template for the JSON output
+│   ├── extracted_figures/         sample figures cropped from three papers by figure_extractor.py
+│   └── synthetic/                 synthetic test figures (PDF/PNG + ground-truth JSON)
 │
 └── agentic_gui/                   Version 2: agentic
     ├── digitizer/                 the GUI, plus the bridge to the pipeline
@@ -33,6 +34,10 @@ Curve-Digitizer-Tool/
     │   └── gui_worker.py              runs inside the pipeline's environment
     └── ramses_thesis/Code/        Ramses' thesis pipeline (agents, skills, trained models)
 ```
+
+## Requirements
+
+Python 3.10+ with Tkinter (included with Python; on Linux: `sudo apt install python3-tk`).
 
 ## Quick start
 
@@ -43,6 +48,9 @@ pip install -r requirements.txt
 python curve_digitizer_gui.py
 ```
 
+`requirements.txt` includes optional figure-extraction packages (torch, DocLayout-YOLO), which are
+large. The GUI runs with just `numpy pillow pdfplumber openpyxl` if you skip them.
+
 ### Agentic version
 The thesis pipeline runs in its own environment, so its pinned packages don't clash with the GUI's.
 The GUI finds it automatically at `ramses_thesis/Code/.venv`.
@@ -52,7 +60,7 @@ The GUI finds it automatically at `ramses_thesis/Code/.venv`.
 cd agentic_gui/ramses_thesis/Code
 python -m venv .venv
 .venv/bin/pip install torch torchvision      # Windows: .venv\Scripts\pip
-.venv/bin/pip install -r requirements.txt
+.venv/bin/pip install -r requirements.txt    # Windows: .venv\Scripts\pip
 
 # 2. Run the GUI
 cd ../../digitizer
@@ -62,6 +70,19 @@ python curve_digitizer_gui.py
 
 If you move the pipeline somewhere else, set `TESIS_CODE` to its `Code` folder and `TESIS_PYTHON` to
 its Python.
+
+## How to use
+
+1. **Open…** a PDF or an image. For a PDF, choose a figure from the Figure dropdown.
+2. Click **Auto-digitize**, or calibrate by hand: click **Pick** next to min-x / max-x / min-y / max-y,
+   click that tick on the figure, and type its value. Then click **New group** and click the data points.
+3. Edit: drag points or the red calibration crosses, right-click to delete a point, and add more groups
+   for more curves.
+4. Save as **.xlsx**, **.csv** or **.json**. If you edited an auto-digitized result, the file keeps both
+   the auto and the edited versions.
+5. **Open results…** reloads a saved file so you can edit it again.
+
+Zoom: Ctrl/⌘ + mouse wheel, `+` / `−`, `0` to fit. Pan: Shift + drag or the arrow keys.
 
 ## Output format
 
