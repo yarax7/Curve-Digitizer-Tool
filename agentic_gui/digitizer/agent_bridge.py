@@ -30,7 +30,7 @@ ACCEPT, REVIEW, DROP = "accept", "review", "drop"
 
 
 def code_dir():
-    return Path(os.environ.get("TESIS_CODE") or HERE.parent / "Tesis" / "Code").resolve()
+    return Path(os.environ.get("TESIS_CODE") or HERE.parent / "ramses_thesis" / "Code").resolve()
 
 
 def python_exe():
@@ -44,7 +44,7 @@ def problem():
     """Why the pipeline cannot run (a message for the user), or None if it looks ready."""
     c, py = code_dir(), python_exe()
     if not (c / "src" / "agent" / "tools.py").is_file():
-        return (f"The researcher's code was not found at\n  {c}\n\nPut the Tesis folder next to this program's "
+        return (f"The researcher's code was not found at\n  {c}\n\nPut the ramses_thesis folder next to this program's "
                 "folder, or set the TESIS_CODE environment variable to its Code folder.")
     if not py.is_file():
         return (f"The researcher's Python environment was not found at\n  {py}\n\nCreate it (see the README: "
